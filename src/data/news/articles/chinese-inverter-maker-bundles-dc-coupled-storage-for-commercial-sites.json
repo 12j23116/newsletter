@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035684-0",
+  "id": "energy-1795877034015-3",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Chinese PV Industry Brief: Energy China shortlists 23 mod... | Energy Storage News",
-  "excerpt": "In other news, JinkoSolar has secured certification under new Chinese PV standards and Trina Solar is expanding into AI data center energy solutions, Drinda has canceled its Oman factory project, whil",
-  "date": "2026-11-13",
-  "readTime": "4 min",
+  "title": "Chinese inverter maker bundles DC-coupled storage for com... | Energy Storage News",
+  "excerpt": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C'I) sites just over 1 M",
+  "date": "2026-11-28",
+  "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "chinese-pv-industry-brief-energy-china-shortlists-23-module-suppliers-",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/13/chinese-pv-industry-brief-energy-china-shortlists-23-module-suppliers-for-15-gw-tender/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "In other news, JinkoSolar has secured certification under new Chinese PV standards and Trina Solar is expanding into AI data center energy solutions, Drinda has canceled its Oman factory project, while GCL SI has secured a module supply contract, and polysilicon oversupply continues to weigh on prices. \nThe post Chinese PV Industry Brief: Energy China shortlists 23 module suppliers for 15 GW tender appeared first on pv magazine Global."
+      "text": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C'I) sites just over 1 MWh of storage. \nThe post Chinese inverter maker bundles DC-coupled storage for commercial sites appeared first on pv magazine Global."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Emiliano Bellini, In other news, JinkoSolar has secured certification under new Chinese PV standards and Trina Solar is expanding into AI data center energy solutions, Drinda has canceled its Oman factory project, while GCL SI has secured a module supply contract, and polysilicon oversupply continues to weigh on prices.\nThe post Chinese PV Industry Brief: Energy China shortlists 23 module suppliers for 15 GW tender appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Brian Publicover, GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C'I) sites just over 1 MWh of storage.\nThe post Chinese inverter maker bundles DC-coupled storage for commercial sites appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Chinese PV Industry Brief: Energy China shortlists 23 module suppliers for 15 GW — a notable development in Energy Storage",
+    "Chinese inverter maker bundles DC-coupled storage for commercial sites — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Chinese PV Industry Brief: Energy China shortlists 23 module suppliers for 15 GW",
+      "date": "2026-11-28",
+      "event": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
       "current": true
     },
     {
@@ -192,7 +192,7 @@
     "energy storage",
     "battery",
     "chinese",
-    "industry",
+    "inverter",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Chinese PV Industry Brief: Energy China shortlists 23 mod... | Energy Storage News",
-  "metaDescription": "In other news, JinkoSolar has secured certification under new Chinese PV standards and Trina Solar is expanding into AI data center energy solutions, Drinda ...",
-  "keywords": "energy storage, battery, solid-state, grid storage, chinese, industry, brief, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Chinese inverter maker bundles DC-coupled storage for com... | Energy Storage News",
+  "metaDescription": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commerci...",
+  "keywords": "energy storage, battery, solid-state, grid storage, chinese, inverter, maker, TechNanoAI, emerging tech news",
+  "featured": false
 }

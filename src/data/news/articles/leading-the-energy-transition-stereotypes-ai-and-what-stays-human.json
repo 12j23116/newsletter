@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035684-2",
+  "id": "energy-1795877034015-4",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Sunrun closes preferred equity investment for US distribu... | Energy Storage News",
-  "excerpt": "US distributed energy resource (DER) installer Sunrun has announced a preferred equity investment with energy investment firm Captona.",
-  "date": "2026-11-13",
+  "title": "Leading the energy transition: stereotypes, AI and what s... | Energy Storage News",
+  "excerpt": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition.",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "sunrun-closes-preferred-equity-investment-for-us-distributed-energy-re",
-  "sourceLink": "https://www.energy-storage.news/sunrun-closes-preferred-equity-investment-for-us-distributed-energy-resources-totalling-110mwh-of-batteries/",
-  "sourceName": "April Bonner",
+  "slug": "leading-the-energy-transition-stereotypes-ai-and-what-stays-human",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human/",
+  "sourceName": "Emiliano Bellini",
   "body": [
     {
       "type": "p",
-      "text": "US distributed energy resource (DER) installer Sunrun has announced a preferred equity investment with energy investment firm Captona."
+      "text": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition.  The WiSEu breakfast workshop explored who gets heard in meetings, who receives credit for their work and who gets the chance to progress."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from April Bonner, US distributed energy resource (DER) installer Sunrun has announced a preferred equity investment with energy investment firm Captona.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The Solar+ Leaders workshop asked what happens when AI agents join a team, and how leaders decide what to delegate and who is accountable for the outcome."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Sunrun closes preferred equity investment for US distributed energy resources, t — a notable development in Energy Storage",
+    "Leading the energy transition: stereotypes, AI and what stays human — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "April Bonner",
+      "value": "Emiliano Bellini",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Sunrun closes preferred equity investment for US distributed energy resources, t",
+      "date": "2026-11-28",
+      "event": "Leading the energy transition: stereotypes, AI and what stays human",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "sunrun",
-    "closes",
+    "leading",
+    "energy",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Sunrun closes preferred equity investment for US distribu... | Energy Storage News",
-  "metaDescription": "US distributed energy resource (DER) installer Sunrun has announced a preferred equity investment with energy investment firm Captona.",
-  "keywords": "energy storage, battery, solid-state, grid storage, sunrun, closes, preferred, TechNanoAI, emerging tech news",
+  "metaTitle": "Leading the energy transition: stereotypes, AI and what s... | Energy Storage News",
+  "metaDescription": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday lea...",
+  "keywords": "energy storage, battery, solid-state, grid storage, leading, energy, transition, TechNanoAI, emerging tech news",
   "featured": false
 }

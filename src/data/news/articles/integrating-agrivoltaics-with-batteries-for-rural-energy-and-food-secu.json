@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035685-3",
+  "id": "energy-1795877034014-0",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Malaysia extends residential solar rebates for approved a... | Energy Storage News",
-  "excerpt": "Malaysia's residential solar rebate scheme has MYS 90 million ($22.1 million) remaining. Approved applicants will now be given until March 2027 to complete their PV installations and claim rebates.\nTh",
-  "date": "2026-11-13",
+  "title": "Integrating agrivoltaics with batteries for rural energy ... | Energy Storage News",
+  "excerpt": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combin",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "malaysia-extends-residential-solar-rebates-for-approved-applicants",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/13/malaysia-extends-residential-solar-rebates-for-approved-applicants/",
-  "sourceName": "Patrick Jowett",
+  "slug": "integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-secu",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
+  "sourceName": "Emiliano Bellini",
   "body": [
     {
       "type": "p",
-      "text": "Malaysia's residential solar rebate scheme has MYS 90 million ($22. 1 million) remaining."
+      "text": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods.  Combined with battery energy storage, it can strengthen energy reliability, economic viability and climate resilience in rural West Africa, particularly in Nigeria and Ghana."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Approved applicants will now be given until March 2027 to complete their PV installations and claim rebates. \nThe post Malaysia extends residential solar rebates for approved applicants appeared first on pv magazine Global."
+      "text": "According to reporting from Emiliano Bellini, Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery energy storage, it can strengthen energy reliability, economic viability and climate resilience in rural West Africa, particularly in Nigeria and Ghana.\nThe post Integrating agrivoltaics with batteries for rural energy and food security in West Africa appeared first on pv magazine Gl. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Malaysia extends residential solar rebates for approved applicants — a notable development in Energy Storage",
+    "Integrating agrivoltaics with batteries for rural energy and food security in We — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Patrick Jowett",
+      "value": "Emiliano Bellini",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Malaysia extends residential solar rebates for approved applicants",
+      "date": "2026-11-28",
+      "event": "Integrating agrivoltaics with batteries for rural energy and food security in We",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "malaysia",
-    "extends",
+    "integrating",
+    "agrivoltaics",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Malaysia extends residential solar rebates for approved a... | Energy Storage News",
-  "metaDescription": "Malaysia's residential solar rebate scheme has MYS 90 million ($22.1 million) remaining. Approved applicants will now be given until March 2027 to complete t...",
-  "keywords": "energy storage, battery, solid-state, grid storage, malaysia, extends, residential, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Integrating agrivoltaics with batteries for rural energy ... | Energy Storage News",
+  "metaDescription": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, wat...",
+  "keywords": "energy storage, battery, solid-state, grid storage, integrating, agrivoltaics, with, TechNanoAI, emerging tech news",
+  "featured": true
 }

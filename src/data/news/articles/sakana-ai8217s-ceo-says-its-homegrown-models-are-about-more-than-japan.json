@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794577029549-0",
+  "id": "ai-1795877028297-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Israel's VCs see opportunity for challengers in Nvidia's ... | AI News",
-  "excerpt": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure.",
-  "date": "2026-11-13",
+  "title": "Sakana AI's CEO says its homegrown models are about more ... | AI News",
+  "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "israel8217s-vcs-see-opportunity-for-challengers-in-nvidia8217s-turmoil",
-  "sourceLink": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/",
-  "sourceName": "Anna Heim",
+  "slug": "sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan",
+  "sourceLink": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "sourceName": "Kate Park",
   "body": [
     {
       "type": "p",
-      "text": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure."
+      "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anna Heim, Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Kate Park, Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Israel's VCs see opportunity for challengers in Nvidia's turmoil — a notable development in AI",
+    "Sakana AI's CEO says its homegrown models are about more than Japan's national s — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anna Heim",
+      "value": "Kate Park",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Israel's VCs see opportunity for challengers in Nvidia's turmoil",
+      "date": "2026-11-28",
+      "event": "Sakana AI's CEO says its homegrown models are about more than Japan's national s",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "israel",
-    "opportunity",
+    "sakana",
+    "homegrown",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Israel's VCs see opportunity for challengers in Nvidia's ... | AI News",
-  "metaDescription": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, israel, opportunity, challengers, TechNanoAI, emerging tech news",
+  "metaTitle": "Sakana AI's CEO says its homegrown models are about more ... | AI News",
+  "metaDescription": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models. LLMs, agents & the race to AGI. Latest AI developments and analysis fr",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, sakana, says, homegrown, TechNanoAI, emerging tech news",
   "featured": true
 }

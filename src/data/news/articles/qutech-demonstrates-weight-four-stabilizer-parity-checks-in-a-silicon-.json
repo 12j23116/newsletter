@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794577037084-3",
+  "id": "quantum-1795877035789-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Qunova Computing Achieves Chemical Accuracy at 80 Qubits ... | Quantum Computing News",
-  "excerpt": "Qunova Computing achieved a breakthrough in quantum chemistry by simulating an 80-qubit iron-sulfur cluster with chemical accuracy using a hybrid approach combining IBM Quantum System Two and the Fuga",
-  "date": "2026-11-13",
+  "title": "QuTech Demonstrates Weight-Four Stabilizer Parity Checks ... | Quantum Computing News",
+  "excerpt": "Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity checks and five-qubit Greenberger-Horne-Zeil",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qunova-computing-achieves-chemical-accuracy-at-80-qubits-on-iron-sulfu",
-  "sourceLink": "https://quantumcomputingreport.com/qunova-computing-achieves-chemical-accuracy-at-80-qubits-on-iron-sulfur-cluster-using-ibm-quantum-system-two-and-fugaku/",
+  "slug": "qutech-demonstrates-weight-four-stabilizer-parity-checks-in-a-silicon-",
+  "sourceLink": "https://quantumcomputingreport.com/qutech-demonstrates-weight-four-stabilizer-parity-checks-in-a-silicon-spin-shuttling-processor/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Qunova Computing achieved a breakthrough in quantum chemistry by simulating an 80-qubit iron-sulfur cluster with chemical accuracy using a hybrid approach combining IBM Quantum System Two and the Fugaku supercomputer.  Their HI-VQE algorithm reduced classical computing costs by approximately 300x while matching classical benchmarks."
+      "text": "Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity checks and five-qubit Greenberger-Horne-Zeilinger (GHZ) entanglement in a silicon spin-shuttling processor.  Their work highlights the successful use of coherent electron shuttling for remote tuning and multi-qubit operations, with an error analysis pointing to two-qubit exchange pulses as the primary source of residual error."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This advancement has significant implications for understanding complex biological and industrial processes."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity checks and five-qubit Greenberger-Horne-Zeilinger (GHZ) entanglement in a silicon spin-shuttling processor. Their work highlights the successful use of coherent electron shuttling for remote tuning and multi-qubit operations, with an error analysis pointing to two-qubit exchange pulses as the primary source of residual error. These findings s. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Qunova Computing Achieves Chemical Accuracy at 80 Qubits on Iron-Sulfur Cluster  — a notable development in Quantum Computing",
+    "QuTech Demonstrates Weight-Four Stabilizer Parity Checks in a Silicon Spin-Shutt — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Qunova Computing Achieves Chemical Accuracy at 80 Qubits on Iron-Sulfur Cluster ",
+      "date": "2026-11-28",
+      "event": "QuTech Demonstrates Weight-Four Stabilizer Parity Checks in a Silicon Spin-Shutt",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qunova",
-    "computing",
+    "qutech",
+    "demonstrates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Qunova Computing Achieves Chemical Accuracy at 80 Qubits ... | Quantum Computing News",
-  "metaDescription": "Qunova Computing achieved a breakthrough in quantum chemistry by simulating an 80-qubit iron-sulfur cluster with chemical accuracy using a hybrid approach co...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qunova, computing, achieves, TechNanoAI, emerging tech news",
+  "metaTitle": "QuTech Demonstrates Weight-Four Stabilizer Parity Checks ... | Quantum Computing News",
+  "metaDescription": "Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity c...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qutech, demonstrates, weight, TechNanoAI, emerging tech news",
   "featured": false
 }

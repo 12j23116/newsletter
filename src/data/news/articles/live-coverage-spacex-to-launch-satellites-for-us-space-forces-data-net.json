@@ -1,21 +1,21 @@
 {
-  "id": "space-1794577031129-0",
+  "id": "space-1795877029988-0",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "ULA's Vulcan rocket plans return to flight with launch of... | Space Exploration News",
-  "excerpt": "Liftoff from Space Launch Complex 41 at Cape Canaveral Space Force Station is scheduled for 12:54 p.m. EST (1754 UTC), at the opening of a 29-minute window.",
-  "date": "2026-11-13",
+  "title": "Live coverage: SpaceX to launch satellites for U.S. Space... | Space Exploration News",
+  "excerpt": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a wi",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "ula8217s-vulcan-rocket-plans-return-to-flight-with-launch-of-40-leo-sa",
-  "sourceLink": "https://spaceflightnow.com/2026/11/13/ulas-vulcan-rocket-plans-return-to-flight-with-launch-of-40-leo-satellites-for-amazon/",
-  "sourceName": "Houston Harwood",
+  "slug": "live-coverage-spacex-to-launch-satellites-for-us-space-forces-data-net",
+  "sourceLink": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+  "sourceName": "Will Robinson-Smith",
   "body": [
     {
       "type": "p",
-      "text": "Liftoff from Space Launch Complex 41 at Cape Canaveral Space Force Station is scheduled for 12:54 p. m."
+      "text": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U.  Space Force."
     },
     {
       "type": "p",
@@ -27,7 +27,15 @@
     },
     {
       "type": "p",
-      "text": "EST (1754 UTC), at the opening of a 29-minute window."
+      "text": "Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p. m."
+    },
+    {
+      "type": "p",
+      "text": "PST / 11:39 p. m."
+    },
+    {
+      "type": "p",
+      "text": "EST on Nov.  28 (0439 UTC on Nov."
     },
     {
       "type": "h2",
@@ -97,7 +105,7 @@
     }
   ],
   "takeaways": [
-    "ULA's Vulcan rocket plans return to flight with launch of 40 Leo satellites for  — a notable development in Space Exploration",
+    "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +128,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Houston Harwood",
+      "value": "Will Robinson-Smith",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +165,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "ULA's Vulcan rocket plans return to flight with launch of 40 Leo satellites for ",
+      "date": "2026-11-28",
+      "event": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
       "current": true
     },
     {
@@ -191,8 +199,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "vulcan",
-    "rocket",
+    "coverage",
+    "spacex",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +224,8 @@
       }
     ]
   },
-  "metaTitle": "ULA's Vulcan rocket plans return to flight with launch of... | Space Exploration News",
-  "metaDescription": "Liftoff from Space Launch Complex 41 at Cape Canaveral Space Force Station is scheduled for 12:54 p.m. EST (1754 UTC), at the opening of a 29-minute window.",
-  "keywords": "space exploration, rocket launch, satellite, NASA, vulcan, rocket, plans, TechNanoAI, emerging tech news",
+  "metaTitle": "Live coverage: SpaceX to launch satellites for U.S. Space... | Space Exploration News",
+  "metaDescription": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenber...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, live, coverage, spacex, TechNanoAI, emerging tech news",
   "featured": true
 }

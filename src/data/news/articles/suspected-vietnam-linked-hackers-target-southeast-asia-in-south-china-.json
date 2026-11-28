@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794577029550-4",
+  "id": "ai-1795877028298-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Operation Endgame Takes Down Gootloader, CastleRAT and St... | AI News",
-  "excerpt": "An international police operation took down servers behind Gootloader, CastleRAT and StealC this week. Criminals used the three malware tools to gain access to computers, steal passwords, and launch r",
-  "date": "2026-11-13",
+  "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in... | AI News",
+  "excerpt": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "operation-endgame-takes-down-gootloader-castlerat-and-stealc-servers-s",
-  "sourceLink": "https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html",
+  "slug": "suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-",
+  "sourceLink": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "An international police operation took down servers behind Gootloader, CastleRAT and StealC this week.  Criminals used the three malware tools to gain access to computers, steal passwords, and launch ransomware attacks."
+      "text": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. \n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Police also seized about 6. 4 million stolen logins belonging to more than 40,000 victims, according to Germany's Federal Criminal Police Office (BKA)."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6. — a notable development in AI",
+    "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espion — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.",
+      "date": "2026-11-28",
+      "event": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espion",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "operation",
-    "endgame",
+    "suspected",
+    "vietnam",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Operation Endgame Takes Down Gootloader, CastleRAT and St... | AI News",
-  "metaDescription": "An international police operation took down servers behind Gootloader, CastleRAT and StealC this week. Criminals used the three malware tools to gain access ...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, operation, endgame, takes, TechNanoAI, emerging tech news",
+  "metaTitle": "Suspected Vietnam-Linked Hackers Target Southeast Asia in... | AI News",
+  "metaDescription": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, suspected, vietnam, linked, TechNanoAI, emerging tech news",
   "featured": false
 }

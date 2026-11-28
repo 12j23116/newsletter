@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794577037085-5",
+  "id": "quantum-1795877035789-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "LTM Becomes First Global Systems Integrator to Launch Fun... | Quantum Computing News",
-  "excerpt": "LTM has launched its AI-QEM software in the IBM Quantum Functions Catalog, becoming the first global systems integrator to do so. This software utilizes an AI-powered approach to mitigate hardware noi",
-  "date": "2026-11-13",
+  "title": "QuTech Coordinates €47.5 Million ($52 Million USD) Europe... | Quantum Computing News",
+  "excerpt": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission. The program will integrate quantum repeat",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "ltm-becomes-first-global-systems-integrator-to-launch-function-in-ibm-",
-  "sourceLink": "https://quantumcomputingreport.com/ltm-becomes-first-global-systems-integrator-to-launch-function-in-ibm-quantum-functions-catalog-with-ai-qem/",
+  "slug": "qutech-coordinates-475-million-52-million-usd-european-quantum-interne",
+  "sourceLink": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "LTM has launched its AI-QEM software in the IBM Quantum Functions Catalog, becoming the first global systems integrator to do so.  This software utilizes an AI-powered approach to mitigate hardware noise in quantum circuits without additional quantum processing unit (QPU) runtime."
+      "text": "QuTech is coordinating the next 3. 5-year phase of the Quantum Internet Alliance (QIA), backed by €47."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "It has demonstrated high accuracy on up to 100-qubit circuits and provides a more efficient alternative to conventional error-mitigation protocols."
+      "text": "5 million ($52 million USD) from the European Commission.  The program will integrate quantum repeaters, integrated photonics, control electronics, and network software into a programmable full-stack quantum internet prototype."
+    },
+    {
+      "type": "p",
+      "text": "The post QuTech Coordinates €47."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "LTM Becomes First Global Systems Integrator to Launch Function in IBM Quantum Fu — a notable development in Quantum Computing",
+    "QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet All — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "LTM Becomes First Global Systems Integrator to Launch Function in IBM Quantum Fu",
+      "date": "2026-11-28",
+      "event": "QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet All",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "becomes",
-    "first",
+    "qutech",
+    "coordinates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "LTM Becomes First Global Systems Integrator to Launch Fun... | Quantum Computing News",
-  "metaDescription": "LTM has launched its AI-QEM software in the IBM Quantum Functions Catalog, becoming the first global systems integrator to do so. This software utilizes an A...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, becomes, first, global, TechNanoAI, emerging tech news",
+  "metaTitle": "QuTech Coordinates €47.5 Million ($52 Million USD) Europe... | Quantum Computing News",
+  "metaDescription": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qutech, coordinates, million, TechNanoAI, emerging tech news",
   "featured": false
 }

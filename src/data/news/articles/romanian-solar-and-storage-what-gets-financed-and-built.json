@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035685-5",
+  "id": "energy-1795877034014-2",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Sodium-ion batteries close gap with lithium-ion as utilit... | Energy Storage News",
-  "excerpt": "Sodium-ion batteries are approaching lithium-ion performance in key areas, with commercial cells reaching energy densities of 175 Wh/kg and offering strong low-temperature performance. Silvia Bodoardo",
-  "date": "2026-11-13",
+  "title": "Romanian solar and storage: What gets financed and built? | Energy Storage News",
+  "excerpt": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-stora",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/13/sodium-ion-batteries-close-gap-with-lithium-ion-as-utility-scale-storage-opportunities-grow/",
+  "slug": "romanian-solar-and-storage-what-gets-financed-and-built",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built/",
   "sourceName": "Emiliano Bellini",
   "body": [
     {
       "type": "p",
-      "text": "Sodium-ion batteries are approaching lithium-ion performance in key areas, with commercial cells reaching energy densities of 175 Wh/kg and offering strong low-temperature performance.  Silvia Bodoardo, professor at the Polytechnic University of Turin, told pv magazine that utility-scale energy storage represents the technology’s most promising market, as manufacturers ramp up production."
+      "text": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability.  Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure financing and enter operation."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Emiliano Bellini, Sodium-ion batteries are approaching lithium-ion performance in key areas, with commercial cells reaching energy densities of 175 Wh/kg and offering strong low-temperature performance. Silvia Bodoardo, professor at the Polytechnic University of Turin, told pv magazine that utility-scale energy storage represents the technology’s most promising market, as manufacturers ramp up production.\nThe post Sodium-ion batteries close gap with lithium-ion as utility-scale storage opportunities grow appeared. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post Romanian solar and storage: What gets financed and built?  appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Sodium-ion batteries close gap with lithium-ion as utility-scale storage opportu — a notable development in Energy Storage",
+    "Romanian solar and storage: What gets financed and built? — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Sodium-ion batteries close gap with lithium-ion as utility-scale storage opportu",
+      "date": "2026-11-28",
+      "event": "Romanian solar and storage: What gets financed and built?",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "sodium",
-    "batteries",
+    "romanian",
+    "solar",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Sodium-ion batteries close gap with lithium-ion as utilit... | Energy Storage News",
-  "metaDescription": "Sodium-ion batteries are approaching lithium-ion performance in key areas, with commercial cells reaching energy densities of 175 Wh/kg and offering strong l...",
-  "keywords": "energy storage, battery, solid-state, grid storage, sodium, batteries, close, TechNanoAI, emerging tech news",
+  "metaTitle": "Romanian solar and storage: What gets financed and built? | Energy Storage News",
+  "metaDescription": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Inves...",
+  "keywords": "energy storage, battery, solid-state, grid storage, romanian, solar, storage, TechNanoAI, emerging tech news",
   "featured": false
 }

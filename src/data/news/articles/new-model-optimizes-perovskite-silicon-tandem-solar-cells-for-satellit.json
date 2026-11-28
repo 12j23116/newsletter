@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035684-1",
+  "id": "energy-1795877034014-1",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Toll makes way for floor, offtake contracting beginning t... | Energy Storage News",
-  "excerpt": "Floors are increasingly the offtake structure of choice in the UK market, and the contracting for them is beginning to standardise, industry experts said.",
-  "date": "2026-11-13",
+  "title": "New model optimizes perovskite-silicon tandem solar cells... | Energy Storage News",
+  "excerpt": "South Korean-led researchers have identified optimal perovskite absorber thicknesses and bandgaps for tandem solar cells operating in different satellite orbits. Their simulations indicate that bromid",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "toll-makes-way-for-floor-offtake-contracting-beginning-to-standardise-",
-  "sourceLink": "https://www.energy-storage.news/toll-makes-way-for-floor-offtake-contracting-beginning-to-standardise-in-uk-bess-market/",
-  "sourceName": "Cameron Murray",
+  "slug": "new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellit",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/",
+  "sourceName": "Lior Kahana",
   "body": [
     {
       "type": "p",
-      "text": "Floors are increasingly the offtake structure of choice in the UK market, and the contracting for them is beginning to standardise, industry experts said."
+      "text": "South Korean-led researchers have identified optimal perovskite absorber thicknesses and bandgaps for tandem solar cells operating in different satellite orbits.  Their simulations indicate that bromide-rich perovskites offer superior current matching, greater thickness tolerance, and projected efficiencies of up to 29%."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Cameron Murray, Floors are increasingly the offtake structure of choice in the UK market, and the contracting for them is beginning to standardise, industry experts said.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post New model optimizes perovskite-silicon tandem solar cells for satellites appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Toll makes way for floor, offtake contracting beginning to standardise in UK BES — a notable development in Energy Storage",
+    "New model optimizes perovskite-silicon tandem solar cells for satellites — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Cameron Murray",
+      "value": "Lior Kahana",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Toll makes way for floor, offtake contracting beginning to standardise in UK BES",
+      "date": "2026-11-28",
+      "event": "New model optimizes perovskite-silicon tandem solar cells for satellites",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "makes",
-    "floor",
+    "model",
+    "optimizes",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Toll makes way for floor, offtake contracting beginning t... | Energy Storage News",
-  "metaDescription": "Floors are increasingly the offtake structure of choice in the UK market, and the contracting for them is beginning to standardise, industry experts said.",
-  "keywords": "energy storage, battery, solid-state, grid storage, toll, makes, floor, TechNanoAI, emerging tech news",
+  "metaTitle": "New model optimizes perovskite-silicon tandem solar cells... | Energy Storage News",
+  "metaDescription": "South Korean-led researchers have identified optimal perovskite absorber thicknesses and bandgaps for tandem solar cells operating in different satellite orb...",
+  "keywords": "energy storage, battery, solid-state, grid storage, model, optimizes, perovskite, TechNanoAI, emerging tech news",
   "featured": false
 }

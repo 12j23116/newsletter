@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1794577030022-2",
+  "id": "cybersecurity-1795877028976-2",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "SilentAir Hackers Intercept Calls, SMS From Inside Mobile... | Cybersecurity News",
-  "excerpt": "Enea says SilentAir hijacked mobile network nodes to intercept calls and messages, with Taiwanese subscribers the primary targets.\nThe post SilentAir Hackers Intercept Calls, SMS From Inside Mobile Ne",
-  "date": "2026-11-13",
+  "title": "New Boston Scientific data breach exposes personal, medic... | Cybersecurity News",
+  "excerpt": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "silentair-hackers-intercept-calls-sms-from-inside-mobile-networks",
-  "sourceLink": "https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks/",
-  "sourceName": "Eduard Kovacs",
+  "slug": "new-boston-scientific-data-breach-exposes-personal-medical-info",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+  "sourceName": "Bill Toulas",
   "body": [
     {
       "type": "p",
-      "text": "Enea says SilentAir hijacked mobile network nodes to intercept calls and messages, with Taiwanese subscribers the primary targets. \nThe post SilentAir Hackers Intercept Calls, SMS From Inside Mobile Networks appeared first on SecurityWeek."
+      "text": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Eduard Kovacs, Enea says SilentAir hijacked mobile network nodes to intercept calls and messages, with Taiwanese subscribers the primary targets.\nThe post SilentAir Hackers Intercept Calls, SMS From Inside Mobile Networks appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Bill Toulas, Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "SilentAir Hackers Intercept Calls, SMS From Inside Mobile Networks — a notable development in Cybersecurity",
+    "New Boston Scientific data breach exposes personal, medical info — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Eduard Kovacs",
+      "value": "Bill Toulas",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "SilentAir Hackers Intercept Calls, SMS From Inside Mobile Networks",
+      "date": "2026-11-28",
+      "event": "New Boston Scientific data breach exposes personal, medical info",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "silentair",
-    "hackers",
+    "boston",
+    "scientific",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "SilentAir Hackers Intercept Calls, SMS From Inside Mobile... | Cybersecurity News",
-  "metaDescription": "Enea says SilentAir hijacked mobile network nodes to intercept calls and messages, with Taiwanese subscribers the primary targets.\nThe post SilentAir Hackers...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, silentair, hackers, intercept, TechNanoAI, emerging tech news",
+  "metaTitle": "New Boston Scientific data breach exposes personal, medic... | Cybersecurity News",
+  "metaDescription": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, boston, scientific, data, TechNanoAI, emerging tech news",
   "featured": false
 }

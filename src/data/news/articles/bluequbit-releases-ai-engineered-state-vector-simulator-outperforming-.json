@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794577037083-0",
+  "id": "quantum-1795877035788-0",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Friday the 13th | Quantum Computing News",
-  "excerpt": "This edition of The Quantum Dragon is in a superposition of being both a newsletter and a calendar. I wanted to make this a mashup of the 11th film in the franchise, in all honesty, but Freddy Krueger",
-  "date": "2026-11-13",
+  "title": "BlueQubit Releases AI-Engineered State-Vector Simulator O... | Quantum Computing News",
+  "excerpt": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "friday-the-13th",
-  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/friday-the-13th/",
-  "sourceName": "Brian Siegelwax",
+  "slug": "bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-",
+  "sourceLink": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+  "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "This edition of The Quantum Dragon is in a superposition of being both a newsletter and a calendar.  I wanted to make this a mashup of the 11th film in the franchise, in all honesty, but Freddy Krueger didn't want to be anywhere near a firebreathing dragon."
+      "text": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests.  It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in quantum simulation technology."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "That's understandable, if yo..."
+      "text": "According to reporting from Mohamed Abdel-Kareem, BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as open-source software, representing a significant advancement in quantum simulation technology.\nThe post BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks appeared first on Quantum Computing Repor. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Friday the 13th — a notable development in Quantum Computing",
+    "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuS — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Brian Siegelwax",
+      "value": "Mohamed Abdel-Kareem",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Friday the 13th",
+      "date": "2026-11-28",
+      "event": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuS",
       "current": true
     },
     {
@@ -191,7 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "friday",
+    "bluequbit",
+    "releases",
     "emerging tech"
   ],
   "poll": {
@@ -215,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Friday the 13th | Quantum Computing News",
-  "metaDescription": "This edition of The Quantum Dragon is in a superposition of being both a newsletter and a calendar. I wanted to make this a mashup of the 11th film in the fr...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, friday, TechNanoAI, emerging tech news",
+  "metaTitle": "BlueQubit Releases AI-Engineered State-Vector Simulator O... | Quantum Computing News",
+  "metaDescription": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, bluequbit, releases, engineered, TechNanoAI, emerging tech news",
   "featured": true
 }

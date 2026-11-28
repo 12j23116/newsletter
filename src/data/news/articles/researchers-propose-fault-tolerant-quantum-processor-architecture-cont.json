@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794577037084-4",
+  "id": "quantum-1795877035788-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Cleveland Clinic, RIKEN, and IBM Cross 12,000-Atom Barrie... | Quantum Computing News",
-  "excerpt": "A collaboration between Cleveland Clinic, RIKEN, and IBM Quantum has achieved the largest heterogeneous quantum-classical (HQC) electronic-structure calculation to date, simulating protein-ligand comp",
-  "date": "2026-11-13",
+  "title": "Researchers Propose Fault-Tolerant Quantum Processor Arch... | Quantum Computing News",
+  "excerpt": "Researchers have proposed a new fault-tolerant quantum processor architecture that uses 20 or fewer external wires, a significant reduction from current designs. This design features a fixed, clocked ",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "cleveland-clinic-riken-and-ibm-cross-12000-atom-barrier-in-heterogeneo",
-  "sourceLink": "https://quantumcomputingreport.com/cleveland-clinic-riken-and-ibm-cross-12000-atom-barrier-in-heterogeneous-quantum-classical-drug-binding-simulations/",
+  "slug": "researchers-propose-fault-tolerant-quantum-processor-architecture-cont",
+  "sourceLink": "https://quantumcomputingreport.com/researchers-propose-fault-tolerant-quantum-processor-architecture-controlled-by-20-or-fewer-external-wires/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "A collaboration between Cleveland Clinic, RIKEN, and IBM Quantum has achieved the largest heterogeneous quantum-classical (HQC) electronic-structure calculation to date, simulating protein-ligand complexes exceeding 12,000 atoms.  This research utilized 156-qubit IBM Heron r2 processors and leadership supercomputers to significantly advance molecular size and fragment energy accuracy in drug binding simulations."
+      "text": "Researchers have proposed a new fault-tolerant quantum processor architecture that uses 20 or fewer external wires, a significant reduction from current designs.  This design features a fixed, clocked planar array where quantum data flows through hard-wired operation tiles."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, A collaboration between Cleveland Clinic, RIKEN, and IBM Quantum has achieved the largest heterogeneous quantum-classical (HQC) electronic-structure calculation to date, simulating protein-ligand complexes exceeding 12,000 atoms. This research utilized 156-qubit IBM Heron r2 processors and leadership supercomputers to significantly advance molecular size and fragment energy accuracy in drug binding simulations. The team developed an Embedded Wavefunction (EWF) formalism and TrimSQD to efficientl. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "This advancement could lead to more scalable and robust quantum computers."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Cleveland Clinic, RIKEN, and IBM Cross 12,000-Atom Barrier in Heterogeneous Quan — a notable development in Quantum Computing",
+    "Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by  — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Cleveland Clinic, RIKEN, and IBM Cross 12,000-Atom Barrier in Heterogeneous Quan",
+      "date": "2026-11-28",
+      "event": "Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by ",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "cleveland",
-    "clinic",
+    "researchers",
+    "propose",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Cleveland Clinic, RIKEN, and IBM Cross 12,000-Atom Barrie... | Quantum Computing News",
-  "metaDescription": "A collaboration between Cleveland Clinic, RIKEN, and IBM Quantum has achieved the largest heterogeneous quantum-classical (HQC) electronic-structure calculat...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, cleveland, clinic, riken, TechNanoAI, emerging tech news",
+  "metaTitle": "Researchers Propose Fault-Tolerant Quantum Processor Arch... | Quantum Computing News",
+  "metaDescription": "Researchers have proposed a new fault-tolerant quantum processor architecture that uses 20 or fewer external wires, a significant reduction from current desi...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, researchers, propose, fault, TechNanoAI, emerging tech news",
   "featured": false
 }

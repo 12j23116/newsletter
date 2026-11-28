@@ -1,21 +1,21 @@
 {
-  "id": "space-1794577031131-5",
+  "id": "space-1795877029989-5",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "I Am Artemis Katie Spicer | Space Exploration News",
-  "excerpt": "For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the comm",
-  "date": "2026-11-13",
+  "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Res... | Space Exploration News",
+  "excerpt": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "i-am-artemis-katie-spicer",
-  "sourceLink": "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/",
-  "sourceName": "Lee Mohon",
+  "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
+  "sourceLink": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+  "sourceName": "nasa.gov",
   "body": [
     {
       "type": "p",
-      "text": "For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA.  Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the commercially provided human landing systems for NASA’s Artemis program, Spicer will have her handprint on history."
+      "text": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.  Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lee Mohon, For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the commercially provided human landing systems for NASA’s Artemis program, Spicer will have her handprint on history. Spicer works in the [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from nasa.gov, NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "I Am Artemis Katie Spicer — a notable development in Space Exploration",
+    "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Lee Mohon",
+      "value": "nasa.gov",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "I Am Artemis Katie Spicer",
+      "date": "2026-11-28",
+      "event": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "artemis",
-    "katie",
+    "mission",
+    "launch",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "I Am Artemis Katie Spicer | Space Exploration News",
-  "metaDescription": "For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, artemis, katie, spicer, TechNanoAI, emerging tech news",
+  "metaTitle": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Res... | Space Exploration News",
+  "metaDescription": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th C...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, mission, launch, TechNanoAI, emerging tech news",
   "featured": false
 }

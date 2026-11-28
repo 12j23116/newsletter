@@ -1,21 +1,21 @@
 {
-  "id": "energy-1794577035685-4",
+  "id": "energy-1795877034015-5",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Dark clouds gather over Germany’s solar sector | Energy Storage News",
-  "excerpt": "Solar module prices are stagnating, while battery energy storage system prices are expected to rise for the first time. Germany’s solar market could face significant challenges if policymakers fail to",
-  "date": "2026-11-13",
+  "title": "Peru hits 1.24 GW of installed solar capacity across 22 p... | Energy Storage News",
+  "excerpt": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total.\nThe post Peru hits 1.24 GW of installed solar capacity ac",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "dark-clouds-gather-over-germanys-solar-sector",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/13/dark-clouds-gather-over-germanys-solar-sector/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "peru-hits-124-gw-of-installed-solar-capacity-across-22-plants",
+  "sourceLink": "https://www.pv-magazine.com/2026/11/28/peru-hits-1-24-gw-of-installed-solar-capacity-across-22-plants/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "Solar module prices are stagnating, while battery energy storage system prices are expected to rise for the first time.  Germany’s solar market could face significant challenges if policymakers fail to push through reforms to Germany's Renewable Energy Sources Act (EEG) in time, according to Martin Schachinger of pvXchange."
+      "text": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97. 3% of the total."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Dark clouds gather over Germany’s solar sector appeared first on pv magazine Global."
+      "text": "The post Peru hits 1. 24 GW of installed solar capacity across 22 plants appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Dark clouds gather over Germany’s solar sector — a notable development in Energy Storage",
+    "Peru hits 1.24 GW of installed solar capacity across 22 plants — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Dark clouds gather over Germany’s solar sector",
+      "date": "2026-11-28",
+      "event": "Peru hits 1.24 GW of installed solar capacity across 22 plants",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "clouds",
-    "gather",
+    "installed",
+    "solar",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Dark clouds gather over Germany’s solar sector | Energy Storage News",
-  "metaDescription": "Solar module prices are stagnating, while battery energy storage system prices are expected to rise for the first time. Germany’s solar market could face sig...",
-  "keywords": "energy storage, battery, solid-state, grid storage, dark, clouds, gather, TechNanoAI, emerging tech news",
+  "metaTitle": "Peru hits 1.24 GW of installed solar capacity across 22 p... | Energy Storage News",
+  "metaDescription": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total.\nThe post Peru ...",
+  "keywords": "energy storage, battery, solid-state, grid storage, peru, hits, installed, TechNanoAI, emerging tech news",
   "featured": false
 }

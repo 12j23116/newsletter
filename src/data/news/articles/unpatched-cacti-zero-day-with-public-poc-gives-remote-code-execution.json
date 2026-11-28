@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1794577030021-0",
+  "id": "cybersecurity-1795877028976-3",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Apify Confirms Customer Data Accessed in Cyberattack | Cybersecurity News",
-  "excerpt": "The web scraping company says an intruder accessed customer accounts and obtained personal information or stored data.\nThe post Apify Confirms Customer Data Accessed in Cyberattack appeared first on S",
-  "date": "2026-11-13",
+  "title": "Unpatched Cacti zero-day with public PoC gives remote cod... | Cybersecurity News",
+  "excerpt": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable ",
+  "date": "2026-11-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "apify-confirms-customer-data-accessed-in-cyberattack",
-  "sourceLink": "https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/",
-  "sourceName": "Eduard Kovacs",
+  "slug": "unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+  "sourceName": "Lawrence Abrams",
   "body": [
     {
       "type": "p",
-      "text": "The web scraping company says an intruder accessed customer accounts and obtained personal information or stored data. \nThe post Apify Confirms Customer Data Accessed in Cyberattack appeared first on SecurityWeek."
+      "text": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Eduard Kovacs, The web scraping company says an intruder accessed customer accounts and obtained personal information or stored data.\nThe post Apify Confirms Customer Data Accessed in Cyberattack appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Lawrence Abrams, A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Apify Confirms Customer Data Accessed in Cyberattack — a notable development in Cybersecurity",
+    "Unpatched Cacti zero-day with public PoC gives remote code execution — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Eduard Kovacs",
+      "value": "Lawrence Abrams",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-13",
-      "event": "Apify Confirms Customer Data Accessed in Cyberattack",
+      "date": "2026-11-28",
+      "event": "Unpatched Cacti zero-day with public PoC gives remote code execution",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "apify",
-    "confirms",
+    "unpatched",
+    "cacti",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Apify Confirms Customer Data Accessed in Cyberattack | Cybersecurity News",
-  "metaDescription": "The web scraping company says an intruder accessed customer accounts and obtained personal information or stored data.\nThe post Apify Confirms Customer Data ...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, apify, confirms, customer, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Unpatched Cacti zero-day with public PoC gives remote cod... | Cybersecurity News",
+  "metaDescription": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticate...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, unpatched, cacti, zero, TechNanoAI, emerging tech news",
+  "featured": false
 }
