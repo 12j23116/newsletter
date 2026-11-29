@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794660114421-1",
+  "id": "quantum-1795963448407-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Quantum XChange Phio TX Becomes First Post-Quantum Crypto... | Quantum Computing News",
-  "excerpt": "Quantum XChange's Phio TX cryptographic management software (version 4.5.6) is the first post-quantum cryptography (PQC) management platform to achieve EUCC certification, adding to its existing U.S. ",
-  "date": "2026-11-14",
+  "title": "Black hole collisions may obey a surprisingly simple law ... | Quantum Computing News",
+  "excerpt": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researche",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "quantum-xchange-phio-tx-becomes-first-post-quantum-cryptographic-manag",
-  "sourceLink": "https://quantumcomputingreport.com/quantum-xchange-phio-tx-becomes-first-post-quantum-cryptographic-management-platform-to-earn-eucc-certification/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "black-hole-collisions-may-obey-a-surprisingly-simple-law-of-nature",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Quantum XChange's Phio TX cryptographic management software (version 4. 5."
+      "text": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions.  Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "6) is the first post-quantum cryptography (PQC) management platform to achieve EUCC certification, adding to its existing U. S."
-    },
-    {
-      "type": "p",
-      "text": "FIPS validation.  This certification, valid until November 9, 2031, allows for the secure deployment of post-quantum algorithms and quantum key distribution interfaces within the European Union, simplifying procurement and supporting data sovereignty."
+      "text": "According to reporting from sciencedaily.com, Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Quantum XChange Phio TX Becomes First Post-Quantum Cryptographic Management Plat — a notable development in Quantum Computing",
+    "Black hole collisions may obey a surprisingly simple law of nature — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -124,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Quantum XChange Phio TX Becomes First Post-Quantum Cryptographic Management Plat",
+      "date": "2026-11-29",
+      "event": "Black hole collisions may obey a surprisingly simple law of nature",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "quantum",
-    "xchange",
+    "black",
+    "collisions",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Quantum XChange Phio TX Becomes First Post-Quantum Crypto... | Quantum Computing News",
-  "metaDescription": "Quantum XChange's Phio TX cryptographic management software (version 4.5.6) is the first post-quantum cryptography (PQC) management platform to achieve EUCC ...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quantum, xchange, phio, TechNanoAI, emerging tech news",
+  "metaTitle": "Black hole collisions may obey a surprisingly simple law ... | Quantum Computing News",
+  "metaDescription": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, black, hole, collisions, TechNanoAI, emerging tech news",
   "featured": false
 }

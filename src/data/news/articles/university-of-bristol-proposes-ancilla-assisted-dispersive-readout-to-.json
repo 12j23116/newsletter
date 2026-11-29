@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794660114422-3",
+  "id": "quantum-1795963448408-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "JIJ Launches SQOA Solver in IBM Quantum Functions Catalog... | Quantum Computing News",
-  "excerpt": "JIJ Inc. has launched its SQOA Solver in the IBM Quantum Functions Catalog, allowing users to tackle complex optimization problems with more variables than available qubits. This solver utilizes a nov",
-  "date": "2026-11-14",
+  "title": "University of Bristol Proposes Ancilla-Assisted Dispersiv... | Quantum Computing News",
+  "excerpt": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coup",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "jij-launches-sqoa-solver-in-ibm-quantum-functions-catalog-to-tackle-co",
-  "sourceLink": "https://quantumcomputingreport.com/jij-launches-sqoa-solver-in-ibm-quantum-functions-catalog-to-tackle-combinatorial-optimization-beyond-qubit-counts/",
+  "slug": "university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-",
+  "sourceLink": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "JIJ Inc.  has launched its SQOA Solver in the IBM Quantum Functions Catalog, allowing users to tackle complex optimization problems with more variables than available qubits."
+      "text": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster.  Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coupled to the same resonator, effectively doubling the signal and reducing measurement time by 40% compared to standard methods."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This solver utilizes a novel approach that combines variable-compression encoding and classical subspace diagonalization, eliminating the need for iterative quantum hardware optimization."
+      "text": "This approach helps overcome limitations in quantum error correction by preventing measurement-induced errors without requiring additional hardware."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "JIJ Launches SQOA Solver in IBM Quantum Functions Catalog to Tackle Combinatoria — a notable development in Quantum Computing",
+    "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transm — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "JIJ Launches SQOA Solver in IBM Quantum Functions Catalog to Tackle Combinatoria",
+      "date": "2026-11-29",
+      "event": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transm",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "launches",
-    "solver",
+    "university",
+    "bristol",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "JIJ Launches SQOA Solver in IBM Quantum Functions Catalog... | Quantum Computing News",
-  "metaDescription": "JIJ Inc. has launched its SQOA Solver in the IBM Quantum Functions Catalog, allowing users to tackle complex optimization problems with more variables than a...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, launches, sqoa, solver, TechNanoAI, emerging tech news",
+  "metaTitle": "University of Bristol Proposes Ancilla-Assisted Dispersiv... | Quantum Computing News",
+  "metaDescription": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, university, bristol, proposes, TechNanoAI, emerging tech news",
   "featured": false
 }

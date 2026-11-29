@@ -1,21 +1,21 @@
 {
-  "id": "space-1794660108737-2",
+  "id": "space-1795963439668-4",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Outbursts from a Massive Star | Space Exploration News",
-  "excerpt": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star located in the galaxy shown in this image released on Nov. 9, 2026",
-  "date": "2026-11-14",
+  "title": "Rocket Lab Electron launch marks new record for small-lif... | Space Exploration News",
+  "excerpt": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. ",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "outbursts-from-a-massive-star",
-  "sourceLink": "https://www.nasa.gov/image-article/outbursts-from-a-massive-star/",
-  "sourceName": "HQ Web Team",
+  "slug": "rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket",
+  "sourceLink": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+  "sourceName": "Will Robinson-Smith",
   "body": [
     {
       "type": "p",
-      "text": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star located in the galaxy shown in this image released on Nov.  9, 2026."
+      "text": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective.  Liftoff occurred at 1:15 p."
     },
     {
       "type": "p",
@@ -27,7 +27,15 @@
     },
     {
       "type": "p",
-      "text": "The volatile star, known as AT 2016blu, is in the spiral galaxy NGC 4559, located about 30 million light-years from Earth."
+      "text": "m.  NZDT / 0015 UTC on Nov."
+    },
+    {
+      "type": "p",
+      "text": "27 (7:15 p. m."
+    },
+    {
+      "type": "p",
+      "text": "EST on Nov.  26)."
     },
     {
       "type": "h2",
@@ -97,7 +105,7 @@
     }
   ],
   "takeaways": [
-    "Outbursts from a Massive Star — a notable development in Space Exploration",
+    "Rocket Lab Electron launch marks new record for small-lift rocket — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +128,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "HQ Web Team",
+      "value": "Will Robinson-Smith",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +165,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Outbursts from a Massive Star",
+      "date": "2026-11-29",
+      "event": "Rocket Lab Electron launch marks new record for small-lift rocket",
       "current": true
     },
     {
@@ -191,8 +199,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "outbursts",
-    "massive",
+    "rocket",
+    "electron",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +224,8 @@
       }
     ]
   },
-  "metaTitle": "Outbursts from a Massive Star | Space Exploration News",
-  "metaDescription": "Using NASA’s Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star located in the galaxy s...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, outbursts, from, massive, TechNanoAI, emerging tech news",
+  "metaTitle": "Rocket Lab Electron launch marks new record for small-lif... | Space Exploration News",
+  "metaDescription": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 ...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, rocket, electron, launch, TechNanoAI, emerging tech news",
   "featured": false
 }

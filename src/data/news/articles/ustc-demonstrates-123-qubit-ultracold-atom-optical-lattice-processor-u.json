@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794660114420-0",
+  "id": "quantum-1795963448408-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "QFactorial and Monash University Secure A$1.12 Million ($... | Quantum Computing News",
-  "excerpt": "QFactorial and Monash University have received a A$1.12 million Australian government grant to develop a hybrid quantum-classical optimization solver for freight and last-mile delivery. The 15-month p",
-  "date": "2026-11-14",
+  "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattic... | Quantum Computing News",
+  "excerpt": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and encodes qubit",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qfactorial-and-monash-university-secure-a112-million-7586k-usd-austral",
-  "sourceLink": "https://quantumcomputingreport.com/qfactorial-and-monash-university-secure-a1-12-million-758-6k-usd-australian-government-grant-for-quantum-logistics-optimization/",
+  "slug": "ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-u",
+  "sourceLink": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "QFactorial and Monash University have received a A$1. 12 million Australian government grant to develop a hybrid quantum-classical optimization solver for freight and last-mile delivery."
+      "text": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor.  This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The 15-month project aims to advance QFactorial's routing and fleet-utilization platform.  This initiative, part of the Critical Technologies Challenge Program, involves a consortium including IBM Quantum, AWS, and Fujitsu, and seeks to overcome limitations of classical solvers in large-scale logistics."
+      "text": "The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "QFactorial and Monash University Secure A$1.12 Million ($$758.6K USD) Australian — a notable development in Quantum Computing",
+    "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin- — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "QFactorial and Monash University Secure A$1.12 Million ($$758.6K USD) Australian",
+      "date": "2026-11-29",
+      "event": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qfactorial",
-    "monash",
+    "demonstrates",
+    "qubit",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "QFactorial and Monash University Secure A$1.12 Million ($... | Quantum Computing News",
-  "metaDescription": "QFactorial and Monash University have received a A$1.12 million Australian government grant to develop a hybrid quantum-classical optimization solver for fre...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qfactorial, monash, university, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattic... | Quantum Computing News",
+  "metaDescription": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor u...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, ustc, demonstrates, qubit, TechNanoAI, emerging tech news",
+  "featured": false
 }

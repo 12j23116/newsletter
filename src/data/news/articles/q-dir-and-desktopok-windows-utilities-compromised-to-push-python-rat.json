@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1794660107570-0",
+  "id": "cybersecurity-1795963438623-3",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Apple Reveals How Secure Exclaves Shield Camera and Micro... | Cybersecurity News",
-  "excerpt": "The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones.\nThe post Apple Reveals How Secure Exclaves Shield Camera and Micropho",
-  "date": "2026-11-14",
+  "title": "Q-Dir and DesktopOK Windows utilities compromised to push... | Cybersecurity News",
+  "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data",
-  "sourceLink": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-  "sourceName": "Eduard Kovacs",
+  "slug": "q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "sourceName": "Bill Toulas",
   "body": [
     {
       "type": "p",
-      "text": "The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones. \nThe post Apple Reveals How Secure Exclaves Shield Camera and Microphone Data appeared first on SecurityWeek."
+      "text": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Eduard Kovacs, The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones.\nThe post Apple Reveals How Secure Exclaves Shield Camera and Microphone Data appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Bill Toulas, Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data — a notable development in Cybersecurity",
+    "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Eduard Kovacs",
+      "value": "Bill Toulas",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
+      "date": "2026-11-29",
+      "event": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "apple",
-    "reveals",
+    "desktopok",
+    "windows",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Apple Reveals How Secure Exclaves Shield Camera and Micro... | Cybersecurity News",
-  "metaDescription": "The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones.\nThe post Apple Reveals How...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, apple, reveals, secure, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Q-Dir and DesktopOK Windows utilities compromised to push... | Cybersecurity News",
+  "metaDescription": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, desktopok, windows, utilities, TechNanoAI, emerging tech news",
+  "featured": false
 }

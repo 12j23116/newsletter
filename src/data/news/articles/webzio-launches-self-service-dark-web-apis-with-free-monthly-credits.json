@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1794660107572-3",
+  "id": "cybersecurity-1795963438622-0",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Trezor confirms crypto-stealing implants in three wallets... | Cybersecurity News",
-  "excerpt": "Cryptocurrency hardware wallet maker Trezor has confirmed that three Safe 5 devices sold by Southeast Asian reseller CryptoBilis contained malicious hardware implants designed to steal wallet recovery",
-  "date": "2026-11-14",
+  "title": "Webz.io launches self-service dark web APIs with free mon... | Cybersecurity News",
+  "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. ",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix",
-  "sourceLink": "https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/",
-  "sourceName": "Lawrence Abrams",
+  "slug": "webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+  "sourceName": "Sponsored by Webz.io",
   "body": [
     {
       "type": "p",
-      "text": "Cryptocurrency hardware wallet maker Trezor has confirmed that three Safe 5 devices sold by Southeast Asian reseller CryptoBilis contained malicious hardware implants designed to steal wallet recovery phrases and send them to attackers over cellular networks.  [..."
+      "text": "Webz. io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lawrence Abrams, Cryptocurrency hardware wallet maker Trezor has confirmed that three Safe 5 devices sold by Southeast Asian reseller CryptoBilis contained malicious hardware implants designed to steal wallet recovery phrases and send them to attackers over cellular networks. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "The APIs include $5 in free monthly credits and pay-as-you-go pricing.  [..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Trezor confirms crypto-stealing implants in three wallets, releases fix — a notable development in Cybersecurity",
+    "Webz.io launches self-service dark web APIs with free monthly credits — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Lawrence Abrams",
+      "value": "Sponsored by Webz.io",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Trezor confirms crypto-stealing implants in three wallets, releases fix",
+      "date": "2026-11-29",
+      "event": "Webz.io launches self-service dark web APIs with free monthly credits",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "trezor",
-    "confirms",
+    "launches",
+    "service",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Trezor confirms crypto-stealing implants in three wallets... | Cybersecurity News",
-  "metaDescription": "Cryptocurrency hardware wallet maker Trezor has confirmed that three Safe 5 devices sold by Southeast Asian reseller CryptoBilis contained malicious hardware...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, trezor, confirms, crypto, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Webz.io launches self-service dark web APIs with free mon... | Cybersecurity News",
+  "metaDescription": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and undergro...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, webz, launches, self, TechNanoAI, emerging tech news",
+  "featured": true
 }

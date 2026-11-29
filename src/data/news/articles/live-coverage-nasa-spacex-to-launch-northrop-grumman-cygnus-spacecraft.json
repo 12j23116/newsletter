@@ -1,21 +1,21 @@
 {
-  "id": "space-1794660108736-0",
+  "id": "space-1795963439667-2",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Starship in orbit ahead of catch attempt, booster diverts... | Space Exploration News",
-  "excerpt": "Liftoff of the Starship vehicle from Starbase in Texas occurred at 4:47 p.m. CST (5:47 p.m. EST / 2247 UTC) on Friday, Nov. 13. The Ship could return to a landing at Starbase on Saturday.",
-  "date": "2026-11-14",
+  "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cy... | Space Exploration News",
+  "excerpt": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is s",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "starship-in-orbit-ahead-of-catch-attempt-booster-diverts-to-explosive-",
-  "sourceLink": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
-  "sourceName": "Spaceflight Now",
+  "slug": "live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft",
+  "sourceLink": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+  "sourceName": "Will Robinson-Smith",
   "body": [
     {
       "type": "p",
-      "text": "Liftoff of the Starship vehicle from Starbase in Texas occurred at 4:47 p. m."
+      "text": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract.  Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov."
     },
     {
       "type": "p",
@@ -27,15 +27,11 @@
     },
     {
       "type": "p",
-      "text": "CST (5:47 p. m."
+      "text": "29, at 10:47 a. m."
     },
     {
       "type": "p",
-      "text": "EST / 2247 UTC) on Friday, Nov.  13."
-    },
-    {
-      "type": "p",
-      "text": "The Ship could return to a landing at Starbase on Saturday."
+      "text": "EST (1547 UTC)."
     },
     {
       "type": "h2",
@@ -105,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Starship in orbit ahead of catch attempt, booster diverts to explosive splashdow — a notable development in Space Exploration",
+    "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the  — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -128,7 +124,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Spaceflight Now",
+      "value": "Will Robinson-Smith",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -165,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Starship in orbit ahead of catch attempt, booster diverts to explosive splashdow",
+      "date": "2026-11-29",
+      "event": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the ",
       "current": true
     },
     {
@@ -199,8 +195,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "starship",
-    "orbit",
+    "coverage",
+    "spacex",
     "emerging tech"
   ],
   "poll": {
@@ -224,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Starship in orbit ahead of catch attempt, booster diverts... | Space Exploration News",
-  "metaDescription": "Liftoff of the Starship vehicle from Starbase in Texas occurred at 4:47 p.m. CST (5:47 p.m. EST / 2247 UTC) on Friday, Nov. 13. The Ship could return to a la...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, starship, orbit, ahead, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cy... | Space Exploration News",
+  "metaDescription": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, live, coverage, nasa, TechNanoAI, emerging tech news",
+  "featured": false
 }

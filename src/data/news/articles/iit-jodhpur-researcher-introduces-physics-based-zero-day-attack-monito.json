@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794660114422-5",
+  "id": "quantum-1795963448409-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Scientists capture electrons making seemingly impossible ... | Quantum Computing News",
-  "excerpt": "Scientists have captured electrons making seemingly impossible jumps across forbidden energy gaps in graphene, with some transitions occurring at a remarkable 100% probability. The breakthrough offers",
-  "date": "2026-11-14",
+  "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day ... | Quantum Computing News",
+  "excerpt": "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links. It outperforms existing methods by analyzi",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "scientists-capture-electrons-making-seemingly-impossible-quantum-jumps",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261112025523.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monito",
+  "sourceLink": "https://quantumcomputingreport.com/iit-jodhpur-researcher-introduces-physics-based-zero-day-attack-monitor-for-quantum-key-distribution/",
+  "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Scientists have captured electrons making seemingly impossible jumps across forbidden energy gaps in graphene, with some transitions occurring at a remarkable 100% probability.  The breakthrough offers an unprecedented look at quantum behavior and could help unlock a new generation of ultrafast, light-controlled electronics."
+      "text": "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links.  It outperforms existing methods by analyzing receiver telemetry against expected optical link behavior, even identifying attacks missed by supervised classifiers."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Scientists have captured electrons making seemingly impossible jumps across forbidden energy gaps in graphene, with some transitions occurring at a remarkable 100% probability. The breakthrough offers an unprecedented look at quantum behavior and could help unlock a new generation of ultrafast, light-controlled electronics.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "The system was validated on simulated links and IBM's Heron processor, demonstrating its effectiveness in real-world scenarios."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Scientists capture electrons making seemingly impossible quantum jumps — a notable development in Quantum Computing",
+    "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quan — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Mohamed Abdel-Kareem",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Scientists capture electrons making seemingly impossible quantum jumps",
+      "date": "2026-11-29",
+      "event": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quan",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "scientists",
-    "capture",
+    "jodhpur",
+    "researcher",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Scientists capture electrons making seemingly impossible ... | Quantum Computing News",
-  "metaDescription": "Scientists have captured electrons making seemingly impossible jumps across forbidden energy gaps in graphene, with some transitions occurring at a remarkabl...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, scientists, capture, electrons, TechNanoAI, emerging tech news",
+  "metaTitle": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day ... | Quantum Computing News",
+  "metaDescription": "IIT Jodhpur researcher developed Q-TRACE, a physics-based monitoring framework, to detect known and zero-day attacks on quantum key distribution (QKD) links....",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, jodhpur, researcher, introduces, TechNanoAI, emerging tech news",
   "featured": false
 }

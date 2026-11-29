@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794660107189-4",
+  "id": "ai-1795963438125-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "ChatGPT's new Wallet lets AI agents shop and check out fo... | AI News",
-  "excerpt": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
-  "date": "2026-11-14",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pre... | AI News",
+  "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "chatgpt8217s-new-wallet-lets-ai-agents-shop-and-check-out-for-you",
-  "sourceLink": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-  "sourceName": "Sarah Perez",
+  "slug": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+  "sourceLink": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U. S."
+      "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Pro subscribers."
+      "text": "According to reporting from Anthony Ha, After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "ChatGPT's new Wallet lets AI agents shop and check out for you — a notable development in AI",
+    "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Sarah Perez",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "ChatGPT's new Wallet lets AI agents shop and check out for you",
+      "date": "2026-11-29",
+      "event": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "chatgpt",
-    "wallet",
+    "openai",
+    "countersuit",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "ChatGPT's new Wallet lets AI agents shop and check out fo... | AI News",
-  "metaDescription": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, chatgpt, wallet, lets, TechNanoAI, emerging tech news",
+  "metaTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pre... | AI News",
+  "metaDescription": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own. LLMs, agents & the race to AGI. Latest AI developments and analysis fr",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, countersuit, accuses, TechNanoAI, emerging tech news",
   "featured": false
 }

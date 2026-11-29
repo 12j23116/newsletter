@@ -1,21 +1,21 @@
 {
-  "id": "space-1794660108737-3",
+  "id": "space-1795963439666-1",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Gemini Astronaut Photos Inspired Early Earth Observation ... | Space Exploration News",
-  "excerpt": "Astronauts James A. Lovell Jr. and Edwin E. 'Buzz' Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA's Gemini program. In addition to successfully complet",
-  "date": "2026-11-14",
+  "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission | Space Exploration News",
+  "excerpt": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "gemini-astronaut-photos-inspired-early-earth-observation-program",
-  "sourceLink": "https://www.nasa.gov/image-article/gemini-astronaut-photos-inspired-early-earth-observation-program/",
-  "sourceName": "Michele Ostovar",
+  "slug": "falcon-9-set-to-launch-cygnus-xl-to-iss-on-crs-ng-25-mission",
+  "sourceLink": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+  "sourceName": "Eleanor Day",
   "body": [
     {
       "type": "p",
-      "text": "Astronauts James A.  Lovell Jr."
+      "text": "On Nov.  29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "and Edwin E.  'Buzz' Aldrin Jr."
-    },
-    {
-      "type": "p",
-      "text": "orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA's Gemini program."
+      "text": "com."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Gemini Astronaut Photos Inspired Early Earth Observation Program — a notable development in Space Exploration",
+    "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -124,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Michele Ostovar",
+      "value": "Eleanor Day",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
+      "date": "2026-11-29",
+      "event": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "gemini",
-    "astronaut",
+    "falcon",
+    "launch",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Gemini Astronaut Photos Inspired Early Earth Observation ... | Space Exploration News",
-  "metaDescription": "Astronauts James A. Lovell Jr. and Edwin E. 'Buzz' Aldrin Jr. orbited Earth from November 11 to 15, 1966, on Gemini XII, the final mission of NASA's Gemini p...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, gemini, astronaut, photos, TechNanoAI, emerging tech news",
+  "metaTitle": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission | Space Exploration News",
+  "metaDescription": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appe...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, falcon, launch, cygnus, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794660107189-3",
+  "id": "ai-1795963438125-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug En... | AI News",
-  "excerpt": "A type confusion flaw in PostgreSQL lets a database user who can create objects run code on the server. Updates released yesterday fix it, along with 51 other security flaws. Full protection from this",
-  "date": "2026-11-14",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’ | AI News",
+  "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "postgresql-patches-52-flaws-including-22-year-old-bug-enabling-authent",
-  "sourceLink": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+  "sourceLink": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "A type confusion flaw in PostgreSQL lets a database user who can create objects run code on the server.  Updates released yesterday fix it, along with 51 other security flaws."
+      "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Full protection from this flaw also requires rebuilding any C-language extensions installed on the server. \n\nThe flaw, tracked as CVE-2026-6460, has a CVSS score of 8."
-    },
-    {
-      "type": "p",
-      "text": "8."
+      "text": "According to reporting from Anthony Ha, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RC — a notable development in AI",
+    "Anthropic denies that Claude is ‘trained to sabotage work’ — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -124,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RC",
+      "date": "2026-11-29",
+      "event": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "postgresql",
-    "patches",
+    "anthropic",
+    "denies",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug En... | AI News",
-  "metaDescription": "A type confusion flaw in PostgreSQL lets a database user who can create objects run code on the server. Updates released yesterday fix it, along with 51 othe...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, postgresql, patches, flaws, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Anthropic denies that Claude is ‘trained to sabotage work’ | AI News",
+  "metaDescription": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. LLMs, agents & the race to AGI. Latest A",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, anthropic, denies, that, TechNanoAI, emerging tech news",
+  "featured": true
 }

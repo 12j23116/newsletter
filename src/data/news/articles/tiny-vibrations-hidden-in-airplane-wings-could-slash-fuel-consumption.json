@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1794660113601-2",
+  "id": "robotics-1795963446894-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shan... | Robotics News",
-  "excerpt": "Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store.\nThe post Six AGIBOT G2 Robots Co",
-  "date": "2026-11-14",
+  "title": "Tiny vibrations hidden in airplane wings could slash fuel... | Robotics News",
+  "excerpt": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two major breakthroughs that allow specially engin",
+  "date": "2026-11-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenien",
-  "sourceLink": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/",
-  "sourceName": "Sponsored Content",
+  "slug": "tiny-vibrations-hidden-in-airplane-wings-could-slash-fuel-consumption",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store. \nThe post Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial appeared first on The Robot Report."
+      "text": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption.  Researchers have achieved two major breakthroughs that allow specially engineered materials to suppress the development of turbulence across larger surfaces and a wider range of frequencies."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Sponsored Content, Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store.\nThe post Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "The technology could reduce drag without changing an aircraft’s shape or requiring powered moving components."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store  — a notable development in Robotics",
+    "Tiny vibrations hidden in airplane wings could slash fuel consumption — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "Sponsored Content",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-14",
-      "event": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store ",
+      "date": "2026-11-29",
+      "event": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "agibot",
-    "robots",
+    "vibrations",
+    "hidden",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shan... | Robotics News",
-  "metaDescription": "Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a work...",
-  "keywords": "robotics, humanoid robot, automation, drones, agibot, robots, complete, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Tiny vibrations hidden in airplane wings could slash fuel... | Robotics News",
+  "metaDescription": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two maj...",
+  "keywords": "robotics, humanoid robot, automation, drones, tiny, vibrations, hidden, TechNanoAI, emerging tech news",
+  "featured": true
 }
