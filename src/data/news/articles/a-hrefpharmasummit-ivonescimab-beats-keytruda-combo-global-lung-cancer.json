@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1794748069828-2",
+  "id": "biotech-1796060630216-2",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/promise-molecular-gates-and-what-comes-... | Biotechnology News",
-  "excerpt": "Gate Bioscience is developing a new class of medicines designed to eliminate disease-causing proteins at their source. In this episode of \"The Top Line,\" Gate co-founder and CEO Jordi Mata-Fink, Ph.D.",
-  "date": "2026-11-15",
+  "title": "<a href=\"/pharma/summit-ivonescimab-beats-keytruda-combo-... | Biotechnology News",
+  "excerpt": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the ent",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechpromise-molecular-gates-and-what-comes-next-hreflangenthe",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/promise-molecular-gates-and-what-comes-next",
-  "sourceName": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>, <a href=\"/person/ayla-ellison\" hreflang=\"en\">Ayla Ellison</a>",
+  "slug": "a-hrefpharmasummit-ivonescimab-beats-keytruda-combo-global-lung-cancer",
+  "sourceLink": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+  "sourceName": "<a href=\"/person/angus-liu-0\" hreflang=\"en\">Angus Liu</a>",
   "body": [
     {
       "type": "p",
-      "text": "Gate Bioscience is developing a new class of medicines designed to eliminate disease-causing proteins at their source.  In this episode of \"The Top Line,\" Gate co-founder and CEO Jordi Mata-Fink, Ph."
+      "text": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "D. , discusses the promise of molecular gates, the biotech's expanded partnership with Eli Lilly and its plans to bring the technology into the clinic."
+      "text": "According to reporting from <a href=\"/person/angus-liu-0\" hreflang=\"en\">Angus Liu</a>, Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the entire class—as a potential next-generation oncology backbone.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/promise-molecular-gates-and-what-comes-next\" hreflang=\"en\">The — a notable development in Biotechnology",
+    "<a href=\"/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-tria — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>, <a href=\"/person/ayla-ellison\" hreflang=\"en\">Ayla Ellison</a>",
+      "value": "<a href=\"/person/angus-liu-0\" hreflang=\"en\">Angus Liu</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "<a href=\"/biotech/promise-molecular-gates-and-what-comes-next\" hreflang=\"en\">The",
+      "date": "2026-11-30",
+      "event": "<a href=\"/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-tria",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "biotech",
-    "promise",
+    "pharma",
+    "summit",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/promise-molecular-gates-and-what-comes-... | Biotechnology News",
-  "metaDescription": "Gate Bioscience is developing a new class of medicines designed to eliminate disease-causing proteins at their source. In this episode of \"The Top Line,\" Gat...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, promise, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/pharma/summit-ivonescimab-beats-keytruda-combo-... | Biotechnology News",
+  "metaDescription": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the ...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, pharma, summit, TechNanoAI, emerging tech news",
   "featured": false
 }

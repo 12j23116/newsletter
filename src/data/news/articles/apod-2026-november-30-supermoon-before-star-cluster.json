@@ -1,21 +1,21 @@
 {
-  "id": "space-1794748069334-3",
+  "id": "space-1796060629561-3",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Starship Flight 15: Booster diverts to ocean, but Ship 42... | Space Exploration News",
-  "excerpt": "SpaceX has caught a Starship upper stage for the first time. After 22 and a'\nThe post Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history appeared first on NASASpaceFlight.com.",
-  "date": "2026-11-15",
+  "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster | Space Exploration News",
+  "excerpt": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a diffe",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "starship-flight-15-booster-diverts-to-ocean-but-ship-42-makes-history",
-  "sourceLink": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/",
-  "sourceName": "Ryan Weber",
+  "slug": "apod-2026-november-30-supermoon-before-star-cluster",
+  "sourceLink": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+  "sourceName": "nasa.gov",
   "body": [
     {
       "type": "p",
-      "text": "SpaceX has caught a Starship upper stage for the first time.  After 22 and a'\nThe post Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history appeared first on NASASpaceFlight."
+      "text": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "com."
+      "text": "According to reporting from nasa.gov, APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history — a notable development in Space Exploration",
+    "APOD: 2026 November 30 – Supermoon Before Star Cluster — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Ryan Weber",
+      "value": "nasa.gov",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history",
+      "date": "2026-11-30",
+      "event": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "starship",
-    "flight",
+    "november",
+    "supermoon",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Starship Flight 15: Booster diverts to ocean, but Ship 42... | Space Exploration News",
-  "metaDescription": "SpaceX has caught a Starship upper stage for the first time. After 22 and a'\nThe post Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, starship, flight, booster, TechNanoAI, emerging tech news",
+  "metaTitle": "APOD: 2026 November 30 – Supermoon Before Star Cluster | Space Exploration News",
+  "metaDescription": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of th...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, apod, november, supermoon, TechNanoAI, emerging tech news",
   "featured": false
 }

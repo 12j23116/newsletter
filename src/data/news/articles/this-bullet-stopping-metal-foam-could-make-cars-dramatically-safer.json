@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1794748072609-0",
+  "id": "robotics-1796060633637-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Scientists discover a surprisingly simple way to turn cof... | Robotics News",
-  "excerpt": "Scientists have developed an efficient method to transform used coffee grounds into a potential source of biodiesel while preserving the leftover material for other renewable fuels and valuable chemic",
-  "date": "2026-11-15",
+  "title": "This bullet-stopping metal foam could make cars dramatica... | Robotics News",
+  "excerpt": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energ",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "scientists-discover-a-surprisingly-simple-way-to-turn-coffee-waste-int",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261112025544.htm",
+  "slug": "this-bullet-stopping-metal-foam-could-make-cars-dramatically-safer",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
   "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Scientists have developed an efficient method to transform used coffee grounds into a potential source of biodiesel while preserving the leftover material for other renewable fuels and valuable chemicals.  The discovery could turn millions of tons of discarded coffee waste into a surprisingly useful resource for sustainable energy."
+      "text": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs.  The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Scientists have developed an efficient method to transform used coffee grounds into a potential source of biodiesel while preserving the leftover material for other renewable fuels and valuable chemicals. The discovery could turn millions of tons of discarded coffee waste into a surprisingly useful resource for sustainable energy.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from sciencedaily.com, A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Scientists discover a surprisingly simple way to turn coffee waste into fuel — a notable development in Robotics",
+    "This bullet-stopping metal foam could make cars dramatically safer — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Scientists discover a surprisingly simple way to turn coffee waste into fuel",
+      "date": "2026-11-30",
+      "event": "This bullet-stopping metal foam could make cars dramatically safer",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "scientists",
-    "discover",
+    "bullet",
+    "stopping",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Scientists discover a surprisingly simple way to turn cof... | Robotics News",
-  "metaDescription": "Scientists have developed an efficient method to transform used coffee grounds into a potential source of biodiesel while preserving the leftover material fo...",
-  "keywords": "robotics, humanoid robot, automation, drones, scientists, discover, surprisingly, TechNanoAI, emerging tech news",
+  "metaTitle": "This bullet-stopping metal foam could make cars dramatica... | Robotics News",
+  "metaDescription": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional...",
+  "keywords": "robotics, humanoid robot, automation, drones, this, bullet, stopping, TechNanoAI, emerging tech news",
   "featured": true
 }

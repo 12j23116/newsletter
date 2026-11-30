@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794748073323-3",
+  "id": "quantum-1796060634741-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Who’s News: Strategic Appointments at SemiQon, OrangeQS, ... | Quantum Computing News",
-  "excerpt": "This article announces several strategic appointments in the quantum technology sector. SemiQon appointed Dr. Thierry Botter as CCO, OrangeQS named Raj Badoni as CCO, and IonQ expanded its finance lea",
-  "date": "2026-11-15",
+  "title": "'Ask Inside Quantum Technology' Continues to Expand | Quantum Computing News",
+  "excerpt": "Every page, every email has an 'Ask Inside Quantum Technology' box with a brief description of what the corpus contains. It is important to note from time to time that this corpus is dynamic, and that",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "whos-news-strategic-appointments-at-semiqon-orangeqs-ionq-haiqu-and-ji",
-  "sourceLink": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-semiqon-orangeqs-ionq-haiqu-and-jij/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "8220ask-inside-quantum-technology8221-continues-to-expand",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/ask-inside-quantum-technology-continues-to-expand/",
+  "sourceName": "Brian Siegelwax",
   "body": [
     {
       "type": "p",
-      "text": "This article announces several strategic appointments in the quantum technology sector.  SemiQon appointed Dr."
+      "text": "Every page, every email has an 'Ask Inside Quantum Technology' box with a brief description of what the corpus contains.  It is important to note from time to time that this corpus is dynamic, and that we are continuing to add to it."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Thierry Botter as CCO, OrangeQS named Raj Badoni as CCO, and IonQ expanded its finance leadership with Gary Merrill as CFO and Thomas A.  Austin as CAO."
-    },
-    {
-      "type": "p",
-      "text": "Additionally, Haiqu appointed Kortny Rolston-Duce as Head of Ecosystem Development and Marketing, and Jij named Oren Bernstein as VP of Business Development for North America."
+      "text": "This doesn't mean that we're just adding..."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Who’s News: Strategic Appointments at SemiQon, OrangeQS, IonQ, Haiqu, and Jij — a notable development in Quantum Computing",
+    "'Ask Inside Quantum Technology' Continues to Expand — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -124,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "Brian Siegelwax",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Who’s News: Strategic Appointments at SemiQon, OrangeQS, IonQ, Haiqu, and Jij",
+      "date": "2026-11-30",
+      "event": "'Ask Inside Quantum Technology' Continues to Expand",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "strategic",
-    "appointments",
+    "inside",
+    "quantum",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Who’s News: Strategic Appointments at SemiQon, OrangeQS, ... | Quantum Computing News",
-  "metaDescription": "This article announces several strategic appointments in the quantum technology sector. SemiQon appointed Dr. Thierry Botter as CCO, OrangeQS named Raj Badon...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, news, strategic, appointments, TechNanoAI, emerging tech news",
+  "metaTitle": "'Ask Inside Quantum Technology' Continues to Expand | Quantum Computing News",
+  "metaDescription": "Every page, every email has an 'Ask Inside Quantum Technology' box with a brief description of what the corpus contains. It is important to note from time to...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, inside, quantum, technology, TechNanoAI, emerging tech news",
   "featured": false
 }

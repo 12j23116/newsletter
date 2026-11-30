@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794748068349-3",
+  "id": "ai-1796060628067-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Elon Musk, other tech execs sign petition calling on Nvid... | AI News",
-  "excerpt": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-  "date": "2026-11-15",
+  "title": "New AI-driven chemistry discovery points the way to ‘alie... | AI News",
+  "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstat",
-  "sourceLink": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-  "sourceName": "Anthony Ha",
+  "slug": "new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+  "sourceLink": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "sourceName": "Tim De Chant",
   "body": [
     {
       "type": "p",
-      "text": "The petition had attracted more than 115,000 signatures as of Saturday afternoon."
+      "text": "Google and Molecule. one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, The petition had attracted more than 115,000 signatures as of Saturday afternoon.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Tim De Chant, Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen  — a notable development in AI",
+    "New AI-driven chemistry discovery points the way to ‘alien science’ — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anthony Ha",
+      "value": "Tim De Chant",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen ",
+      "date": "2026-11-30",
+      "event": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "other",
-    "execs",
+    "driven",
+    "chemistry",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Elon Musk, other tech execs sign petition calling on Nvid... | AI News",
-  "metaDescription": "The petition had attracted more than 115,000 signatures as of Saturday afternoon. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechN",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, elon, musk, other, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "New AI-driven chemistry discovery points the way to ‘alie... | AI News",
+  "metaDescription": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything f...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, driven, chemistry, discovery, TechNanoAI, emerging tech news",
+  "featured": true
 }

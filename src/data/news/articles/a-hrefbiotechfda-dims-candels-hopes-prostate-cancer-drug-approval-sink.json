@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1794748069828-5",
+  "id": "biotech-1796060630216-3",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/research/researchers-identify-protein-panel-blo... | Biotechnology News",
-  "excerpt": "By the time a neurodegenerative condition has been diagnosed, it's often too late. At the point of detection, the disease may already be causing irreversible damage, fueling an urgent search for ways ",
-  "date": "2026-11-15",
+  "title": "<a href=\"/biotech/fda-dims-candels-hopes-prostate-cancer-... | Biotechnology News",
+  "excerpt": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefresearchresearchers-identify-protein-panel-blood-improve-als-det",
-  "sourceLink": "https://www.fiercebiotech.com/research/researchers-identify-protein-panel-blood-improve-als-detection",
-  "sourceName": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+  "slug": "a-hrefbiotechfda-dims-candels-hopes-prostate-cancer-drug-approval-sink",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
+  "sourceName": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
   "body": [
     {
       "type": "p",
-      "text": "By the time a neurodegenerative condition has been diagnosed, it's often too late.  At the point of detection, the disease may already be causing irreversible damage, fueling an urgent search for ways to identify biological clues earlier and track their progression."
+      "text": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>, By the time a neurodegenerative condition has been diagnosed, it's often too late. At the point of detection, the disease may already be causing irreversible damage, fueling an urgent search for ways to identify biological clues earlier and track their progression.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from <a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>, The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/research/researchers-identify-protein-panel-blood-improve-als-detectio — a notable development in Biotechnology",
+    "<a href=\"/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-s — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+      "value": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "<a href=\"/research/researchers-identify-protein-panel-blood-improve-als-detectio",
+      "date": "2026-11-30",
+      "event": "<a href=\"/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-s",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "research",
-    "researchers",
+    "biotech",
+    "candels",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/research/researchers-identify-protein-panel-blo... | Biotechnology News",
-  "metaDescription": "By the time a neurodegenerative condition has been diagnosed, it's often too late. At the point of detection, the disease may already be causing irreversible...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, research, researchers, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/biotech/fda-dims-candels-hopes-prostate-cancer-... | Biotechnology News",
+  "metaDescription": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disea...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, dims, TechNanoAI, emerging tech news",
   "featured": false
 }

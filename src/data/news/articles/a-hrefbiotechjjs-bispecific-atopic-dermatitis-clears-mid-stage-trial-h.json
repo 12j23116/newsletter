@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1794748069828-4",
+  "id": "biotech-1796060630215-1",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/cellectis-will-shed-70-workforce-part-v... | Biotechnology News",
-  "excerpt": "Cellectis’ pivot from allogeneic CAR-Ts to in vivo therapies is set to come at the expense of 70% of its workforce.",
-  "date": "2026-11-15",
+  "title": "<a href=\"/biotech/jjs-bispecific-atopic-dermatitis-clears... | Biotechnology News",
+  "excerpt": "A bispecific antibody Johnson  Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechcellectis-will-shed-70-workforce-part-vivo-pivot-hreflang",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/cellectis-will-shed-70-workforce-part-vivo-pivot",
-  "sourceName": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
+  "slug": "a-hrefbiotechjjs-bispecific-atopic-dermatitis-clears-mid-stage-trial-h",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+  "sourceName": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
   "body": [
     {
       "type": "p",
-      "text": "Cellectis’ pivot from allogeneic CAR-Ts to in vivo therapies is set to come at the expense of 70% of its workforce."
+      "text": "A bispecific antibody Johnson  Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>, Cellectis’ pivot from allogeneic CAR-Ts to in vivo therapies is set to come at the expense of 70% of its workforce.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from <a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>, A bispecific antibody Johnson  Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/cellectis-will-shed-70-workforce-part-vivo-pivot\" hreflang=\"en — a notable development in Biotechnology",
+    "<a href=\"/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial\" hrefl — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
+      "value": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "<a href=\"/biotech/cellectis-will-shed-70-workforce-part-vivo-pivot\" hreflang=\"en",
+      "date": "2026-11-30",
+      "event": "<a href=\"/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial\" hrefl",
       "current": true
     },
     {
@@ -192,7 +192,7 @@
     "biotechnology",
     "CRISPR",
     "biotech",
-    "cellectis",
+    "bispecific",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/cellectis-will-shed-70-workforce-part-v... | Biotechnology News",
-  "metaDescription": "Cellectis’ pivot from allogeneic CAR-Ts to in vivo therapies is set to come at the expense of 70% of its workforce. CRISPR, mRNA & lab-grown organs. Latest Biot",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, cellectis, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/biotech/jjs-bispecific-atopic-dermatitis-clears... | Biotechnology News",
+  "metaDescription": "A bispecific antibody Johnson  Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis.",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, bispecific, TechNanoAI, emerging tech news",
   "featured": false
 }

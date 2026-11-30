@@ -1,21 +1,21 @@
 {
-  "id": "space-1794748069333-0",
+  "id": "space-1796060629560-2",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Starship returns to Starbase and a successful tower catch | Space Exploration News",
-  "excerpt": "The catch occurred at 3:20 p.m. CST (2120 UTC) after Ship 42 reentered the atmosphere over the Pacific Ocean and made a supersonic flight across Mexico and the South West United States.",
-  "date": "2026-11-15",
+  "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy | Space Exploration News",
+  "excerpt": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50'\nThe post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFli",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "starship-returns-to-starbase-and-a-successful-tower-catch",
-  "sourceLink": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
-  "sourceName": "Spaceflight Now",
+  "slug": "isar-aerospace-unveils-50-ton-reusable-spectrum-super-heavy",
+  "sourceLink": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+  "sourceName": "Chris Bergin",
   "body": [
     {
       "type": "p",
-      "text": "The catch occurred at 3:20 p. m."
+      "text": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50'\nThe post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight. com."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "CST (2120 UTC) after Ship 42 reentered the atmosphere over the Pacific Ocean and made a supersonic flight across Mexico and the South West United States."
+      "text": "According to reporting from Chris Bergin, Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50'\nThe post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Starship returns to Starbase and a successful tower catch — a notable development in Space Exploration",
+    "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Spaceflight Now",
+      "value": "Chris Bergin",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Starship returns to Starbase and a successful tower catch",
+      "date": "2026-11-30",
+      "event": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "starship",
-    "returns",
+    "aerospace",
+    "unveils",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Starship returns to Starbase and a successful tower catch | Space Exploration News",
-  "metaDescription": "The catch occurred at 3:20 p.m. CST (2120 UTC) after Ship 42 reentered the atmosphere over the Pacific Ocean and made a supersonic flight across Mexico and t...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, starship, returns, starbase, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy | Space Exploration News",
+  "metaDescription": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50'\nThe post Isar Aerospace unveils 50-ton reusable Spectrum...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, isar, aerospace, unveils, TechNanoAI, emerging tech news",
+  "featured": false
 }

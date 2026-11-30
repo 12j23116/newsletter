@@ -1,16 +1,16 @@
 {
-  "id": "quantum-1794748073322-0",
+  "id": "quantum-1796060634741-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
   "title": "IQT Sunday Edition | Quantum Computing News",
   "excerpt": "Traditional reporting brought to you by the most trusted dragon in the world, IQT Sunday Edition delivers a straightforward, authoritative summary of national and international mainstream media covera",
-  "date": "2026-11-15",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
   "slug": "iqt-sunday-edition",
-  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/iqt-sunday-edition-12/",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/iqt-sunday-edition-14/",
   "sourceName": "Brian Siegelwax",
   "body": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "VC G..."
+      "text": "Quan..."
     },
     {
       "type": "h2",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-11-30",
       "event": "IQT Sunday Edition",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "IQT Sunday Edition | Quantum Computing News",
   "metaDescription": "Traditional reporting brought to you by the most trusted dragon in the world, IQT Sunday Edition delivers a straightforward, authoritative summary of nationa...",
   "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, sunday, edition, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }

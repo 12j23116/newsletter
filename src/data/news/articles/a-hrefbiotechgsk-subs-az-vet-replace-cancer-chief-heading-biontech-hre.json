@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1794748069827-0",
+  "id": "biotech-1796060630215-0",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/pharma/fda-rejects-summit-therapeutics-pd-1-veg... | Biotechnology News",
-  "excerpt": "The FDA has issued a complete response letter to Summit Therapeutics, derailing the immediate U.S. launch of a drug class that many industry heavyweights believe could eventually dethrone Merck  Co.’s",
-  "date": "2026-11-15",
+  "title": "<a href=\"/biotech/gsk-subs-az-vet-replace-cancer-chief-he... | Biotechnology News",
+  "excerpt": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefpharmafda-rejects-summit-therapeutics-pd-1-vegf-ivonescimab-nscl",
-  "sourceLink": "https://www.fiercebiotech.com/pharma/fda-rejects-summit-therapeutics-pd-1-vegf-ivonescimab-nsclc",
-  "sourceName": "<a href=\"/person/angus-liu-0\" hreflang=\"en\">Angus Liu</a>",
+  "slug": "a-hrefbiotechgsk-subs-az-vet-replace-cancer-chief-heading-biontech-hre",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+  "sourceName": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
   "body": [
     {
       "type": "p",
-      "text": "The FDA has issued a complete response letter to Summit Therapeutics, derailing the immediate U. S."
+      "text": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U. K."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "launch of a drug class that many industry heavyweights believe could eventually dethrone Merck  Co. ’s Keytruda."
+      "text": "-based drugmaker AstraZeneca."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/pharma/fda-rejects-summit-therapeutics-pd-1-vegf-ivonescimab-nsclc\" hr — a notable development in Biotechnology",
+    "<a href=\"/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflan — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/angus-liu-0\" hreflang=\"en\">Angus Liu</a>",
+      "value": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "<a href=\"/pharma/fda-rejects-summit-therapeutics-pd-1-vegf-ivonescimab-nsclc\" hr",
+      "date": "2026-11-30",
+      "event": "<a href=\"/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflan",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "pharma",
-    "rejects",
+    "biotech",
+    "replace",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/pharma/fda-rejects-summit-therapeutics-pd-1-veg... | Biotechnology News",
-  "metaDescription": "The FDA has issued a complete response letter to Summit Therapeutics, derailing the immediate U.S. launch of a drug class that many industry heavyweights bel...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, pharma, rejects, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/biotech/gsk-subs-az-vet-replace-cancer-chief-he... | Biotechnology News",
+  "metaDescription": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca.",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, subs, TechNanoAI, emerging tech news",
   "featured": true
 }

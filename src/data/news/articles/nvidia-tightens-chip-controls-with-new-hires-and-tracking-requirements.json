@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794748068347-0",
+  "id": "ai-1796060628068-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Italy Fines Meta €805 Million Over Facebook's Android Gal... | AI News",
-  "excerpt": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post.\n\nThe Garante, Italy's data protection a",
-  "date": "2026-11-15",
-  "readTime": "4 min",
+  "title": "Nvidia tightens chip controls with new hires and tracking... | AI News",
+  "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+  "date": "2026-11-30",
+  "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "italy-fines-meta-805-million-over-facebooks-android-gallery-access-wit",
-  "sourceLink": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+  "sourceLink": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "sourceName": "Russell Brandom",
   "body": [
     {
       "type": "p",
-      "text": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post. \n\nThe Garante, Italy's data protection authority, found that the feature was enabled by default and that the app accessed Italian users' photos, videos, and related metadata without their explicit consent."
+      "text": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post.\n\nThe Garante, Italy's data protection authority, found that the feature was enabled by default and that the app accessed Italian users' photos, videos, and related metadata without their explicit consent.\n\nThe company has 60 days to. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Russell Brandom, \"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Exp — a notable development in AI",
+    "Nvidia tightens chip controls with new hires and tracking requirements — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Russell Brandom",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Exp",
+      "date": "2026-11-30",
+      "event": "Nvidia tightens chip controls with new hires and tracking requirements",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "italy",
-    "fines",
+    "nvidia",
+    "tightens",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Italy Fines Meta €805 Million Over Facebook's Android Gal... | AI News",
-  "metaDescription": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to po...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, italy, fines, meta, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Nvidia tightens chip controls with new hires and tracking... | AI News",
+  "metaDescription": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said. LLMs, agents & the race to AGI. Latest AI",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, nvidia, tightens, chip, TechNanoAI, emerging tech news",
+  "featured": false
 }

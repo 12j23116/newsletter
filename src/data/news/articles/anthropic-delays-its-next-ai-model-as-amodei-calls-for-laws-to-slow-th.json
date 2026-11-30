@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794748068350-5",
+  "id": "ai-1796060628069-5",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit | AI News",
-  "excerpt": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-  "date": "2026-11-15",
+  "title": "Anthropic delays its next AI model as Amodei calls for la... | AI News",
+  "excerpt": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "asian-governments-react-to-nvidia-ceo-jensen-huangs-exit",
-  "sourceLink": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-  "sourceName": "Kate Park",
+  "slug": "anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-th",
+  "sourceLink": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "sourceName": "Rebecca Bellan",
   "body": [
     {
       "type": "p",
-      "text": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations."
+      "text": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Kate Park, Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Rebecca Bellan, Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Asian governments react to Nvidia CEO Jensen Huang’s exit — a notable development in AI",
+    "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Kate Park",
+      "value": "Rebecca Bellan",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
+      "date": "2026-11-30",
+      "event": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "asian",
-    "governments",
+    "anthropic",
+    "delays",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Asian governments react to Nvidia CEO Jensen Huang’s exit | AI News",
-  "metaDescription": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, asian, governments, react, TechNanoAI, emerging tech news",
+  "metaTitle": "Anthropic delays its next AI model as Amodei calls for la... | AI News",
+  "metaDescription": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, anthropic, delays, next, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1794748073323-1",
+  "id": "quantum-1796060634741-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Physicists use laser light to unlock a crystal's hidden e... | Quantum Computing News",
-  "excerpt": "Scientists have discovered how to use flashes of laser light to organize tiny electrical regions inside a crystal, solving a decades-old mystery about how the material behaves. The laser-induced align",
-  "date": "2026-11-15",
+  "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Q... | Quantum Computing News",
+  "excerpt": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. They extended the coherence lifetime of a lo",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "physicists-use-laser-light-to-unlock-a-crystal039s-hidden-electrical-p",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261112230500.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-",
+  "sourceLink": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+  "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Scientists have discovered how to use flashes of laser light to organize tiny electrical regions inside a crystal, solving a decades-old mystery about how the material behaves.  The laser-induced alignment lasts just a trillionth of a second, but the breakthrough could open the door to new ways of processing and storing information."
+      "text": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities.  They extended the coherence lifetime of a logical bosonic qubit beyond the best physical qubit in the same device, using microwave control drives and engineered dissipation instead of traditional active error correction."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Scientists have discovered how to use flashes of laser light to organize tiny electrical regions inside a crystal, solving a decades-old mystery about how the material behaves. The laser-induced alignment lasts just a trillionth of a second, but the breakthrough could open the door to new ways of processing and storing information.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "This breakthrough was published in companion studies in Nature Physics."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Physicists use laser light to unlock a crystal's hidden electrical powers — a notable development in Quantum Computing",
+    "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Mohamed Abdel-Kareem",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Physicists use laser light to unlock a crystal's hidden electrical powers",
+      "date": "2026-11-30",
+      "event": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "physicists",
-    "laser",
+    "research",
+    "teams",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Physicists use laser light to unlock a crystal's hidden e... | Quantum Computing News",
-  "metaDescription": "Scientists have discovered how to use flashes of laser light to organize tiny electrical regions inside a crystal, solving a decades-old mystery about how th...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, physicists, laser, light, TechNanoAI, emerging tech news",
+  "metaTitle": "Two Research Teams Achieve Beyond-Break-Even Autonomous Q... | Quantum Computing News",
+  "metaDescription": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. T...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, research, teams, achieve, TechNanoAI, emerging tech news",
   "featured": false
 }

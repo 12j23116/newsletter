@@ -1,21 +1,21 @@
 {
-  "id": "ai-1794748068348-1",
+  "id": "ai-1796060628068-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Cla... | AI News",
-  "excerpt": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks",
-  "date": "2026-11-15",
-  "readTime": "4 min",
+  "title": "Google backtracks on controversial AI training policy | AI News",
+  "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+  "date": "2026-11-30",
+  "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-exte",
-  "sourceLink": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "google-backtracks-on-controversial-ai-training-policy",
+  "sourceLink": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "sourceName": "Sarah Perez",
   "body": [
     {
       "type": "p",
-      "text": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI. \n\n\"An attacker obtained an access key we had issued to Fireworks,\" Cursor said in a Friday update."
+      "text": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI.\n\n\"An attacker obtained an access key we had issued to Fireworks,\" Cursor said in a Friday update. \"The key was exposed by Fireworks, and the attacker used it to copy data from a read-only. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Sarah Perez, The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Inci — a notable development in AI",
+    "Google backtracks on controversial AI training policy — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Sarah Perez",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Inci",
+      "date": "2026-11-30",
+      "event": "Google backtracks on controversial AI training policy",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "cursor",
-    "stolen",
+    "google",
+    "backtracks",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Cla... | AI News",
-  "metaDescription": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed ...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, cursor, says, stolen, TechNanoAI, emerging tech news",
+  "metaTitle": "Google backtracks on controversial AI training policy | AI News",
+  "metaDescription": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, google, backtracks, controversial, TechNanoAI, emerging tech news",
   "featured": false
 }

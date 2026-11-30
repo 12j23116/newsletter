@@ -1,21 +1,21 @@
 {
-  "id": "av-1794748073120-0",
+  "id": "av-1796060634312-0",
   "topic": "av",
   "topicLabel": "Autonomous Vehicles",
   "topicColor": "#8b5cf6",
-  "title": "Tesla opens Cybercab pre-orders ‘for personal use,’ with ... | Autonomous Vehicles News",
-  "excerpt": "Even Elon Musk said the monthly fee is \"too high.\"",
-  "date": "2026-11-15",
+  "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe... | Autonomous Vehicles News",
+  "excerpt": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+  "date": "2026-11-30",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/006-av-autonomous-vehicle.webp",
-  "slug": "tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions",
-  "sourceLink": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
-  "sourceName": "Anthony Ha",
+  "slug": "the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
+  "sourceLink": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+  "sourceName": "Tim De Chant",
   "body": [
     {
       "type": "p",
-      "text": "Even Elon Musk said the monthly fee is \"too high."
+      "text": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag.  But that advantage may not last."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, Even Elon Musk said the monthly fee is \"too high.\". The development represents a notable step forward in the Autonomous Vehicles landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Tim De Chant, The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.. The development represents a notable step forward in the Autonomous Vehicles landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Tesla opens Cybercab pre-orders ‘for personal use,’ with geo restrictions and a  — a notable development in Autonomous Vehicles",
+    "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long — a notable development in Autonomous Vehicles",
     "The autonomous vehicles sector continues to accelerate, with robotaxis & level 4 autonomy driving rapid progress",
     "Industry context: Autonomous vehicles are scaling commercially, with robotaxi services operating in 40+ cities and Lev...",
     "Challenges remain: Edge case handling in dense urban environments, regulatory frameworks for driver...",
@@ -120,7 +120,7 @@
       "change": "Robotaxis & Level 4 autonomy"
     },
     {
-      "value": "Anthony Ha",
+      "value": "Tim De Chant",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-15",
-      "event": "Tesla opens Cybercab pre-orders ‘for personal use,’ with geo restrictions and a ",
+      "date": "2026-11-30",
+      "event": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "autonomous vehicles",
     "self-driving",
-    "tesla",
-    "opens",
+    "cadillac",
+    "vistiq",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Tesla opens Cybercab pre-orders ‘for personal use,’ with ... | Autonomous Vehicles News",
-  "metaDescription": "Even Elon Musk said the monthly fee is \"too high.\" Robotaxis & Level 4 autonomy. Latest Autonomous Vehicles developments and analysis from TechNanoAI.",
-  "keywords": "autonomous vehicles, self-driving, robotaxi, AV, tesla, opens, cybercab, TechNanoAI, emerging tech news",
+  "metaTitle": "The Cadillac Vistiq is a luxuriously good deal, but maybe... | Autonomous Vehicles News",
+  "metaDescription": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+  "keywords": "autonomous vehicles, self-driving, robotaxi, AV, cadillac, vistiq, luxuriously, TechNanoAI, emerging tech news",
   "featured": true
 }
