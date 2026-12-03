@@ -1,11 +1,11 @@
 {
-  "id": "bci-1795013177894-0",
+  "id": "bci-1796277193638-4",
   "topic": "bci",
   "topicLabel": "Brain-Computer Interfaces",
   "topicColor": "#0ea5e9",
   "title": "Putting a spotlight on AI, society, and humanity | Brain-Computer Interfaces News",
   "excerpt": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
-  "date": "2026-11-18",
+  "date": "2026-12-03",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/005-bci-neural-link.webp",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-03",
       "event": "Putting a spotlight on AI, society, and humanity",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "Putting a spotlight on AI, society, and humanity | Brain-Computer Interfaces News",
   "metaDescription": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
   "keywords": "brain-computer interface, BCI, neural implant, Neuralink, putting, spotlight, society, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }
