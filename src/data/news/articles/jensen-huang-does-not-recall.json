@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795269166340-1",
+  "id": "ai-1796568731777-4",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via... | AI News",
-  "excerpt": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG.\n\nThe GnuPG project warned yesterday that t",
-  "date": "2026-11-21",
+  "title": "Jensen Huang does not recall | AI News",
+  "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "gnupg-warns-critical-gpgme-flaw-could-expose-app-data-via-malicious-op",
-  "sourceLink": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "jensen-huang-does-not-recall",
+  "sourceLink": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. \n\nThe GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released fixed versions."
+      "text": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The bug, tracked as CVE-2026-129975, affects all software that uses GPGME before version 2. 3."
+      "text": "According to reporting from Anthony Ha, Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys — a notable development in AI",
+    "Jensen Huang does not recall — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+      "date": "2026-12-06",
+      "event": "Jensen Huang does not recall",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "gnupg",
-    "warns",
+    "jensen",
+    "huang",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via... | AI News",
-  "metaDescription": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG....",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, gnupg, warns, critical, TechNanoAI, emerging tech news",
+  "metaTitle": "Jensen Huang does not recall | AI News",
+  "metaDescription": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, jensen, huang, does, TechNanoAI, emerging tech news",
   "featured": false
 }

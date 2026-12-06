@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795269173496-1",
+  "id": "quantum-1796568737469-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Qubit Pharmaceuticals and Sorbonne Université Develop Pol... | Quantum Computing News",
-  "excerpt": "Researchers from Qubit Pharmaceuticals and Sorbonne Université have developed a new method for quantum chemistry, introducing a polynomial-scaling algebraic framework to construct and verify Minimal C",
-  "date": "2026-11-21",
+  "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure ... | Quantum Computing News",
+  "excerpt": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre. This project combines advan",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qubit-pharmaceuticals-and-sorbonne-universit-develop-polynomial-time-l",
-  "sourceLink": "https://quantumcomputingreport.com/qubit-pharmaceuticals-and-sorbonne-universite-develop-polynomial-time-lie-algebra-generator-pool-construction-for-quantum-chemistry/",
+  "slug": "aegiq-secures-14-million-182-million-usd-uk-proqure-contract-to-build-",
+  "sourceLink": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Researchers from Qubit Pharmaceuticals and Sorbonne Université have developed a new method for quantum chemistry, introducing a polynomial-scaling algebraic framework to construct and verify Minimal Complete Pools (MCPs) for variational quantum eigensolvers (VQE).  This approach significantly reduces computational overhead, as demonstrated by GPU-accelerated benchmarks on the Jean Zay supercomputer."
+      "text": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre.  This project combines advanced photon sources and silicon photonics with a focus on integrating with high-performance computing."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The team has open-sourced their C++ and CUDA routines for MCP verification on GitHub."
+      "text": "The testbed aims to validate quantum computing for various industries and prepare for future large-scale procurement. \nThe post Aegiq Secures £14 Million ($18."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebr — a notable development in Quantum Computing",
+    "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack- — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebr",
+      "date": "2026-12-06",
+      "event": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qubit",
-    "pharmaceuticals",
+    "aegiq",
+    "secures",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Qubit Pharmaceuticals and Sorbonne Université Develop Pol... | Quantum Computing News",
-  "metaDescription": "Researchers from Qubit Pharmaceuticals and Sorbonne Université have developed a new method for quantum chemistry, introducing a polynomial-scaling algebraic ...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qubit, pharmaceuticals, sorbonne, TechNanoAI, emerging tech news",
+  "metaTitle": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure ... | Quantum Computing News",
+  "metaDescription": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Co...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, aegiq, secures, million, TechNanoAI, emerging tech news",
   "featured": false
 }

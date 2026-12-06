@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795269173497-4",
+  "id": "quantum-1796568737468-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Harvard, QuEra, and Caltech Design Single-Shot Magic Stat... | Quantum Computing News",
-  "excerpt": "Researchers from Harvard, QuEra, and Caltech have developed a new fault-tolerant quantum magic state factory architecture for qLDPC codes. This new design reduces space-time resource costs by 10x to 4",
-  "date": "2026-11-21",
+  "title": "The same physics that holds matter together could be driv... | Quantum Computing News",
+  "excerpt": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energ",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "harvard-quera-and-caltech-design-single-shot-magic-state-factories-for",
-  "sourceLink": "https://quantumcomputingreport.com/harvard-quera-and-caltech-design-single-shot-magic-state-factories-for-quantum-ldpc-codes-with-10-40x-lower-overhead/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "the-same-physics-that-holds-matter-together-could-be-driving-the-unive",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Researchers from Harvard, QuEra, and Caltech have developed a new fault-tolerant quantum magic state factory architecture for qLDPC codes.  This new design reduces space-time resource costs by 10x to 40x compared to existing methods."
+      "text": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation.  Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The factory utilizes 3D and 4D balanced-product codes and can achieve logical error rates as low as 10^-9."
+      "text": "According to reporting from sciencedaily.com, One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Harvard, QuEra, and Caltech Design Single-Shot Magic State Factories for Quantum — a notable development in Quantum Computing",
+    "The same physics that holds matter together could be driving the universe apart — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Harvard, QuEra, and Caltech Design Single-Shot Magic State Factories for Quantum",
+      "date": "2026-12-06",
+      "event": "The same physics that holds matter together could be driving the universe apart",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "harvard",
-    "quera",
+    "physics",
+    "holds",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Harvard, QuEra, and Caltech Design Single-Shot Magic Stat... | Quantum Computing News",
-  "metaDescription": "Researchers from Harvard, QuEra, and Caltech have developed a new fault-tolerant quantum magic state factory architecture for qLDPC codes. This new design re...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, harvard, quera, caltech, TechNanoAI, emerging tech news",
+  "metaTitle": "The same physics that holds matter together could be driv... | Quantum Computing News",
+  "metaDescription": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the Univ...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, same, physics, that, TechNanoAI, emerging tech news",
   "featured": false
 }

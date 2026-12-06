@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795269166342-5",
+  "id": "ai-1796568731776-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Daniel Ek backs AI researcher's fusion power startup. Her... | AI News",
-  "excerpt": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-  "date": "2026-11-21",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabil... | AI News",
+  "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "daniel-ek-backs-ai-researcher8217s-fusion-power-startup-here8217s-what",
-  "sourceLink": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-  "sourceName": "Tim De Chant",
+  "slug": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-a",
+  "sourceLink": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher.  Here's what the startup is building."
+      "text": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Tim De Chant, Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Anthony Ha, OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Daniel Ek backs AI researcher's fusion power startup. Here's what they're buildi — a notable development in AI",
+    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Tim De Chant",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Daniel Ek backs AI researcher's fusion power startup. Here's what they're buildi",
+      "date": "2026-12-06",
+      "event": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "daniel",
-    "backs",
+    "openai",
+    "anthropic",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Daniel Ek backs AI researcher's fusion power startup. Her... | AI News",
-  "metaDescription": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, daniel, backs, researcher, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "OpenAI and Anthropic say newfound cryptography vulnerabil... | AI News",
+  "metaDescription": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, anthropic, newfound, TechNanoAI, emerging tech news",
+  "featured": true
 }

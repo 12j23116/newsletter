@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795269173496-2",
+  "id": "quantum-1796568737469-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL De... | Quantum Computing News",
-  "excerpt": "Researchers from Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL successfully demonstrated 3D protein hydration-site prediction on IBM Heron quantum processors, utilizing up to 123 qubits to id",
-  "date": "2026-11-21",
+  "title": "UK Government and 10 Enterprise Partners Publish Quantum ... | Quantum Computing News",
+  "excerpt": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantu",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qubit-pharmaceuticals-sorbonne-universit-and-q-ctrl-demonstrate-3d-pro",
-  "sourceLink": "https://quantumcomputingreport.com/qubit-pharmaceuticals-sorbonne-universite-and-q-ctrl-demonstrate-3d-protein-hydration-site-prediction-on-ibm-heron-processors/",
+  "slug": "uk-government-and-10-enterprise-partners-publish-quantum-growth-allian",
+  "sourceLink": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Researchers from Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL successfully demonstrated 3D protein hydration-site prediction on IBM Heron quantum processors, utilizing up to 123 qubits to identify optimal water placements in drug-target proteins.  Their quantum approach outperformed classical methods in certain scenarios, finding lower-energy solutions and achieving higher optimal sampling probabilities."
+      "text": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance.  This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantum computing and aggregate demand requirements for quantum sensing, networking, and timing technologies."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers from Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL successfully demonstrated 3D protein hydration-site prediction on IBM Heron quantum processors, utilizing up to 123 qubits to identify optimal water placements in drug-target proteins. Their quantum approach outperformed classical methods in certain scenarios, finding lower-energy solutions and achieving higher optimal sampling probabilities. This research paves the way for practical computer-aided drug discovery, with proje. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "The alliance will publish initial priority areas and end-user specifications by summer 2027 to guide future public investment."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hy — a notable development in Quantum Computing",
+    "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Stateme — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hy",
+      "date": "2026-12-06",
+      "event": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Stateme",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qubit",
-    "pharmaceuticals",
+    "government",
+    "enterprise",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL De... | Quantum Computing News",
-  "metaDescription": "Researchers from Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL successfully demonstrated 3D protein hydration-site prediction on IBM Heron quantum p...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qubit, pharmaceuticals, sorbonne, TechNanoAI, emerging tech news",
+  "metaTitle": "UK Government and 10 Enterprise Partners Publish Quantum ... | Quantum Computing News",
+  "metaDescription": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, a...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, government, enterprise, partners, TechNanoAI, emerging tech news",
   "featured": false
 }

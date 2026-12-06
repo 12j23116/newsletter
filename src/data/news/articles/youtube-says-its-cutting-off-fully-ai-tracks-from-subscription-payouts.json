@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795269166341-4",
+  "id": "ai-1796568731776-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws ... | AI News",
-  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited",
-  "date": "2026-11-21",
+  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subs... | AI News",
+  "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-at",
-  "sourceLink": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+  "sourceLink": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "The U. S."
+      "text": "YouTube stopped short of removing or fully demonetizing AI-generated music."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. \n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-129448 (CVSS score: 9."
+      "text": "According to reporting from Anthony Ha, YouTube stopped short of removing or fully demonetizing AI-generated music.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Em — a notable development in AI",
+    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Em",
+      "date": "2026-12-06",
+      "event": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "hackers",
-    "exploit",
+    "youtube",
+    "cutting",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws ... | AI News",
-  "metaDescription": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Bro...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, hackers, exploit, critical, TechNanoAI, emerging tech news",
+  "metaTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subs... | AI News",
+  "metaDescription": "YouTube stopped short of removing or fully demonetizing AI-generated music. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechNanoAI.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, youtube, says, cutting, TechNanoAI, emerging tech news",
   "featured": false
 }

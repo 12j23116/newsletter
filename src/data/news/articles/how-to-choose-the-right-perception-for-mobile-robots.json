@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1795269172265-2",
+  "id": "robotics-1796568736488-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "MassRobotics launching marine robotics facility on Boston... | Robotics News",
-  "excerpt": "MassRobotics plans to open the marine-focused facility in early 2028, with programming starting throughout 2027.\nThe post MassRobotics launching marine robotics facility on Boston Harbor appeared firs",
-  "date": "2026-11-21",
+  "title": "How to choose the right perception for mobile robots | Robotics News",
+  "excerpt": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.\nThe post How to choose the right perception for mobile robo",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "massrobotics-launching-marine-robotics-facility-on-boston-harbor",
-  "sourceLink": "https://www.therobotreport.com/massrobotics-launching-marine-robotics-facility-on-boston-harbor/",
-  "sourceName": "The Robot Report Staff",
+  "slug": "how-to-choose-the-right-perception-for-mobile-robots",
+  "sourceLink": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+  "sourceName": "David Chen",
   "body": [
     {
       "type": "p",
-      "text": "MassRobotics plans to open the marine-focused facility in early 2028, with programming starting throughout 2027. \nThe post MassRobotics launching marine robotics facility on Boston Harbor appeared first on The Robot Report."
+      "text": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. \nThe post How to choose the right perception for mobile robots appeared first on The Robot Report."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from The Robot Report Staff, MassRobotics plans to open the marine-focused facility in early 2028, with programming starting throughout 2027.\nThe post MassRobotics launching marine robotics facility on Boston Harbor appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from David Chen, Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.\nThe post How to choose the right perception for mobile robots appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "MassRobotics launching marine robotics facility on Boston Harbor — a notable development in Robotics",
+    "How to choose the right perception for mobile robots — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "The Robot Report Staff",
+      "value": "David Chen",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "MassRobotics launching marine robotics facility on Boston Harbor",
+      "date": "2026-12-06",
+      "event": "How to choose the right perception for mobile robots",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "massrobotics",
-    "launching",
+    "choose",
+    "right",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "MassRobotics launching marine robotics facility on Boston... | Robotics News",
-  "metaDescription": "MassRobotics plans to open the marine-focused facility in early 2028, with programming starting throughout 2027.\nThe post MassRobotics launching marine robot...",
-  "keywords": "robotics, humanoid robot, automation, drones, massrobotics, launching, marine, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "How to choose the right perception for mobile robots | Robotics News",
+  "metaDescription": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.\nThe post How to ...",
+  "keywords": "robotics, humanoid robot, automation, drones, choose, right, perception, TechNanoAI, emerging tech news",
+  "featured": true
 }

@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795269166340-3",
+  "id": "ai-1796568731776-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Signal Blocks AI Agents From Reading Private Chats via Sc... | AI News",
-  "excerpt": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is",
-  "date": "2026-11-21",
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weakne... | AI News",
+  "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during ",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "signal-blocks-ai-agents-from-reading-private-chats-via-screenshots-on-",
-  "sourceLink": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+  "slug": "openai-and-anthropic-confirm-internet-cryptography-weaknesses-found-du",
+  "sourceLink": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete."
+      "text": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U. S."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\"\n\nThe feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "government warning, the two companies said today.  The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on."
+    },
+    {
+      "type": "p",
+      "text": "\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android an — a notable development in AI",
+    "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Mo — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android an",
+      "date": "2026-12-06",
+      "event": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Mo",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "signal",
-    "blocks",
+    "openai",
+    "anthropic",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Signal Blocks AI Agents From Reading Private Chats via Sc... | AI News",
-  "metaDescription": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS d...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, signal, blocks, agents, TechNanoAI, emerging tech news",
+  "metaTitle": "OpenAI and Anthropic Confirm Internet Cryptography Weakne... | AI News",
+  "metaDescription": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. Th...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, anthropic, confirm, TechNanoAI, emerging tech news",
   "featured": false
 }

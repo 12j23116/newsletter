@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795269173497-5",
+  "id": "quantum-1796568737468-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "QuEra Computing and NVIDIA Introduce PPVM Open-Source Dig... | Quantum Computing News",
-  "excerpt": "QuEra Computing and NVIDIA have introduced PPVM, an open-source digital-twin simulation framework for quantum processors. PPVM unifies generalized stabilizer tableau simulation with Heisenberg-picture",
-  "date": "2026-11-21",
+  "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD)... | Quantum Computing News",
+  "excerpt": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptog",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "quera-computing-and-nvidia-introduce-ppvm-open-source-digital-twin-sim",
-  "sourceLink": "https://quantumcomputingreport.com/quera-computing-and-nvidia-introduce-ppvm-open-source-digital-twin-simulation-framework-for-quantum-processors/",
+  "slug": "creotech-quantum-signs-pln-11-million-267-million-usd-contract-with-po",
+  "sourceLink": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "QuEra Computing and NVIDIA have introduced PPVM, an open-source digital-twin simulation framework for quantum processors.  PPVM unifies generalized stabilizer tableau simulation with Heisenberg-picture Pauli propagation, allowing for emulation of quantum processors, hardware noise, and classical control logic."
+      "text": "Creotech Quantum has secured an 11 million PLN (2. 67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, QuEra Computing and NVIDIA have introduced PPVM, an open-source digital-twin simulation framework for quantum processors. PPVM unifies generalized stabilizer tableau simulation with Heisenberg-picture Pauli propagation, allowing for emulation of quantum processors, hardware noise, and classical control logic. It offers various simulation backends and is tailored for early fault-tolerant neutral-atom architectures, providing a unified execution target for testing adaptive error-correction protoco. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "This 24-month project focuses on creating a secure communication system for critical infrastructure, telecommunications, defense, public administration, and financial institutions."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "QuEra Computing and NVIDIA Introduce PPVM Open-Source Digital-Twin Simulation Fr — a notable development in Quantum Computing",
+    "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish A — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "QuEra Computing and NVIDIA Introduce PPVM Open-Source Digital-Twin Simulation Fr",
+      "date": "2026-12-06",
+      "event": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish A",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "quera",
-    "computing",
+    "creotech",
+    "quantum",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "QuEra Computing and NVIDIA Introduce PPVM Open-Source Dig... | Quantum Computing News",
-  "metaDescription": "QuEra Computing and NVIDIA have introduced PPVM, an open-source digital-twin simulation framework for quantum processors. PPVM unifies generalized stabilizer...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quera, computing, nvidia, TechNanoAI, emerging tech news",
+  "metaTitle": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD)... | Quantum Computing News",
+  "metaDescription": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key ...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, creotech, quantum, signs, TechNanoAI, emerging tech news",
   "featured": false
 }

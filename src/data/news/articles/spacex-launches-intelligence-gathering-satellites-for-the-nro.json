@@ -1,21 +1,21 @@
 {
-  "id": "space-1795269167789-3",
+  "id": "space-1796568732865-1",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Following Ship 42's catch, SpaceX looks to the future | Space Exploration News",
-  "excerpt": "On Nov. 14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from'\nThe post Following Ship 42's catch, SpaceX looks to the future appeared first on NASASpaceFlight.com.",
-  "date": "2026-11-21",
+  "title": "SpaceX launches intelligence-gathering satellites for the... | Space Exploration News",
+  "excerpt": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "following-ship-428217s-catch-spacex-looks-to-the-future",
-  "sourceLink": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-  "sourceName": "Ryan Weber",
+  "slug": "spacex-launches-intelligence-gathering-satellites-for-the-nro",
+  "sourceLink": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+  "sourceName": "Will Robinson-Smith",
   "body": [
     {
       "type": "p",
-      "text": "On Nov.  14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from'\nThe post Following Ship 42's catch, SpaceX looks to the future appeared first on NASASpaceFlight."
+      "text": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation.  Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "com."
+      "text": "m.  PST (4 p."
+    },
+    {
+      "type": "p",
+      "text": "m.  EST / 2100 UTC)."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Following Ship 42's catch, SpaceX looks to the future — a notable development in Space Exploration",
+    "SpaceX launches intelligence-gathering satellites for the NRO — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +124,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Ryan Weber",
+      "value": "Will Robinson-Smith",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Following Ship 42's catch, SpaceX looks to the future",
+      "date": "2026-12-06",
+      "event": "SpaceX launches intelligence-gathering satellites for the NRO",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "following",
-    "catch",
+    "spacex",
+    "launches",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Following Ship 42's catch, SpaceX looks to the future | Space Exploration News",
-  "metaDescription": "On Nov. 14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from'\nThe post Following Ship 42's catch, SpaceX looks to the future appeared...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, following, ship, catch, TechNanoAI, emerging tech news",
+  "metaTitle": "SpaceX launches intelligence-gathering satellites for the... | Space Exploration News",
+  "metaDescription": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled fo...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, spacex, launches, intelligence, TechNanoAI, emerging tech news",
   "featured": false
 }

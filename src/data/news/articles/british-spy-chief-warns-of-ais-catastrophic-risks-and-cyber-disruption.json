@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795269166870-0",
+  "id": "cybersecurity-1796568732032-2",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Amazon: China-Linked Hackers' AI Agents Exploited Medical... | Cybersecurity News",
-  "excerpt": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability.\nThe post Amazon: China-Linked Hackers' AI Agents Exploited Medical Software Zero-Day appear",
-  "date": "2026-11-21",
+  "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and ... | Cybersecurity News",
+  "excerpt": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ah",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "amazon-china-linked-hackers8217-ai-agents-exploited-medical-software-z",
-  "sourceLink": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-  "sourceName": "Eduard Kovacs",
+  "slug": "british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption",
+  "sourceLink": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+  "sourceName": "Associated Press",
   "body": [
     {
       "type": "p",
-      "text": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability. \nThe post Amazon: China-Linked Hackers' AI Agents Exploited Medical Software Zero-Day appeared first on SecurityWeek."
+      "text": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. \nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Eduard Kovacs, A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability.\nThe post Amazon: China-Linked Hackers' AI Agents Exploited Medical Software Zero-Day appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Associated Press, She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Amazon: China-Linked Hackers' AI Agents Exploited Medical Software Zero-Day — a notable development in Cybersecurity",
+    "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Eduard Kovacs",
+      "value": "Associated Press",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Amazon: China-Linked Hackers' AI Agents Exploited Medical Software Zero-Day",
+      "date": "2026-12-06",
+      "event": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "amazon",
-    "china",
+    "british",
+    "chief",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Amazon: China-Linked Hackers' AI Agents Exploited Medical... | Cybersecurity News",
-  "metaDescription": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability.\nThe post Amazon: China-Linked Hackers' AI Agents...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, amazon, china, linked, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and ... | Cybersecurity News",
+  "metaDescription": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, british, chief, warns, TechNanoAI, emerging tech news",
+  "featured": false
 }

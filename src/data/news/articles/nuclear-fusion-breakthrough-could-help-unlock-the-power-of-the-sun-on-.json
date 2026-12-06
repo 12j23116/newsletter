@@ -1,21 +1,21 @@
 {
-  "id": "energy-1795269171860-5",
+  "id": "energy-1796568736205-0",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Battery patents: Solid-state filings surpass lithium-ion ... | Energy Storage News",
-  "excerpt": "Global solid-state battery patent filings hit a record 2,230 in 2024, up 16%, with South Korea overtaking Japan, driven by Samsung SDI’s rapid growth. Meanwhile, lithium-ion patent filings fell nearly",
-  "date": "2026-11-21",
+  "title": "Nuclear fusion breakthrough could help unlock the power o... | Energy Storage News",
+  "excerpt": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For mor",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "battery-patents-solid-state-filings-surpass-lithium-ion-to-hit-record-",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/21/battery-patents-solid-state-filings-surpass-lithium-ion-to-hit-record-high/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "nuclear-fusion-breakthrough-could-help-unlock-the-power-of-the-sun-on-",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Global solid-state battery patent filings hit a record 2,230 in 2024, up 16%, with South Korea overtaking Japan, driven by Samsung SDI’s rapid growth.  Meanwhile, lithium-ion patent filings fell nearly 15% to 2,092, while sodium-ion filings dropped 29%, signaling a shift in battery innovation toward solid-state technologies."
+      "text": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently.  For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Battery patents: Solid-state filings surpass lithium-ion to hit record high appeared first on pv magazine Global."
+      "text": "According to reporting from sciencedaily.com, Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Battery patents: Solid-state filings surpass lithium-ion to hit record high — a notable development in Energy Storage",
+    "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "Battery patents: Solid-state filings surpass lithium-ion to hit record high",
+      "date": "2026-12-06",
+      "event": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "battery",
-    "patents",
+    "nuclear",
+    "fusion",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Battery patents: Solid-state filings surpass lithium-ion ... | Energy Storage News",
-  "metaDescription": "Global solid-state battery patent filings hit a record 2,230 in 2024, up 16%, with South Korea overtaking Japan, driven by Samsung SDI’s rapid growth. Meanwh...",
-  "keywords": "energy storage, battery, solid-state, grid storage, battery, patents, solid, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Nuclear fusion breakthrough could help unlock the power o... | Energy Storage News",
+  "metaDescription": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable en...",
+  "keywords": "energy storage, battery, solid-state, grid storage, nuclear, fusion, breakthrough, TechNanoAI, emerging tech news",
+  "featured": true
 }

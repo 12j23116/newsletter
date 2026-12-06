@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795269173496-3",
+  "id": "quantum-1796568737469-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "QuEra, Harvard, and UMD Researchers Develop Polynomial-Ti... | Quantum Computing News",
-  "excerpt": "Researchers developed a polynomial-time Monte Carlo method for benchmarking fault-tolerant non-Clifford quantum circuits, which are essential for universal quantum computation. This method efficiently",
-  "date": "2026-11-21",
+  "title": "UK Government Awards Over £140 Million ($181.8 Million US... | Quantum Computing News",
+  "excerpt": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing sca",
+  "date": "2026-12-06",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "quera-harvard-and-umd-researchers-develop-polynomial-time-classical-be",
-  "sourceLink": "https://quantumcomputingreport.com/quera-harvard-and-umd-researchers-develop-polynomial-time-classical-benchmarking-for-non-clifford-fault-tolerant-circuits/",
+  "slug": "uk-government-awards-over-140-million-1818-million-usd-across-11-quant",
+  "sourceLink": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Researchers developed a polynomial-time Monte Carlo method for benchmarking fault-tolerant non-Clifford quantum circuits, which are essential for universal quantum computation.  This method efficiently simulates complex circuits and evaluates logical fidelity by backpropagating Pauli faults and reducing errors to Clifford operators."
+      "text": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program.  This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers developed a polynomial-time Monte Carlo method for benchmarking fault-tolerant non-Clifford quantum circuits, which are essential for universal quantum computation. This method efficiently simulates complex circuits and evaluates logical fidelity by backpropagating Pauli faults and reducing errors to Clifford operators. They demonstrated its effectiveness on circuits up to 256 physical qubits and various magic-state factory designs, finding that a shared ancilla block significantly i. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "The program aims to establish standardized evaluation benchmarks and pave the way for future investment in large-scale fault-tolerant quantum computers. \nThe post UK Government Awards Over £140 Million ($181."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "QuEra, Harvard, and UMD Researchers Develop Polynomial-Time Classical Benchmarki — a notable development in Quantum Computing",
+    "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Co — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-21",
-      "event": "QuEra, Harvard, and UMD Researchers Develop Polynomial-Time Classical Benchmarki",
+      "date": "2026-12-06",
+      "event": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Co",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "quera",
-    "harvard",
+    "government",
+    "awards",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "QuEra, Harvard, and UMD Researchers Develop Polynomial-Ti... | Quantum Computing News",
-  "metaDescription": "Researchers developed a polynomial-time Monte Carlo method for benchmarking fault-tolerant non-Clifford quantum circuits, which are essential for universal q...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quera, harvard, researchers, TechNanoAI, emerging tech news",
+  "metaTitle": "UK Government Awards Over £140 Million ($181.8 Million US... | Quantum Computing News",
+  "metaDescription": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of pro...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, government, awards, over, TechNanoAI, emerging tech news",
   "featured": false
 }
