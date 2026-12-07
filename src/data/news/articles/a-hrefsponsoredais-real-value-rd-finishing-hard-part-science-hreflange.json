@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1795355144771-0",
+  "id": "biotech-1796665857979-5",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/medtech/danaher-teams-microsoft-boost-experimen... | Biotechnology News",
-  "excerpt": "Danaher Corporation and Microsoft are teaming for a strategic partnership to develop smart scientific instruments and an interoperable agentic ecosystem.",
-  "date": "2026-11-22",
+  "title": "<a href=\"/sponsored/ais-real-value-rd-finishing-hard-part... | Biotechnology News",
+  "excerpt": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more.",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefmedtechdanaher-teams-microsoft-boost-experimental-execution-href",
-  "sourceLink": "https://www.fiercebiotech.com/medtech/danaher-teams-microsoft-boost-experimental-execution",
-  "sourceName": "<a href=\"/person/patrick-mcguire\" hreflang=\"en\">Patrick McGuire</a>",
+  "slug": "a-hrefsponsoredais-real-value-rd-finishing-hard-part-science-hreflange",
+  "sourceLink": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+  "sourceName": "<a href=\"/person/questex-partner\" hreflang=\"en\">Questex Partner</a>",
   "body": [
     {
       "type": "p",
-      "text": "Danaher Corporation and Microsoft are teaming for a strategic partnership to develop smart scientific instruments and an interoperable agentic ecosystem."
+      "text": "The industry has spent two years grading AI on its answers.  The work that moves a pipeline asks for something more."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/patrick-mcguire\" hreflang=\"en\">Patrick McGuire</a>, Danaher Corporation and Microsoft are teaming for a strategic partnership to develop smart scientific instruments and an interoperable agentic ecosystem.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from <a href=\"/person/questex-partner\" hreflang=\"en\">Questex Partner</a>, The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/medtech/danaher-teams-microsoft-boost-experimental-execution\" hreflang — a notable development in Biotechnology",
+    "<a href=\"/sponsored/ais-real-value-rd-finishing-hard-part-science\" hreflang=\"en\" — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/patrick-mcguire\" hreflang=\"en\">Patrick McGuire</a>",
+      "value": "<a href=\"/person/questex-partner\" hreflang=\"en\">Questex Partner</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "<a href=\"/medtech/danaher-teams-microsoft-boost-experimental-execution\" hreflang",
+      "date": "2026-12-07",
+      "event": "<a href=\"/sponsored/ais-real-value-rd-finishing-hard-part-science\" hreflang=\"en\"",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "medtech",
-    "danaher",
+    "sponsored",
+    "value",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/medtech/danaher-teams-microsoft-boost-experimen... | Biotechnology News",
-  "metaDescription": "Danaher Corporation and Microsoft are teaming for a strategic partnership to develop smart scientific instruments and an interoperable agentic ecosystem.",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, medtech, danaher, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "<a href=\"/sponsored/ais-real-value-rd-finishing-hard-part... | Biotechnology News",
+  "metaDescription": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more. CRISPR, mRNA & lab-grown organs. Latest Biot",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, sponsored, real, TechNanoAI, emerging tech news",
+  "featured": false
 }

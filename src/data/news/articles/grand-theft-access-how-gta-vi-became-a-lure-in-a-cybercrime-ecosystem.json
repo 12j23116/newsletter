@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795355143706-3",
+  "id": "cybersecurity-1796665856402-1",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Rackspace Spot breach let hackers access customer Kuberne... | Cybersecurity News",
-  "excerpt": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in custom",
-  "date": "2026-11-22",
+  "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercr... | Cybersecurity News",
+  "excerpt": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-  "sourceName": "Lawrence Abrams",
+  "slug": "grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "sourceName": "Sponsored by Flare",
   "body": [
     {
       "type": "p",
-      "text": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.  [..."
+      "text": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware.  Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lawrence Abrams, Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "[..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Rackspace Spot breach let hackers access customer Kubernetes secrets — a notable development in Cybersecurity",
+    "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Lawrence Abrams",
+      "value": "Sponsored by Flare",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+      "date": "2026-12-07",
+      "event": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "rackspace",
-    "breach",
+    "grand",
+    "theft",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Rackspace Spot breach let hackers access customer Kuberne... | Cybersecurity News",
-  "metaDescription": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized worklo...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, rackspace, spot, breach, TechNanoAI, emerging tech news",
+  "metaTitle": "Grand Theft Access: How GTA VI Became a Lure in a Cybercr... | Cybersecurity News",
+  "metaDescription": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the ...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, grand, theft, access, TechNanoAI, emerging tech news",
   "featured": false
 }

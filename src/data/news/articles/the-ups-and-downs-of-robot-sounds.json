@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1795355148187-0",
+  "id": "robotics-1796665862313-1",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "The manufacturing data gap holding back physical AI | Robotics News",
-  "excerpt": "Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable decision-making and improve production effici",
-  "date": "2026-11-22",
-  "readTime": "3 min",
+  "title": "The Ups and Downs of Robot Sounds | Robotics News",
+  "excerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (",
+  "date": "2026-12-07",
+  "readTime": "4 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "the-manufacturing-data-gap-holding-back-physical-ai",
-  "sourceLink": "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/",
-  "sourceName": "Mike Kenworthy, CTO, VulcanForms",
+  "slug": "the-ups-and-downs-of-robot-sounds",
+  "sourceLink": "https://spectrum.ieee.org/robot-sounds",
+  "sourceName": "Naomi Fitter",
   "body": [
     {
       "type": "p",
-      "text": "Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable decision-making and improve production efficiency. \nThe post The manufacturing data gap holding back physical AI appeared first on The Robot Report."
+      "text": "Some of the most beloved robots of science fiction don’t use speech to communicate.  Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness)."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mike Kenworthy, CTO, VulcanForms, Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable decision-making and improve production efficiency.\nThe post The manufacturing data gap holding back physical AI appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Naomi Fitter, Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embod. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "The manufacturing data gap holding back physical AI — a notable development in Robotics",
+    "The Ups and Downs of Robot Sounds — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "Mike Kenworthy, CTO, VulcanForms",
+      "value": "Naomi Fitter",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "The manufacturing data gap holding back physical AI",
+      "date": "2026-12-07",
+      "event": "The Ups and Downs of Robot Sounds",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "manufacturing",
-    "holding",
+    "downs",
+    "robot",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "The manufacturing data gap holding back physical AI | Robotics News",
-  "metaDescription": "Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable de...",
-  "keywords": "robotics, humanoid robot, automation, drones, manufacturing, data, holding, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "The Ups and Downs of Robot Sounds | Robotics News",
+  "metaDescription": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sou...",
+  "keywords": "robotics, humanoid robot, automation, drones, downs, robot, sounds, TechNanoAI, emerging tech news",
+  "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1795355144771-1",
+  "id": "biotech-1796665857978-0",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/mercks-trop2-adc-extends-survival-pivot... | Biotechnology News",
-  "excerpt": "Merck  Co.’s sacituzumab tirumotecan has improved overall survival in a phase 3 cancer trial, delivering a second pivotal global victory for the TROP2-directed antibody-drug conjugate.",
-  "date": "2026-11-22",
+  "title": "<a href=\"/biotech/lilly-eyes-durable-growth-obesity-pipel... | Biotechnology News",
+  "excerpt": "Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks.",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechmercks-trop2-adc-extends-survival-pivotal-gastroesophagea",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial",
-  "sourceName": "<a href=\"/person/nick-paul-taylor\" hreflang=\"en\">Nick Paul Taylor</a>",
+  "slug": "a-hrefbiotechlilly-eyes-durable-growth-obesity-pipeline-builds-mammoth",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
+  "sourceName": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
   "body": [
     {
       "type": "p",
-      "text": "Merck  Co. ’s sacituzumab tirumotecan has improved overall survival in a phase 3 cancer trial, delivering a second pivotal global victory for the TROP2-directed antibody-drug conjugate."
+      "text": "Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/nick-paul-taylor\" hreflang=\"en\">Nick Paul Taylor</a>, Merck  Co.’s sacituzumab tirumotecan has improved overall survival in a phase 3 cancer trial, delivering a second pivotal global victory for the TROP2-directed antibody-drug conjugate.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from <a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>, Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-can — a notable development in Biotechnology",
+    "<a href=\"/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/nick-paul-taylor\" hreflang=\"en\">Nick Paul Taylor</a>",
+      "value": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "<a href=\"/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-can",
+      "date": "2026-12-07",
+      "event": "<a href=\"/biotech/lilly-eyes-durable-growth-obesity-pipeline-builds-mammoth-wins",
       "current": true
     },
     {
@@ -192,7 +192,7 @@
     "biotechnology",
     "CRISPR",
     "biotech",
-    "mercks",
+    "lilly",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/mercks-trop2-adc-extends-survival-pivot... | Biotechnology News",
-  "metaDescription": "Merck  Co.’s sacituzumab tirumotecan has improved overall survival in a phase 3 cancer trial, delivering a second pivotal global victory for the TROP2-direct...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, mercks, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "<a href=\"/biotech/lilly-eyes-durable-growth-obesity-pipel... | Biotechnology News",
+  "metaDescription": "Eli Lilly’s exceptional growth over the last five years is just the tip of the iceberg, according to CEO David Ricks. CRISPR, mRNA & lab-grown organs. Latest Bi",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, lilly, TechNanoAI, emerging tech news",
+  "featured": true
 }

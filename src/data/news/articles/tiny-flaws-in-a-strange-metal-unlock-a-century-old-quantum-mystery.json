@@ -1,21 +1,21 @@
 {
-  "id": "materials-1795355149495-0",
+  "id": "materials-1796665864282-1",
   "topic": "materials",
   "topicLabel": "Advanced Materials",
   "topicColor": "#f43f5e",
-  "title": "A decades-old mystery about light could hold the key to f... | Advanced Materials News",
-  "excerpt": "A promising material for ultra-fast optical communications has held a secret for decades, but scientists may have finally cracked it. Researchers at KAIST and Caltech have precisely measured how bariu",
-  "date": "2026-11-22",
+  "title": "Tiny flaws in a strange metal unlock a century-old quantu... | Advanced Materials News",
+  "excerpt": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, th",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/008-materials-graphene-lattice.webp",
-  "slug": "a-decades-old-mystery-about-light-could-hold-the-key-to-faster-interne",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261119194544.htm",
+  "slug": "tiny-flaws-in-a-strange-metal-unlock-a-century-old-quantum-mystery",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
   "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "A promising material for ultra-fast optical communications has held a secret for decades, but scientists may have finally cracked it.  Researchers at KAIST and Caltech have precisely measured how barium titanate controls and absorbs light, resolving longstanding uncertainties that have slowed its development."
+      "text": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction.  Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Their findings could make it easier to build optical devices that transmit information faster while wasting less light."
+      "text": "Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "A decades-old mystery about light could hold the key to faster internet — a notable development in Advanced Materials",
+    "Tiny flaws in a strange metal unlock a century-old quantum mystery — a notable development in Advanced Materials",
     "The advanced materials sector continues to accelerate, with graphene & superconductors driving rapid progress",
     "Industry context: Advanced materials research is accelerating with AI-driven discovery, room-temperature superconducto...",
     "Challenges remain: Reproducibility of breakthrough results, scale-up from lab to manufacturing, and...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "A decades-old mystery about light could hold the key to faster internet",
+      "date": "2026-12-07",
+      "event": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "advanced materials",
     "graphene",
-    "decades",
-    "mystery",
+    "flaws",
+    "strange",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "A decades-old mystery about light could hold the key to f... | Advanced Materials News",
-  "metaDescription": "A promising material for ultra-fast optical communications has held a secret for decades, but scientists may have finally cracked it. Researchers at KAIST an...",
-  "keywords": "advanced materials, graphene, superconductor, nanomaterials, decades, mystery, about, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Tiny flaws in a strange metal unlock a century-old quantu... | Advanced Materials News",
+  "metaDescription": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite ...",
+  "keywords": "advanced materials, graphene, superconductor, nanomaterials, tiny, flaws, strange, TechNanoAI, emerging tech news",
+  "featured": false
 }

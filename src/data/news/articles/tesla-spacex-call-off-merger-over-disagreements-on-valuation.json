@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795355143427-1",
+  "id": "ai-1796665855837-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE vi... | AI News",
-  "excerpt": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.\n\nGhostscript is the interpreter that many Linux serve",
-  "date": "2026-11-22",
+  "title": "Tesla, SpaceX call off merger over disagreements on valua... | AI News",
+  "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "researchers-demonstrate-ghostscript-sandbox-escape-rce-via-crafted-fil",
-  "sourceLink": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+  "sourceLink": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+  "sourceName": "Ivan Mehta",
   "body": [
     {
       "type": "p",
-      "text": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. \n\nGhostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly."
+      "text": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Security firm pwn."
+      "text": "According to reporting from Ivan Mehta, Tesla said it is also dissolving its special committee that was formed to handle the merger.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads  — a notable development in AI",
+    "Tesla, SpaceX call off merger over disagreements on valuation — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Ivan Mehta",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads ",
+      "date": "2026-12-07",
+      "event": "Tesla, SpaceX call off merger over disagreements on valuation",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "researchers",
-    "demonstrate",
+    "tesla",
+    "spacex",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE vi... | AI News",
-  "metaDescription": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.\n\nGhostscri...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, researchers, demonstrate, ghostscript, TechNanoAI, emerging tech news",
+  "metaTitle": "Tesla, SpaceX call off merger over disagreements on valua... | AI News",
+  "metaDescription": "Tesla said it is also dissolving its special committee that was formed to handle the merger. LLMs, agents & the race to AGI. Latest AI developments and analysis",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, tesla, spacex, call, TechNanoAI, emerging tech news",
   "featured": false
 }

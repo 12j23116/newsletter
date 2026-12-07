@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1795355144772-3",
+  "id": "biotech-1796665857978-2",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/fda-delays-belites-eye-disease-pill-dec... | Biotechnology News",
-  "excerpt": "The FDA is taking a little extra time to review Belite Bio’s application for its treatment for a rare genetic eye condition, pushing the expected action date back by three months into May next year.",
-  "date": "2026-11-22",
+  "title": "<a href=\"/biotech/vistagen-rounds-year-clinical-failures-... | Biotechnology News",
+  "excerpt": "Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety. Now, the company is ending 2026 asking some hard questions about",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechfda-delays-belites-eye-disease-pill-decision-three-months",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/fda-delays-belites-eye-disease-pill-decision-three-months-may",
-  "sourceName": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
+  "slug": "a-hrefbiotechvistagen-rounds-year-clinical-failures-layoffs-mulling-st",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strategic-alternatives",
+  "sourceName": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
   "body": [
     {
       "type": "p",
-      "text": "The FDA is taking a little extra time to review Belite Bio’s application for its treatment for a rare genetic eye condition, pushing the expected action date back by three months into May next year."
+      "text": "Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety.  Now, the company is ending 2026 asking some hard questions about its own future."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>, The FDA is taking a little extra time to review Belite Bio’s application for its treatment for a rare genetic eye condition, pushing the expected action date back by three months into May next year.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from <a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>, Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety. Now, the company is ending 2026 asking some hard questions about its own future.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/fda-delays-belites-eye-disease-pill-decision-three-months-may\" — a notable development in Biotechnology",
+    "<a href=\"/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strateg — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/michael-gibney-0\" hreflang=\"en\">Michael Gibney</a>",
+      "value": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "<a href=\"/biotech/fda-delays-belites-eye-disease-pill-decision-three-months-may\"",
+      "date": "2026-12-07",
+      "event": "<a href=\"/biotech/vistagen-rounds-year-clinical-failures-layoffs-mulling-strateg",
       "current": true
     },
     {
@@ -192,7 +192,7 @@
     "biotechnology",
     "CRISPR",
     "biotech",
-    "delays",
+    "vistagen",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/fda-delays-belites-eye-disease-pill-dec... | Biotechnology News",
-  "metaDescription": "The FDA is taking a little extra time to review Belite Bio’s application for its treatment for a rare genetic eye condition, pushing the expected action date...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, delays, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/biotech/vistagen-rounds-year-clinical-failures-... | Biotechnology News",
+  "metaDescription": "Vistagen entered the year struggling to rebound from the first of a series of clinical setbacks for its nasal spray for social anxiety. Now, the company is e...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, vistagen, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1795355144772-5",
+  "id": "biotech-1796665857979-4",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/chutes-ladders-teva-loses-rd-head\" href... | Biotechnology News",
-  "excerpt": "Teva’s RD chief has resigned a week after the company's RD day. The White House yanked its FDA commissioner nomination at the 11th hour. Quanterix restarted its search for a CEO. And more.",
-  "date": "2026-11-22",
+  "title": "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharm... | Biotechnology News",
+  "excerpt": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets.",
+  "date": "2026-12-07",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechchutes-ladders-teva-loses-rd-head-hreflangenchutes-ladder",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/chutes-ladders-teva-loses-rd-head",
-  "sourceName": "<a href=\"/person/donavyn-coffey\" hreflang=\"en\">Donavyn Coffey</a>, <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+  "slug": "a-hrefbiotechabbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipe",
+  "sourceLink": "https://www.fiercebiotech.com/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline",
+  "sourceName": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
   "body": [
     {
       "type": "p",
-      "text": "Teva’s RD chief has resigned a week after the company's RD day.  The White House yanked its FDA commissioner nomination at the 11th hour."
+      "text": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Quanterix restarted its search for a CEO.  And more."
+      "text": "According to reporting from <a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>, AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/chutes-ladders-teva-loses-rd-head\" hreflang=\"en\">Chutes & Ladd — a notable development in Biotechnology",
+    "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline\" — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/donavyn-coffey\" hreflang=\"en\">Donavyn Coffey</a>, <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+      "value": "<a href=\"/person/james-waldron\" hreflang=\"en\">James Waldron</a>",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-22",
-      "event": "<a href=\"/biotech/chutes-ladders-teva-loses-rd-head\" hreflang=\"en\">Chutes & Ladd",
+      "date": "2026-12-07",
+      "event": "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipeline\"",
       "current": true
     },
     {
@@ -192,7 +192,7 @@
     "biotechnology",
     "CRISPR",
     "biotech",
-    "chutes",
+    "abbvie",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/chutes-ladders-teva-loses-rd-head\" href... | Biotechnology News",
-  "metaDescription": "Teva’s RD chief has resigned a week after the company's RD day. The White House yanked its FDA commissioner nomination at the 11th hour. Quanterix restarted ...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, chutes, TechNanoAI, emerging tech news",
+  "metaTitle": "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharm... | Biotechnology News",
+  "metaDescription": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies ...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, abbvie, TechNanoAI, emerging tech news",
   "featured": false
 }
