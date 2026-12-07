@@ -1,112 +1,113 @@
 {
-  "issue": 100,
-  "date": "2026-11-30",
-  "subject": "This Week: AI, Space & more — November 30, 2026",
+  "issue": 101,
+  "date": "2026-12-07",
+  "subject": "This Week: Biotech, Quantum & more — December 7, 2026",
   "articleCount": 12,
   "topicsCovered": [
-    "ai",
-    "space",
-    "quantum",
     "biotech",
+    "quantum",
+    "robotics",
+    "space",
+    "energy",
     "cybersecurity",
-    "energy"
+    "ai"
   ],
   "articles": [
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for la... | AI News",
-      "slug": "anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-th",
-      "topic": "ai",
-      "excerpt": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "url": "https://technanoai.com/news/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-th",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Passwor... | AI News",
-      "slug": "easydns-breach-exposes-customer-aws-keys-and-mail-password-hashes-with",
-      "topic": "ai",
-      "excerpt": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe ",
-      "url": "https://technanoai.com/news/easydns-breach-exposes-customer-aws-keys-and-mail-password-hashes-with",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Alpenglow Bathes Himalayas in Gold | Space Exploration News",
-      "slug": "alpenglow-bathes-himalayas-in-gold",
-      "topic": "space",
-      "excerpt": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "url": "https://technanoai.com/news/alpenglow-bathes-himalayas-in-gold",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster | Space Exploration News",
-      "slug": "apod-2026-november-30-supermoon-before-star-cluster",
-      "topic": "space",
-      "excerpt": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a diffe",
-      "url": "https://technanoai.com/news/apod-2026-november-30-supermoon-before-star-cluster",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "'Ask Inside Quantum Technology' Continues to Expand | Quantum Computing News",
-      "slug": "8220ask-inside-quantum-technology8221-continues-to-expand",
-      "topic": "quantum",
-      "excerpt": "Every page, every email has an 'Ask Inside Quantum Technology' box with a brief description of what the corpus contains. It is important to note from time to time that this corpus is dynamic, and that",
-      "url": "https://technanoai.com/news/8220ask-inside-quantum-technology8221-continues-to-expand",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "IQT Sunday Edition | Quantum Computing News",
-      "slug": "iqt-sunday-edition",
-      "topic": "quantum",
-      "excerpt": "Traditional reporting brought to you by the most trusted dragon in the world, IQT Sunday Edition delivers a straightforward, authoritative summary of national and international mainstream media covera",
-      "url": "https://technanoai.com/news/iqt-sunday-edition",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "<a href=\"/biotech/fda-dims-candels-hopes-prostate-cancer-... | Biotechnology News",
-      "slug": "a-hrefbiotechfda-dims-candels-hopes-prostate-cancer-drug-approval-sink",
+      "title": "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharm... | Biotechnology News",
+      "slug": "a-hrefbiotechabbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipe",
       "topic": "biotech",
-      "excerpt": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data.",
-      "url": "https://technanoai.com/news/a-hrefbiotechfda-dims-candels-hopes-prostate-cancer-drug-approval-sink",
-      "date": "2026-11-30"
+      "excerpt": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets.",
+      "url": "https://technanoai.com/news/a-hrefbiotechabbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipe",
+      "date": "2026-12-07"
     },
     {
-      "title": "<a href=\"/biotech/fierce-biotech-fundraising-tracker-26\" ... | Biotechnology News",
-      "slug": "a-hrefbiotechfierce-biotech-fundraising-tracker-26-hreflangenfierce-bi",
+      "title": "<a href=\"/biotech/denali-scales-pivotal-sanfilippo-test-c... | Biotechnology News",
+      "slug": "a-hrefbiotechdenali-scales-pivotal-sanfilippo-test-climb-closer-fda-fi",
       "topic": "biotech",
-      "excerpt": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
-      "url": "https://technanoai.com/news/a-hrefbiotechfierce-biotech-fundraising-tracker-26-hreflangenfierce-bi",
-      "date": "2026-11-30"
+      "excerpt": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
+      "url": "https://technanoai.com/news/a-hrefbiotechdenali-scales-pivotal-sanfilippo-test-climb-closer-fda-fi",
+      "date": "2026-12-07"
     },
     {
-      "title": "AI agents can cut security corners—and you wouldn’t even ... | Cybersecurity News",
-      "slug": "ai-agents-can-cut-security-cornersand-you-wouldnt-even-notice",
-      "topic": "cybersecurity",
-      "excerpt": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why",
-      "url": "https://technanoai.com/news/ai-agents-can-cut-security-cornersand-you-wouldnt-even-notice",
-      "date": "2026-11-30"
+      "title": "A Conference to Remember | Quantum Computing News",
+      "slug": "a-conference-to-remember",
+      "topic": "quantum",
+      "excerpt": "IQT Korea was held November 25-27, 2026, in Incheon, South Korea, and the memories live on on social media, particularly on LinkedIn. We will share additional links as we discover them, but in the mea",
+      "url": "https://technanoai.com/news/a-conference-to-remember",
+      "date": "2026-12-07"
     },
     {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to brea... | Cybersecurity News",
-      "slug": "hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
-      "topic": "cybersecurity",
-      "excerpt": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "url": "https://technanoai.com/news/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
-      "date": "2026-11-30"
+      "title": "Anderon and Rigetti Computing Sign 300mm Wafer Manufactur... | Quantum Computing News",
+      "slug": "anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement",
+      "topic": "quantum",
+      "excerpt": "Anderon and Rigetti Computing have signed a 300mm wafer manufacturing agreement to scale commercial production of Rigetti’s superconducting quantum processors at Anderon's Albany, New York facility. F",
+      "url": "https://technanoai.com/news/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement",
+      "date": "2026-12-07"
     },
     {
-      "title": "Hoymiles launches 125 kW/522 kWh four-hour C'I storage sy... | Energy Storage News",
-      "slug": "hoymiles-launches-125-kw522-kwh-four-hour-c038i-storage-system",
+      "title": "The Ups and Downs of Robot Sounds | Robotics News",
+      "slug": "the-ups-and-downs-of-robot-sounds",
+      "topic": "robotics",
+      "excerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (",
+      "url": "https://technanoai.com/news/the-ups-and-downs-of-robot-sounds",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "A Greener Anatahan | Space Exploration News",
+      "slug": "a-greener-anatahan",
+      "topic": "space",
+      "excerpt": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "url": "https://technanoai.com/news/a-greener-anatahan",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda | Space Exploration News",
+      "slug": "apod-2026-december-7-deep-andromeda",
+      "topic": "space",
+      "excerpt": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a differen",
+      "url": "https://technanoai.com/news/apod-2026-december-7-deep-andromeda",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Agrivoltaics could generate 32.8 TW using 1% of global ag... | Energy Storage News",
+      "slug": "agrivoltaics-could-generate-328-tw-using-1-of-global-agricultural-land",
       "topic": "energy",
-      "excerpt": "The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C'I) sites.\nThe post Hoymiles launches 125 kW/522 kWh four-hou",
-      "url": "https://technanoai.com/news/hoymiles-launches-125-kw522-kwh-four-hour-c038i-storage-system",
-      "date": "2026-11-30"
+      "excerpt": "A Global Solar Council position paper says agrivoltaics, which currently account for up to 7% of global installed PV capacity, could scale up to a theoretical 32.8 TW, with Africa offering the greates",
+      "url": "https://technanoai.com/news/agrivoltaics-could-generate-328-tw-using-1-of-global-agricultural-land",
+      "date": "2026-12-07"
     },
     {
-      "title": "Portugal auctions 300 MVA of grid capacity for renewables... | Energy Storage News",
-      "slug": "portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-loca",
+      "title": "Brazil’s storage auctions secure 3 GW of capacity, confir... | Energy Storage News",
+      "slug": "brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitivene",
       "topic": "energy",
-      "excerpt": "Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of stor",
-      "url": "https://technanoai.com/news/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-loca",
-      "date": "2026-11-30"
+      "excerpt": "Brazil’s first two battery storage auctions secured 3 GW of power capacity at prices around 67% below those of thermal power plants contracted in March. Systems with local content accounted for 72.5% ",
+      "url": "https://technanoai.com/news/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitivene",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Saf... | Cybersecurity News",
+      "slug": "doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards",
+      "topic": "cybersecurity",
+      "excerpt": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.\nThe post DOJ Outlines How Prosecutors Will Assess Corporate AI Safe",
+      "url": "https://technanoai.com/news/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses | Cybersecurity News",
+      "slug": "doordash-hack-allegedly-exposed-274-million-email-addresses",
+      "topic": "cybersecurity",
+      "excerpt": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "url": "https://technanoai.com/news/doordash-hack-allegedly-exposed-274-million-email-addresses",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launc... | AI News",
+      "slug": "cohere-updates-its-open-source-transcription-model-launches-a-nano-ver",
+      "topic": "ai",
+      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "url": "https://technanoai.com/news/cohere-updates-its-open-source-transcription-model-launches-a-nano-ver",
+      "date": "2026-12-07"
     }
   ]
 }
