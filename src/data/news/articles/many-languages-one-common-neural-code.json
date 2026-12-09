@@ -1,11 +1,11 @@
 {
-  "id": "bci-1795538498649-0",
+  "id": "bci-1796845120900-4",
   "topic": "bci",
   "topicLabel": "Brain-Computer Interfaces",
   "topicColor": "#0ea5e9",
   "title": "Many languages, one common neural code | Brain-Computer Interfaces News",
   "excerpt": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-  "date": "2026-11-24",
+  "date": "2026-12-09",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/005-bci-neural-link.webp",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-09",
       "event": "Many languages, one common neural code",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "Many languages, one common neural code | Brain-Computer Interfaces News",
   "metaDescription": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
   "keywords": "brain-computer interface, BCI, neural implant, Neuralink, many, languages, common, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }
