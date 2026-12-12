@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795794479220-2",
+  "id": "quantum-1797110046571-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "planqc Expands into the UK with Double-Digit Million-Euro... | Quantum Computing News",
-  "excerpt": "planqc, a German quantum computing company, has opened a new UK subsidiary in Cambridge with a multi-million euro investment. This facility will develop next-generation optical-lattice architectures f",
-  "date": "2026-11-27",
+  "title": "University of Stuttgart Awarded €2 Million ($2.16 Million... | Quantum Computing News",
+  "excerpt": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers and",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "planqc-expands-into-the-uk-with-double-digit-million-euro-cambridge-op",
-  "sourceLink": "https://quantumcomputingreport.com/planqc-expands-into-the-uk-with-double-digit-million-euro-cambridge-optical-lattice-facility/",
+  "slug": "university-of-stuttgart-awarded-2-million-216-million-usd-erc-consolid",
+  "sourceLink": "https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "planqc, a German quantum computing company, has opened a new UK subsidiary in Cambridge with a multi-million euro investment.  This facility will develop next-generation optical-lattice architectures for scaling neutral-atom processors."
+      "text": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project.  Led by Florian Meinert, the five-year research will use optical tweezers and circular Rydberg atoms to engineer electron-induced atom traps for advanced quantum simulation."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Lattice Facility appeared first on Quantum Computing Report."
+      "text": "The post University of Stuttgart Awarded €2 Million ($2. 16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation appeared first on Quantum Computing Report."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Latt — a notable development in Quantum Computing",
+    "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator  — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "planqc Expands into the UK with Double-Digit Million-Euro Cambridge Optical-Latt",
+      "date": "2026-12-12",
+      "event": "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator ",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "planqc",
-    "expands",
+    "university",
+    "stuttgart",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "planqc Expands into the UK with Double-Digit Million-Euro... | Quantum Computing News",
-  "metaDescription": "planqc, a German quantum computing company, has opened a new UK subsidiary in Cambridge with a multi-million euro investment. This facility will develop next...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, planqc, expands, into, TechNanoAI, emerging tech news",
+  "metaTitle": "University of Stuttgart Awarded €2 Million ($2.16 Million... | Quantum Computing News",
+  "metaDescription": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, university, stuttgart, awarded, TechNanoAI, emerging tech news",
   "featured": false
 }

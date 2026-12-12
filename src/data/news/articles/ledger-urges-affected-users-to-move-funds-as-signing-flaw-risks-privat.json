@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795794473210-5",
+  "id": "ai-1797110039561-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Nvidia hits pause on chip shipments to Southeast Asia | AI News",
-  "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-  "date": "2026-11-27",
+  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw... | AI News",
+  "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bi",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-  "sourceLink": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "sourceName": "Connie Loizos",
+  "slug": "ledger-urges-affected-users-to-move-funds-as-signing-flaw-risks-privat",
+  "sourceLink": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U. S."
+      "text": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. \n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "tightens its push to keep AI chips out of China."
+      "text": "6. 0, as well as 7 other apps that run on the devices."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Nvidia hits pause on chip shipments to Southeast Asia — a notable development in AI",
+    "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in  — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Connie Loizos",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "date": "2026-12-12",
+      "event": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in ",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "nvidia",
-    "pause",
+    "ledger",
+    "urges",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Nvidia hits pause on chip shipments to Southeast Asia | AI News",
-  "metaDescription": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chip...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, nvidia, hits, pause, TechNanoAI, emerging tech news",
+  "metaTitle": "Ledger Urges Affected Users to Move Funds as Signing Flaw... | AI News",
+  "metaDescription": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, ledger, urges, affected, TechNanoAI, emerging tech news",
   "featured": false
 }

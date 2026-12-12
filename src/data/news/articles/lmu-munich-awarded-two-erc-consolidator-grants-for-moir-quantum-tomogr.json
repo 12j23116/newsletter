@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795794479219-1",
+  "id": "quantum-1797110046571-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Diraq Finalizes $38 Million CHIPS R'D Award with U.S. Dep... | Quantum Computing News",
-  "excerpt": "Diraq secured a $38 million CHIPS R'D award from the U.S. Department of Commerce to advance silicon spin quantum chips, establishing U.S. facilities and aiming for over two million physical qubits by ",
-  "date": "2026-11-27",
+  "title": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré ... | Quantum Computing News",
+  "excerpt": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research. LMU projects will explore moiré quantum tomography and s",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "diraq-finalizes-38-million-chips-r038d-award-with-us-department-of-com",
-  "sourceLink": "https://quantumcomputingreport.com/diraq-finalizes-38-million-chips-rd-award-with-u-s-department-of-commerce-for-silicon-spin-quantum-chips/",
+  "slug": "lmu-munich-awarded-two-erc-consolidator-grants-for-moir-quantum-tomogr",
+  "sourceLink": "https://quantumcomputingreport.com/lmu-munich-awarded-two-erc-consolidator-grants-for-moire-quantum-tomography-and-fermionic-simulation/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Diraq secured a $38 million CHIPS R'D award from the U. S."
+      "text": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research.  LMU projects will explore moiré quantum tomography and strongly correlated fermionic systems, while TUM focuses on programmable DNA-based spin sensors."
     },
     {
       "type": "p",
@@ -27,15 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Department of Commerce to advance silicon spin quantum chips, establishing U. S."
-    },
-    {
-      "type": "p",
-      "text": "facilities and aiming for over two million physical qubits by 2031.  This funding will accelerate U."
-    },
-    {
-      "type": "p",
-      "text": "S. -based fabrication, testing, and research for their CMOS-compatible quantum processors."
+      "text": "The post LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and Fermionic Simulation appeared first on Quantum Computing Report."
     },
     {
       "type": "h2",
@@ -105,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Diraq Finalizes $38 Million CHIPS R'D Award with U.S. Department of Commerce for — a notable development in Quantum Computing",
+    "LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and  — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -165,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Diraq Finalizes $38 Million CHIPS R'D Award with U.S. Department of Commerce for",
+      "date": "2026-12-12",
+      "event": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and ",
       "current": true
     },
     {
@@ -199,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "diraq",
-    "finalizes",
+    "munich",
+    "awarded",
     "emerging tech"
   ],
   "poll": {
@@ -224,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Diraq Finalizes $38 Million CHIPS R'D Award with U.S. Dep... | Quantum Computing News",
-  "metaDescription": "Diraq secured a $38 million CHIPS R'D award from the U.S. Department of Commerce to advance silicon spin quantum chips, establishing U.S. facilities and aimi...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, diraq, finalizes, million, TechNanoAI, emerging tech news",
+  "metaTitle": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré ... | Quantum Computing News",
+  "metaDescription": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research. LMU projects ...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, munich, awarded, consolidator, TechNanoAI, emerging tech news",
   "featured": false
 }

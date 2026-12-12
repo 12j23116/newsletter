@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795794479220-3",
+  "id": "quantum-1797110046571-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "SAP and planqc Demonstrate Enterprise Software Integratio... | Quantum Computing News",
-  "excerpt": "SAP and planqc showcased an end-to-end cloud integration at Quantum Day Munich, connecting SAP's enterprise software with planqc's quantum computing stack. They demonstrated a multi-constraint bin-pac",
-  "date": "2026-11-27",
+  "title": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolid... | Quantum Computing News",
+  "excerpt": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo algorithms for ",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "sap-and-planqc-demonstrate-enterprise-software-integration-and-quantum",
-  "sourceLink": "https://quantumcomputingreport.com/sap-and-planqc-demonstrate-enterprise-software-integration-and-quantum-agents-at-quantum-day-munich/",
+  "slug": "sissa-awarded-2-million-216-million-usd-erc-consolidator-grant-to-deve",
+  "sourceLink": "https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "SAP and planqc showcased an end-to-end cloud integration at Quantum Day Munich, connecting SAP's enterprise software with planqc's quantum computing stack.  They demonstrated a multi-constraint bin-packing logistics workflow optimized by planqc's quantum simulator, and SAP introduced Quantum Agents to manage business constraints and hybrid solvers."
+      "text": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027.  The research will focus on redesigning Quantum Monte Carlo algorithms for quantum hardware and developing AI foundation models to predict electron behavior in materials."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, SAP and planqc showcased an end-to-end cloud integration at Quantum Day Munich, connecting SAP's enterprise software with planqc's quantum computing stack. They demonstrated a multi-constraint bin-packing logistics workflow optimized by planqc's quantum simulator, and SAP introduced Quantum Agents to manage business constraints and hybrid solvers.\nThe post SAP and planqc Demonstrate Enterprise Software Integration and Quantum Agents at Quantum Day Munich appeared first on Quantum Computing Repor. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "This award marks SISSA's third ERC grant of 2026 and its 35th overall since 2007. \nThe post SISSA Awarded €2 Million ($2."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "SAP and planqc Demonstrate Enterprise Software Integration and Quantum Agents at — a notable development in Quantum Computing",
+    "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Q — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "SAP and planqc Demonstrate Enterprise Software Integration and Quantum Agents at",
+      "date": "2026-12-12",
+      "event": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Q",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "planqc",
-    "demonstrate",
+    "sissa",
+    "awarded",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "SAP and planqc Demonstrate Enterprise Software Integratio... | Quantum Computing News",
-  "metaDescription": "SAP and planqc showcased an end-to-end cloud integration at Quantum Day Munich, connecting SAP's enterprise software with planqc's quantum computing stack. T...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, planqc, demonstrate, enterprise, TechNanoAI, emerging tech news",
+  "metaTitle": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolid... | Quantum Computing News",
+  "metaDescription": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on rede...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, sissa, awarded, million, TechNanoAI, emerging tech news",
   "featured": false
 }

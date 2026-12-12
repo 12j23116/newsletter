@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795794473209-4",
+  "id": "ai-1797110039559-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Re... | AI News",
-  "excerpt": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit,",
-  "date": "2026-11-27",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers... | AI News",
+  "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-via-gu",
-  "sourceLink": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-f",
+  "sourceLink": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "sourceName": "Rebecca Bellan",
   "body": [
     {
       "type": "p",
-      "text": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. \n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT."
+      "text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Rebecca Bellan, Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access — a notable development in AI",
+    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Rebecca Bellan",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+      "date": "2026-12-12",
+      "event": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "unpatched",
-    "cacti",
+    "openai",
+    "anthropic",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Re... | AI News",
-  "metaDescription": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code exec...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, unpatched, cacti, zero, TechNanoAI, emerging tech news",
+  "metaTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers... | AI News",
+  "metaDescription": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside t...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, anthropic, safety, TechNanoAI, emerging tech news",
   "featured": false
 }

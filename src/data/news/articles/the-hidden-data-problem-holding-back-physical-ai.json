@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1795794478260-1",
+  "id": "robotics-1797110045493-1",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Harvard’s tiny UV light chip could help shrink quantum co... | Robotics News",
-  "excerpt": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakth",
-  "date": "2026-11-27",
+  "title": "The hidden data problem holding back physical AI | Robotics News",
+  "excerpt": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale.\nThe post The hidden data problem holding back physical AI appeared first on The Ro",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "harvards-tiny-uv-light-chip-could-help-shrink-quantum-computers",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "the-hidden-data-problem-holding-back-physical-ai",
+  "sourceLink": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+  "sourceName": "The Robot Report Staff",
   "body": [
     {
       "type": "p",
-      "text": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV.  The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors."
+      "text": "Robotics is drowning in data.  Now, the infrastructure powering physical AI must evolve before the industry can scale."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post The hidden data problem holding back physical AI appeared first on The Robot Report."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Harvard’s tiny UV light chip could help shrink quantum computers — a notable development in Robotics",
+    "The hidden data problem holding back physical AI — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "The Robot Report Staff",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Harvard’s tiny UV light chip could help shrink quantum computers",
+      "date": "2026-12-12",
+      "event": "The hidden data problem holding back physical AI",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "harvard",
-    "light",
+    "hidden",
+    "problem",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Harvard’s tiny UV light chip could help shrink quantum co... | Robotics News",
-  "metaDescription": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficientl...",
-  "keywords": "robotics, humanoid robot, automation, drones, harvard, tiny, light, TechNanoAI, emerging tech news",
+  "metaTitle": "The hidden data problem holding back physical AI | Robotics News",
+  "metaDescription": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale.\nThe post The hidden data problem holdin...",
+  "keywords": "robotics, humanoid robot, automation, drones, hidden, data, problem, TechNanoAI, emerging tech news",
   "featured": false
 }

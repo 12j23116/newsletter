@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795794473207-0",
+  "id": "ai-1797110039561-5",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Microsoft Store App Found Delivering Vinci RAT Capable of... | AI News",
-  "excerpt": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrus",
-  "date": "2026-11-27",
+  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys Th... | AI News",
+  "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-syste",
-  "sourceLink": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+  "slug": "nemesiis-hackers-use-artex-ai-to-hunt-for-aspnet-keys-that-could-prese",
+  "sourceLink": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. \n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp."
+      "text": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP. NET, Microsoft said on Friday."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "codes-team[. ]com\"), from where a Microsoft-signed installer called \"Snipping-Tool."
+      "text": "On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control — a notable development in AI",
+    "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post- — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+      "date": "2026-12-12",
+      "event": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "microsoft",
-    "store",
+    "nemesiis",
+    "hackers",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Microsoft Store App Found Delivering Vinci RAT Capable of... | AI News",
-  "metaDescription": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, microsoft, store, found, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys Th... | AI News",
+  "metaDescription": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS fl...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, nemesiis, hackers, artex, TechNanoAI, emerging tech news",
+  "featured": false
 }

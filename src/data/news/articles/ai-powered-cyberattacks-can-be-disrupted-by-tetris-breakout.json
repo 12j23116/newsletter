@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795794473595-1",
+  "id": "cybersecurity-1797110040102-1",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs | Cybersecurity News",
-  "excerpt": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, ",
-  "date": "2026-11-27",
+  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout | Cybersecurity News",
+  "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-  "sourceName": "Sponsored by ISPsystem",
+  "slug": "ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+  "sourceName": "Bill Toulas",
   "body": [
     {
       "type": "p",
-      "text": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure.  ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks."
+      "text": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "[..."
+      "text": "According to reporting from Bill Toulas, AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs — a notable development in Cybersecurity",
+    "AI-powered cyberattacks can be disrupted by Tetris, Breakout — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Sponsored by ISPsystem",
+      "value": "Bill Toulas",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+      "date": "2026-12-12",
+      "event": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "firewall",
-    "enough",
+    "powered",
+    "cyberattacks",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs | Cybersecurity News",
-  "metaDescription": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains ...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, your, firewall, enough, TechNanoAI, emerging tech news",
+  "metaTitle": "AI-powered cyberattacks can be disrupted by Tetris, Breakout | Cybersecurity News",
+  "metaDescription": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experim...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, powered, cyberattacks, disrupted, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1795794474988-4",
+  "id": "biotech-1797110041755-0",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/research/betterlifes-lsd-cousin-mirrors-neuropl... | Biotechnology News",
-  "excerpt": "With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucinogenic effects while salvaging the neuropla",
-  "date": "2026-11-27",
-  "readTime": "3 min",
+  "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults ... | Biotechnology News",
+  "excerpt": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University ",
+  "date": "2026-12-12",
+  "readTime": "4 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefresearchbetterlifes-lsd-cousin-mirrors-neuroplasticity-without-h",
-  "sourceLink": "https://www.fiercebiotech.com/research/betterlifes-lsd-cousin-mirrors-neuroplasticity-without-hallucinations-mice",
-  "sourceName": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+  "slug": "red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-ce",
+  "sourceLink": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+  "sourceName": "Kathy Vuksanaj",
   "body": [
     {
       "type": "p",
-      "text": "With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucinogenic effects while salvaging the neuroplastic tendencies of these drugs."
+      "text": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death.  Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>, With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucinogenic effects while salvaging the neuroplastic tendencies of these drugs.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Kathy Vuksanaj, About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease.\nThe post Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease appeared first on GEN -. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/research/betterlifes-lsd-cousin-mirrors-neuroplasticity-without-halluc — a notable development in Biotechnology",
+    "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Diseas — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+      "value": "Kathy Vuksanaj",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "<a href=\"/research/betterlifes-lsd-cousin-mirrors-neuroplasticity-without-halluc",
+      "date": "2026-12-12",
+      "event": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Diseas",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "research",
-    "betterlifes",
+    "study",
+    "shows",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/research/betterlifes-lsd-cousin-mirrors-neuropl... | Biotechnology News",
-  "metaDescription": "With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucin...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, research, betterlifes, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Red Wave: New Study Shows Blood Exchange Benefits Adults ... | Biotechnology News",
+  "metaDescription": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and dea...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, wave, study, shows, TechNanoAI, emerging tech news",
+  "featured": true
 }

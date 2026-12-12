@@ -1,21 +1,21 @@
 {
-  "id": "energy-1795794477924-3",
+  "id": "energy-1797110045062-2",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Bangladesh makes solar equipment recycling mandatory | Energy Storage News",
-  "excerpt": "Bangladesh’s new Special Solar Power Installation Act requires manufacturers, suppliers and service providers to implement take-back schemes for end-of-life solar equipment, marking a step toward sust",
-  "date": "2026-11-27",
+  "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics c... | Energy Storage News",
+  "excerpt": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced ",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "bangladesh-makes-solar-equipment-recycling-mandatory",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/27/bangladesh-makes-solar-equipment-recycling-mandatory/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launc",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+  "sourceName": "Matthew Lynas",
   "body": [
     {
       "type": "p",
-      "text": "Bangladesh’s new Special Solar Power Installation Act requires manufacturers, suppliers and service providers to implement take-back schemes for end-of-life solar equipment, marking a step toward sustainable PV waste management. \nThe post Bangladesh makes solar equipment recycling mandatory appeared first on pv magazine Global."
+      "text": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide.  The company announced the figure as it launched a free project-screening tool for agrivoltaics developers."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Emiliano Bellini, Bangladesh’s new Special Solar Power Installation Act requires manufacturers, suppliers and service providers to implement take-back schemes for end-of-life solar equipment, marking a step toward sustainable PV waste management.\nThe post Bangladesh makes solar equipment recycling mandatory appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Bangladesh makes solar equipment recycling mandatory — a notable development in Energy Storage",
+    "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web t — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "Matthew Lynas",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Bangladesh makes solar equipment recycling mandatory",
+      "date": "2026-12-12",
+      "event": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web t",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "bangladesh",
-    "makes",
+    "agradiance",
+    "global",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Bangladesh makes solar equipment recycling mandatory | Energy Storage News",
-  "metaDescription": "Bangladesh’s new Special Solar Power Installation Act requires manufacturers, suppliers and service providers to implement take-back schemes for end-of-life ...",
-  "keywords": "energy storage, battery, solid-state, grid storage, bangladesh, makes, solar, TechNanoAI, emerging tech news",
+  "metaTitle": "AgRadiance uses AI to map 284 GW of global agrivoltaics c... | Energy Storage News",
+  "metaDescription": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capaci...",
+  "keywords": "energy storage, battery, solid-state, grid storage, agradiance, uses, global, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "energy-1795794477923-0",
+  "id": "energy-1797110045063-5",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Japan’s 30th solar auction allocates 27.7 MW of PV capacity | Energy Storage News",
-  "excerpt": "Japan has selected seven PV projects ranging in size from 500 kW to 20 MW in its latest procurement exercise. The lowest bid came in at JPY 5.00 ($0.031)/kWh, while the weighted average final price re",
-  "date": "2026-11-27",
+  "title": "Tracker evolution | Energy Storage News",
+  "excerpt": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue th",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "japans-30th-solar-auction-allocates-277-mw-of-pv-capacity",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/27/japans-30th-solar-auction-allocates-27-7-mw-of-pv-capacity/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "tracker-evolution",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+  "sourceName": "wpengine",
   "body": [
     {
       "type": "p",
-      "text": "Japan has selected seven PV projects ranging in size from 500 kW to 20 MW in its latest procurement exercise.  The lowest bid came in at JPY 5."
+      "text": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches.  Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory."
     },
     {
       "type": "p",
@@ -27,15 +27,7 @@
     },
     {
       "type": "p",
-      "text": "00 ($0. 031)/kWh, while the weighted average final price reached JPY 9."
-    },
-    {
-      "type": "p",
-      "text": "13/kWh. \nThe post Japan’s 30th solar auction allocates 27."
-    },
-    {
-      "type": "p",
-      "text": "7 MW of PV capacity appeared first on pv magazine Global."
+      "text": "The post Tracker evolution appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -105,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Japan’s 30th solar auction allocates 27.7 MW of PV capacity — a notable development in Energy Storage",
+    "Tracker evolution — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -128,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "wpengine",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -165,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Japan’s 30th solar auction allocates 27.7 MW of PV capacity",
+      "date": "2026-12-12",
+      "event": "Tracker evolution",
       "current": true
     },
     {
@@ -199,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "japan",
-    "solar",
+    "tracker",
+    "evolution",
     "emerging tech"
   ],
   "poll": {
@@ -224,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Japan’s 30th solar auction allocates 27.7 MW of PV capacity | Energy Storage News",
-  "metaDescription": "Japan has selected seven PV projects ranging in size from 500 kW to 20 MW in its latest procurement exercise. The lowest bid came in at JPY 5.00 ($0.031)/kWh...",
-  "keywords": "energy storage, battery, solid-state, grid storage, japan, solar, auction, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Tracker evolution | Energy Storage News",
+  "metaDescription": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled”...",
+  "keywords": "energy storage, battery, solid-state, grid storage, tracker, evolution, TechNanoAI, emerging tech news",
+  "featured": false
 }

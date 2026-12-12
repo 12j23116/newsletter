@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795794479220-4",
+  "id": "quantum-1797110046571-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Scientists turn one of the world’s hardest-to-recycle pla... | Quantum Computing News",
-  "excerpt": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts d",
-  "date": "2026-11-27",
+  "title": "CNRS Physics Laboratories Awarded Two ERC Consolidator Gr... | Quantum Computing News",
+  "excerpt": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI,",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "scientists-turn-one-of-the-worlds-hardest-to-recycle-plastics-into-hig",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chir",
+  "sourceLink": "https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/",
+  "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil.  Their innovative process converts discarded PVC into a useful lubricant material in just three hours."
+      "text": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years.  The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic molecules, and the DEEP-Q project at LPTM and JEIP, investigating out-of-equilibrium many-body quantum matter dynamics."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic molecules, and the DEEP-Q project at LPTM and JEIP, investigating out-of-equilibrium many-body quantum matter dynamics.\nThe post CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter D. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Scientists turn one of the world’s hardest-to-recycle plastics into high-perform — a notable development in Quantum Computing",
+    "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Ph — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Mohamed Abdel-Kareem",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Scientists turn one of the world’s hardest-to-recycle plastics into high-perform",
+      "date": "2026-12-12",
+      "event": "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Ph",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "scientists",
-    "world",
+    "physics",
+    "laboratories",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Scientists turn one of the world’s hardest-to-recycle pla... | Quantum Computing News",
-  "metaDescription": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engi...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, scientists, turn, world, TechNanoAI, emerging tech news",
+  "metaTitle": "CNRS Physics Laboratories Awarded Two ERC Consolidator Gr... | Quantum Computing News",
+  "metaDescription": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The fun...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, cnrs, physics, laboratories, TechNanoAI, emerging tech news",
   "featured": false
 }

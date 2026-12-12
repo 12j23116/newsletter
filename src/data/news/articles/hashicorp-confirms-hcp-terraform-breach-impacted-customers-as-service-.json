@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795794473209-3",
+  "id": "ai-1797110039561-4",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Cr... | AI News",
-  "excerpt": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yeste",
-  "date": "2026-11-27",
+  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customer... | AI News",
+  "excerpt": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the c",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infras",
-  "sourceLink": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+  "slug": "hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-service-",
+  "sourceLink": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. \n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported."
+      "text": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday.  It called them a \"small subset\" and said it has told them directly."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "HCP Terraform is the company's hosted Terraform service.  It has been offline since Wednesday, when the company reported unauthorized access to it."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure O — a notable development in AI",
+    "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Of — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure O",
+      "date": "2026-12-12",
+      "event": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Of",
       "current": true
     },
     {
@@ -191,7 +191,7 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "switzerland",
+    "hashicorp",
     "confirms",
     "emerging tech"
   ],
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Switzerland Confirms AI-Assisted Cyberattacks Breached Cr... | AI News",
-  "metaDescription": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, th...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, switzerland, confirms, assisted, TechNanoAI, emerging tech news",
+  "metaTitle": "HashiCorp Confirms HCP Terraform Breach Impacted Customer... | AI News",
+  "metaDescription": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has ...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, hashicorp, confirms, terraform, TechNanoAI, emerging tech news",
   "featured": false
 }

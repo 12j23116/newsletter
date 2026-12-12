@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795794473208-1",
+  "id": "ai-1797110039560-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "How to Keep Your Security Picture Current When Attackers ... | AI News",
-  "excerpt": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in ",
-  "date": "2026-11-27",
+  "title": "OpenAI reportedly sees major revenue slowdown | AI News",
+  "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "how-to-keep-your-security-picture-current-when-attackers-move-at-ai-sp",
-  "sourceLink": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "openai-reportedly-sees-major-revenue-slowdown",
+  "sourceLink": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "Most security metrics are not built to be used.  They are built to be shown."
+      "text": "OpenAI reportedly missed most of its revenue targets in November."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week."
+      "text": "According to reporting from Anthony Ha, OpenAI reportedly missed most of its revenue targets in November.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "How to Keep Your Security Picture Current When Attackers Move at AI Speed — a notable development in AI",
+    "OpenAI reportedly sees major revenue slowdown — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+      "date": "2026-12-12",
+      "event": "OpenAI reportedly sees major revenue slowdown",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "security",
-    "picture",
+    "openai",
+    "reportedly",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "How to Keep Your Security Picture Current When Attackers ... | AI News",
-  "metaDescription": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbe...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, keep, your, security, TechNanoAI, emerging tech news",
+  "metaTitle": "OpenAI reportedly sees major revenue slowdown | AI News",
+  "metaDescription": "OpenAI reportedly missed most of its revenue targets in November. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechNanoAI.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, reportedly, sees, TechNanoAI, emerging tech news",
   "featured": false
 }

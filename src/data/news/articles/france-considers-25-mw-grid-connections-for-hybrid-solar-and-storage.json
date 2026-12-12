@@ -1,21 +1,21 @@
 {
-  "id": "energy-1795794477925-5",
+  "id": "energy-1797110045062-3",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Continued operating losses for Narada Power as battery OE... | Energy Storage News",
-  "excerpt": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report.",
-  "date": "2026-11-27",
+  "title": "France considers 25 MW grid connections for hybrid solar ... | Energy Storage News",
+  "excerpt": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit ",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lo",
-  "sourceLink": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/",
-  "sourceName": "Cameron Murray",
+  "slug": "france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report."
+      "text": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. \nThe post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Cameron Murray, The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Brian Publicover, France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections.\nThe post France considers 25 MW grid connections for hybrid solar and storage appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Continued operating losses for Narada Power as battery OEM falls to lowest Banka — a notable development in Energy Storage",
+    "France considers 25 MW grid connections for hybrid solar and storage — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Cameron Murray",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Continued operating losses for Narada Power as battery OEM falls to lowest Banka",
+      "date": "2026-12-12",
+      "event": "France considers 25 MW grid connections for hybrid solar and storage",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "continued",
-    "operating",
+    "france",
+    "considers",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Continued operating losses for Narada Power as battery OE... | Energy Storage News",
-  "metaDescription": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery Storage...",
-  "keywords": "energy storage, battery, solid-state, grid storage, continued, operating, losses, TechNanoAI, emerging tech news",
+  "metaTitle": "France considers 25 MW grid connections for hybrid solar ... | Energy Storage News",
+  "metaDescription": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networ...",
+  "keywords": "energy storage, battery, solid-state, grid storage, france, considers, grid, TechNanoAI, emerging tech news",
   "featured": false
 }

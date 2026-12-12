@@ -1,21 +1,21 @@
 {
-  "id": "energy-1795794477924-1",
+  "id": "energy-1797110045063-4",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Greenhushing, PV prices, battery prices and the shifting ... | Energy Storage News",
-  "excerpt": "Greenhushing reflects a shift towards prioritising environmental performance over public sustainability commitments, as declining solar PV and battery costs strengthen the economic case for corporate ",
-  "date": "2026-11-27",
+  "title": "Spain allocates €581 million to 722 renewable energy proj... | Energy Storage News",
+  "excerpt": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivol",
+  "date": "2026-12-12",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck",
-  "sourceLink": "https://www.pv-magazine.com/2026/11/27/greenhushing-pv-prices-battery-prices-and-the-shifting-bottleneck/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "spain-allocates-581-million-to-722-renewable-energy-projects",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "Greenhushing reflects a shift towards prioritising environmental performance over public sustainability commitments, as declining solar PV and battery costs strengthen the economic case for corporate decarbonisation.  The solar industry’s next phase of growth will depend less on equipment affordability and more on grid access, system flexibility, integration and long-term operational value."
+      "text": "Spain's RENOINN program has awarded €581. 2 million ($627."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Emiliano Bellini, Greenhushing reflects a shift towards prioritising environmental performance over public sustainability commitments, as declining solar PV and battery costs strengthen the economic case for corporate decarbonisation. The solar industry’s next phase of growth will depend less on equipment affordability and more on grid access, system flexibility, integration and long-term operational value.\nThe post Greenhushing, PV prices, battery prices and the shifting bottleneck appeared first on pv magazine. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage.  Agrivoltaics received more than half of the funding."
+    },
+    {
+      "type": "p",
+      "text": "The post Spain allocates €581 million to 722 renewable energy projects appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Greenhushing, PV prices, battery prices and the shifting bottleneck — a notable development in Energy Storage",
+    "Spain allocates €581 million to 722 renewable energy projects — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +124,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-27",
-      "event": "Greenhushing, PV prices, battery prices and the shifting bottleneck",
+      "date": "2026-12-12",
+      "event": "Spain allocates €581 million to 722 renewable energy projects",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "greenhushing",
-    "prices",
+    "spain",
+    "allocates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Greenhushing, PV prices, battery prices and the shifting ... | Energy Storage News",
-  "metaDescription": "Greenhushing reflects a shift towards prioritising environmental performance over public sustainability commitments, as declining solar PV and battery costs ...",
-  "keywords": "energy storage, battery, solid-state, grid storage, greenhushing, prices, battery, TechNanoAI, emerging tech news",
+  "metaTitle": "Spain allocates €581 million to 722 renewable energy proj... | Energy Storage News",
+  "metaDescription": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation...",
+  "keywords": "energy storage, battery, solid-state, grid storage, spain, allocates, million, TechNanoAI, emerging tech news",
   "featured": false
 }
