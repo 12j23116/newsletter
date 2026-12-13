@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1795877034569-0",
+  "id": "robotics-1797194123366-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Scientists create stunning, non-fading paint without a si... | Robotics News",
-  "excerpt": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silic",
-  "date": "2026-11-28",
+  "title": "Time itself may have a tiny flaw that no clock can escape | Robotics News",
+  "excerpt": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental ",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "scientists-create-stunning-non-fading-paint-without-a-single-pigment",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+  "slug": "time-itself-may-have-a-tiny-flaw-that-no-clock-can-escape",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
   "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading.  Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles."
+      "text": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain.  Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The coating is so lightweight that the color layer for an entire passenger airliner could theoretically weigh less than a carton of milk."
+      "text": "Although these fluctuations are far too small to affect modern timekeeping, they could reveal a hidden connection between quantum mechanics and gravity."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Scientists create stunning, non-fading paint without a single pigment — a notable development in Robotics",
+    "Time itself may have a tiny flaw that no clock can escape — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "Scientists create stunning, non-fading paint without a single pigment",
+      "date": "2026-12-13",
+      "event": "Time itself may have a tiny flaw that no clock can escape",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "scientists",
-    "create",
+    "itself",
+    "clock",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Scientists create stunning, non-fading paint without a si... | Robotics News",
-  "metaDescription": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by na...",
-  "keywords": "robotics, humanoid robot, automation, drones, scientists, create, stunning, TechNanoAI, emerging tech news",
+  "metaTitle": "Time itself may have a tiny flaw that no clock can escape | Robotics News",
+  "metaDescription": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuatio...",
+  "keywords": "robotics, humanoid robot, automation, drones, time, itself, have, TechNanoAI, emerging tech news",
   "featured": true
 }

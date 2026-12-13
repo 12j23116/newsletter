@@ -1,21 +1,21 @@
 {
-  "id": "space-1795877029989-5",
+  "id": "space-1797194118790-2",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Res... | Space Exploration News",
-  "excerpt": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the",
-  "date": "2026-11-28",
+  "title": "Watch live: First Starship booster bound for a Florida la... | Space Exploration News",
+  "excerpt": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay ",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-  "sourceLink": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-  "sourceName": "nasa.gov",
+  "slug": "watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off",
+  "sourceLink": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+  "sourceName": "Houston Harwood",
   "body": [
     {
       "type": "p",
-      "text": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.  Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health."
+      "text": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from nasa.gov, NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Houston Harwood, SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research — a notable development in Space Exploration",
+    "Watch live: First Starship booster bound for a Florida launch rolls off at Kenne — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "nasa.gov",
+      "value": "Houston Harwood",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
+      "date": "2026-12-13",
+      "event": "Watch live: First Starship booster bound for a Florida launch rolls off at Kenne",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "mission",
-    "launch",
+    "watch",
+    "first",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Res... | Space Exploration News",
-  "metaDescription": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th C...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, mission, launch, TechNanoAI, emerging tech news",
+  "metaTitle": "Watch live: First Starship booster bound for a Florida la... | Space Exploration News",
+  "metaDescription": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, watch, live, first, TechNanoAI, emerging tech news",
   "featured": false
 }

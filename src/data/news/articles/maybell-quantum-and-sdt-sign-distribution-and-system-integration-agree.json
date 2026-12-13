@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795877035789-5",
+  "id": "quantum-1797194124480-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "QuTech Coordinates €47.5 Million ($52 Million USD) Europe... | Quantum Computing News",
-  "excerpt": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission. The program will integrate quantum repeat",
-  "date": "2026-11-28",
+  "title": "Maybell Quantum and SDT Sign Distribution and System Inte... | Quantum Computing News",
+  "excerpt": "Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution and system integration of its dilution refrigerators in South Korea, alongside regional distribution across",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qutech-coordinates-475-million-52-million-usd-european-quantum-interne",
-  "sourceLink": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
+  "slug": "maybell-quantum-and-sdt-sign-distribution-and-system-integration-agree",
+  "sourceLink": "https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "QuTech is coordinating the next 3. 5-year phase of the Quantum Internet Alliance (QIA), backed by €47."
+      "text": "Maybell Quantum has partnered with South Korean firm SDT Inc.  for the exclusive distribution and system integration of its dilution refrigerators in South Korea, alongside regional distribution across Japan, Malaysia, and Taiwan."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "5 million ($52 million USD) from the European Commission.  The program will integrate quantum repeaters, integrated photonics, control electronics, and network software into a programmable full-stack quantum internet prototype."
-    },
-    {
-      "type": "p",
-      "text": "The post QuTech Coordinates €47."
+      "text": "Under the agreement, SDT will provide local sales, installation, operator training, and first-line engineering support, while also adopting Maybell as its preferred cryogenic hardware supplier in South Korea and Japan."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet All — a notable development in Quantum Computing",
+    "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for K — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet All",
+      "date": "2026-12-13",
+      "event": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for K",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qutech",
-    "coordinates",
+    "maybell",
+    "quantum",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "QuTech Coordinates €47.5 Million ($52 Million USD) Europe... | Quantum Computing News",
-  "metaDescription": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qutech, coordinates, million, TechNanoAI, emerging tech news",
+  "metaTitle": "Maybell Quantum and SDT Sign Distribution and System Inte... | Quantum Computing News",
+  "metaDescription": "Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution and system integration of its dilution refrigerators in South Ko...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, maybell, quantum, sign, TechNanoAI, emerging tech news",
   "featured": false
 }

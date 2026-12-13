@@ -1,21 +1,21 @@
 {
-  "id": "space-1795877029988-1",
+  "id": "space-1797194118789-0",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph | Space Exploration News",
-  "excerpt": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a diffe",
-  "date": "2026-11-28",
+  "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record S... | Space Exploration News",
+  "excerpt": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent s",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "apod-2026-november-28-apollo-17-vip-site-anaglyph",
-  "sourceLink": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-  "sourceName": "nasa.gov",
+  "slug": "kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+  "sourceLink": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+  "sourceName": "Elizabeth Shaw",
   "body": [
     {
       "type": "p",
-      "text": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+      "text": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.  This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from nasa.gov, APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Elizabeth Shaw, The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.' Kazakhstan [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph — a notable development in Space Exploration",
+    "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "nasa.gov",
+      "value": "Elizabeth Shaw",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+      "date": "2026-12-13",
+      "event": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "november",
-    "apollo",
+    "kazakhstan",
+    "joins",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph | Space Exploration News",
-  "metaDescription": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of th...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, apod, november, apollo, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Kazakhstan Joins Artemis Accords as NASA Reaches Record S... | Space Exploration News",
+  "metaDescription": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the Unit...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, kazakhstan, joins, artemis, TechNanoAI, emerging tech news",
+  "featured": true
 }

@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795877028975-1",
+  "id": "cybersecurity-1797194117800-0",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "pCloud confirms password manager hack after suspicious lo... | Cybersecurity News",
-  "excerpt": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-  "date": "2026-11-28",
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on ... | Cybersecurity News",
+  "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "pcloud-confirms-password-manager-hack-after-suspicious-login-alerts",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-  "sourceName": "Lawrence Abrams",
+  "slug": "cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "sourceName": "Bill Toulas",
   "body": [
     {
       "type": "p",
-      "text": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled.  [..."
+      "text": "Cloudflare will withdraw its 1. 1."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lawrence Abrams, The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "1. 1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites."
+    },
+    {
+      "type": "p",
+      "text": "[..."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "pCloud confirms password manager hack after suspicious login alerts — a notable development in Cybersecurity",
+    "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2 — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +124,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Lawrence Abrams",
+      "value": "Bill Toulas",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "pCloud confirms password manager hack after suspicious login alerts",
+      "date": "2026-12-13",
+      "event": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "pcloud",
-    "confirms",
+    "cloudflare",
+    "service",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "pCloud confirms password manager hack after suspicious lo... | Cybersecurity News",
-  "metaDescription": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authe...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, pcloud, confirms, password, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on ... | Cybersecurity News",
+  "metaDescription": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-i...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, cloudflare, stop, service, TechNanoAI, emerging tech news",
+  "featured": true
 }

@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795877035789-4",
+  "id": "quantum-1797194124479-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "QuTech Launches Quantum Systems Integration Unit to Build... | Quantum Computing News",
-  "excerpt": "QuTech has launched a new Quantum Systems Integration Unit to build open-architecture superconducting quantum computers using a European supply chain. The unit aims to standardize modular system inter",
-  "date": "2026-11-28",
+  "title": "Egypt Releases National Quantum Technology Strategy (2027... | Quantum Computing News",
+  "excerpt": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastr",
+  "date": "2026-12-13",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "qutech-launches-quantum-systems-integration-unit-to-build-open-archite",
-  "sourceLink": "https://quantumcomputingreport.com/qutech-launches-quantum-systems-integration-unit-to-build-open-architecture-superconducting-systems/",
+  "slug": "egypt-releases-national-quantum-technology-strategy-20272030-across-13",
+  "sourceLink": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "QuTech has launched a new Quantum Systems Integration Unit to build open-architecture superconducting quantum computers using a European supply chain.  The unit aims to standardize modular system interfaces and integrate various hardware and software components, with a planned commercial spinout in 2028."
+      "text": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots.  The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This initiative builds on QuTech's Quantum Inspire platform and incorporates recent research from the DiCarlo Lab to advance quantum error correction."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots. The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks.\nThe post Egypt Releases National Qua. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "QuTech Launches Quantum Systems Integration Unit to Build Open-Architecture Supe — a notable development in Quantum Computing",
+    "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initia — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-28",
-      "event": "QuTech Launches Quantum Systems Integration Unit to Build Open-Architecture Supe",
+      "date": "2026-12-13",
+      "event": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initia",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "qutech",
-    "launches",
+    "egypt",
+    "releases",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "QuTech Launches Quantum Systems Integration Unit to Build... | Quantum Computing News",
-  "metaDescription": "QuTech has launched a new Quantum Systems Integration Unit to build open-architecture superconducting quantum computers using a European supply chain. The un...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, qutech, launches, quantum, TechNanoAI, emerging tech news",
+  "metaTitle": "Egypt Releases National Quantum Technology Strategy (2027... | Quantum Computing News",
+  "metaDescription": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars an...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, egypt, releases, national, TechNanoAI, emerging tech news",
   "featured": false
 }
