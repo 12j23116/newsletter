@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795963438623-3",
+  "id": "cybersecurity-1797292288480-0",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Q-Dir and DesktopOK Windows utilities compromised to push... | Cybersecurity News",
-  "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-  "date": "2026-11-29",
+  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPr... | Cybersecurity News",
+  "excerpt": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "slug": "hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
   "sourceName": "Bill Toulas",
   "body": [
     {
       "type": "p",
-      "text": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.  [..."
+      "text": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Bill Toulas, Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Bill Toulas, Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT — a notable development in Cybersecurity",
+    "Hackers poison Popup Maker plugin feed to backdoor WordPress websites — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "date": "2026-12-14",
+      "event": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "desktopok",
-    "windows",
+    "hackers",
+    "poison",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Q-Dir and DesktopOK Windows utilities compromised to push... | Cybersecurity News",
-  "metaDescription": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, desktopok, windows, utilities, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Hackers poison Popup Maker plugin feed to backdoor WordPr... | Cybersecurity News",
+  "metaDescription": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, hackers, poison, popup, TechNanoAI, emerging tech news",
+  "featured": true
 }

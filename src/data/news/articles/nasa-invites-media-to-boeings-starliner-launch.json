@@ -1,21 +1,21 @@
 {
-  "id": "space-1795963439666-1",
+  "id": "space-1797292288747-0",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission | Space Exploration News",
-  "excerpt": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
-  "date": "2026-11-29",
+  "title": "NASA Invites Media to Boeing’s Starliner Launch | Space Exploration News",
+  "excerpt": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "falcon-9-set-to-launch-cygnus-xl-to-iss-on-crs-ng-25-mission",
-  "sourceLink": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-  "sourceName": "Eleanor Day",
+  "slug": "nasa-invites-media-to-boeings-starliner-launch",
+  "sourceLink": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+  "sourceName": "Gerelle Q. Dodson",
   "body": [
     {
       "type": "p",
-      "text": "On Nov.  29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight."
+      "text": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.  NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "com."
+      "text": "According to reporting from Gerelle Q. Dodson, Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission — a notable development in Space Exploration",
+    "NASA Invites Media to Boeing’s Starliner Launch — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Eleanor Day",
+      "value": "Gerelle Q. Dodson",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+      "date": "2026-12-14",
+      "event": "NASA Invites Media to Boeing’s Starliner Launch",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "falcon",
-    "launch",
+    "invites",
+    "media",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission | Space Exploration News",
-  "metaDescription": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo'\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appe...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, falcon, launch, cygnus, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "NASA Invites Media to Boeing’s Starliner Launch | Space Exploration News",
+  "metaDescription": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly ...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, invites, media, TechNanoAI, emerging tech news",
+  "featured": true
 }

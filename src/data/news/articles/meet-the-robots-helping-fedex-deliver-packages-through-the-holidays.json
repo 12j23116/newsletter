@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1795963446894-1",
+  "id": "robotics-1797292293255-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Scientists uncover hidden fingerprints of light that coul... | Robotics News",
-  "excerpt": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engin",
-  "date": "2026-11-29",
+  "title": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
+  "excerpt": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first o",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "scientists-uncover-hidden-fingerprints-of-light-that-could-unlock-futu",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
+  "sourceLink": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+  "sourceName": "Brianna Wessling",
   "body": [
     {
       "type": "p",
-      "text": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material.  The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
+      "text": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. \nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Brianna Wessling, Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Scientists uncover hidden fingerprints of light that could unlock future quantum — a notable development in Robotics",
+    "Meet the robots helping FedEx deliver packages through the holidays — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Brianna Wessling",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Scientists uncover hidden fingerprints of light that could unlock future quantum",
+      "date": "2026-12-14",
+      "event": "Meet the robots helping FedEx deliver packages through the holidays",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "scientists",
-    "uncover",
+    "robots",
+    "helping",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Scientists uncover hidden fingerprints of light that coul... | Robotics News",
-  "metaDescription": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. Th...",
-  "keywords": "robotics, humanoid robot, automation, drones, scientists, uncover, hidden, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
+  "metaDescription": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver pac...",
+  "keywords": "robotics, humanoid robot, automation, drones, meet, robots, helping, TechNanoAI, emerging tech news",
+  "featured": true
 }

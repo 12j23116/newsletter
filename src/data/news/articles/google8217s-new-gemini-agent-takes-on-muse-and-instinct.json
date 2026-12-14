@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795963438125-0",
+  "id": "ai-1797292288076-5",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Anthropic denies that Claude is ‘trained to sabotage work’ | AI News",
-  "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-  "date": "2026-11-29",
+  "title": "Google's new Gemini agent takes on Muse and Instinct | AI News",
+  "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
-  "sourceLink": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "sourceName": "Anthony Ha",
+  "slug": "google8217s-new-gemini-agent-takes-on-muse-and-instinct",
+  "sourceLink": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "sourceName": "Ivan Mehta",
   "body": [
     {
       "type": "p",
-      "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "text": "Google is making the new Gemini agent available to users in the U. S."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": ", Canada, Australia, and South Korea."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Anthropic denies that Claude is ‘trained to sabotage work’ — a notable development in AI",
+    "Google's new Gemini agent takes on Muse and Instinct — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anthony Ha",
+      "value": "Ivan Mehta",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "date": "2026-12-14",
+      "event": "Google's new Gemini agent takes on Muse and Instinct",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "anthropic",
-    "denies",
+    "google",
+    "gemini",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Anthropic denies that Claude is ‘trained to sabotage work’ | AI News",
-  "metaDescription": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. LLMs, agents & the race to AGI. Latest A",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, anthropic, denies, that, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Google's new Gemini agent takes on Muse and Instinct | AI News",
+  "metaDescription": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea. LLMs, agents & the race to AGI. Latest AI developments",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, google, gemini, agent, TechNanoAI, emerging tech news",
+  "featured": false
 }

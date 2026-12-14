@@ -1,21 +1,21 @@
 {
-  "id": "space-1795963439667-2",
+  "id": "space-1797292288748-5",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cy... | Space Exploration News",
-  "excerpt": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is s",
-  "date": "2026-11-29",
+  "title": "SpaceX's Starship Super Heavy booster arrives in Florida ... | Space Exploration News",
+  "excerpt": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the mor",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft",
-  "sourceLink": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-  "sourceName": "Will Robinson-Smith",
+  "slug": "spacex8217s-starship-super-heavy-booster-arrives-in-florida-for-pre-la",
+  "sourceLink": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+  "sourceName": "Houston Harwood",
   "body": [
     {
       "type": "p",
-      "text": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract.  Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov."
+      "text": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "29, at 10:47 a. m."
-    },
-    {
-      "type": "p",
-      "text": "EST (1547 UTC)."
+      "text": "According to reporting from Houston Harwood, SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the  — a notable development in Space Exploration",
+    "SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -124,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Will Robinson-Smith",
+      "value": "Houston Harwood",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the ",
+      "date": "2026-12-14",
+      "event": "SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "coverage",
     "spacex",
+    "starship",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cy... | Space Exploration News",
-  "metaDescription": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, live, coverage, nasa, TechNanoAI, emerging tech news",
+  "metaTitle": "SpaceX's Starship Super Heavy booster arrives in Florida ... | Space Exploration News",
+  "metaDescription": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space ...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, spacex, starship, super, TechNanoAI, emerging tech news",
   "featured": false
 }

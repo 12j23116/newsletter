@@ -1,21 +1,21 @@
 {
-  "id": "space-1795963439668-4",
+  "id": "space-1797292288747-2",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Rocket Lab Electron launch marks new record for small-lif... | Space Exploration News",
-  "excerpt": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. ",
-  "date": "2026-11-29",
+  "title": "NASA Data to Discovery Challenge | Space Exploration News",
+  "excerpt": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food system",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket",
-  "sourceLink": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-  "sourceName": "Will Robinson-Smith",
+  "slug": "nasa-data-to-discovery-challenge",
+  "sourceLink": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+  "sourceName": "Bailey Light",
   "body": [
     {
       "type": "p",
-      "text": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective.  Liftoff occurred at 1:15 p."
+      "text": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
     },
     {
       "type": "p",
@@ -27,15 +27,7 @@
     },
     {
       "type": "p",
-      "text": "m.  NZDT / 0015 UTC on Nov."
-    },
-    {
-      "type": "p",
-      "text": "27 (7:15 p. m."
-    },
-    {
-      "type": "p",
-      "text": "EST on Nov.  26)."
+      "text": "According to reporting from Bailey Light, The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -105,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Rocket Lab Electron launch marks new record for small-lift rocket — a notable development in Space Exploration",
+    "NASA Data to Discovery Challenge — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -128,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Will Robinson-Smith",
+      "value": "Bailey Light",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -165,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "date": "2026-12-14",
+      "event": "NASA Data to Discovery Challenge",
       "current": true
     },
     {
@@ -199,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "rocket",
-    "electron",
+    "discovery",
+    "challenge",
     "emerging tech"
   ],
   "poll": {
@@ -224,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Rocket Lab Electron launch marks new record for small-lif... | Space Exploration News",
-  "metaDescription": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 ...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, rocket, electron, launch, TechNanoAI, emerging tech news",
+  "metaTitle": "NASA Data to Discovery Challenge | Space Exploration News",
+  "metaDescription": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help ...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, data, discovery, TechNanoAI, emerging tech news",
   "featured": false
 }

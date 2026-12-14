@@ -1,21 +1,21 @@
 {
-  "id": "ai-1795963438125-1",
+  "id": "ai-1797292288076-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pre... | AI News",
-  "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-  "date": "2026-11-29",
+  "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands an... | AI News",
+  "excerpt": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authen",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-  "sourceLink": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-  "sourceName": "Anthony Ha",
+  "slug": "microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypass-emai",
+  "sourceLink": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      "text": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. \n\nThe campaign, which started in October 2026, has been codenamed SoftSeal by Guardio."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes.\n\nThe campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ — a notable development in AI",
+    "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authenti — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anthony Ha",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "date": "2026-12-14",
+      "event": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authenti",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "openai",
-    "countersuit",
+    "microsoft",
+    "attackers",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pre... | AI News",
-  "metaDescription": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own. LLMs, agents & the race to AGI. Latest AI developments and analysis fr",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, countersuit, accuses, TechNanoAI, emerging tech news",
+  "metaTitle": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands an... | AI News",
+  "metaDescription": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that ...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, microsoft, flaw, attackers, TechNanoAI, emerging tech news",
   "featured": false
 }

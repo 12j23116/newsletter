@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795963438622-0",
+  "id": "cybersecurity-1797292288481-4",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Webz.io launches self-service dark web APIs with free mon... | Cybersecurity News",
-  "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. ",
-  "date": "2026-11-29",
+  "title": "Police Seize Over 300 Servers and Domains, €3 Million in ... | Cybersecurity News",
+  "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-  "sourceName": "Sponsored by Webz.io",
+  "slug": "police-seize-over-300-servers-and-domains-3-million-in-akira-ransomwar",
+  "sourceLink": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Webz. io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations."
+      "text": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The APIs include $5 in free monthly credits and pay-as-you-go pricing.  [..."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\n\nThe effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Webz.io launches self-service dark web APIs with free monthly credits — a notable development in Cybersecurity",
+    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedo — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Sponsored by Webz.io",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "date": "2026-12-14",
+      "event": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedo",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "launches",
-    "service",
+    "police",
+    "seize",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Webz.io launches self-service dark web APIs with free mon... | Cybersecurity News",
-  "metaDescription": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and undergro...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, webz, launches, self, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Police Seize Over 300 Servers and Domains, €3 Million in ... | Cybersecurity News",
+  "metaDescription": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group respo...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, police, seize, over, TechNanoAI, emerging tech news",
+  "featured": false
 }

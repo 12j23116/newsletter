@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1795963438622-1",
+  "id": "cybersecurity-1797292288481-5",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Hackers Got Into the Air Force Cloud Computing System but... | Cybersecurity News",
-  "excerpt": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts No",
-  "date": "2026-11-29",
+  "title": "Akira ransomware disrupted in global takedown of 300 serv... | Cybersecurity News",
+  "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, a",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "hackers-got-into-the-air-force-cloud-computing-system-but-critical-par",
-  "sourceLink": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-  "sourceName": "Associated Press",
+  "slug": "akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+  "sourceName": "Lawrence Abrams",
   "body": [
     {
       "type": "p",
-      "text": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. \nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek."
+      "text": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Associated Press, The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Lawrence Abrams, An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Imp — a notable development in Cybersecurity",
+    "Akira ransomware disrupted in global takedown of 300 servers, domains — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Associated Press",
+      "value": "Lawrence Abrams",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Imp",
+      "date": "2026-12-14",
+      "event": "Akira ransomware disrupted in global takedown of 300 servers, domains",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "hackers",
-    "force",
+    "akira",
+    "ransomware",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Hackers Got Into the Air Force Cloud Computing System but... | Cybersecurity News",
-  "metaDescription": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force C...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, hackers, into, force, TechNanoAI, emerging tech news",
+  "metaTitle": "Akira ransomware disrupted in global takedown of 300 serv... | Cybersecurity News",
+  "metaDescription": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disrupt...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, akira, ransomware, disrupted, TechNanoAI, emerging tech news",
   "featured": false
 }

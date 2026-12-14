@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795963448407-2",
+  "id": "quantum-1797292294271-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Black hole collisions may obey a surprisingly simple law ... | Quantum Computing News",
-  "excerpt": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researche",
-  "date": "2026-11-29",
+  "title": "Podcast with Callum Stewart, Principal at Bullhound Capital | Quantum Computing News",
+  "excerpt": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders. They discussed Bullhound's portfolio and why Callum be",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "black-hole-collisions-may-obey-a-surprisingly-simple-law-of-nature",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "podcast-with-callum-stewart-principal-at-bullhound-capital",
+  "sourceLink": "https://quantumcomputingreport.com/podcast-with-callum-stewart-principal-at-bullhound-capital/",
+  "sourceName": "Doug Finke",
   "body": [
     {
       "type": "p",
-      "text": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions.  Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy."
+      "text": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders.  They discussed Bullhound's portfolio and why Callum believes quantum companies should be building customer-facing platforms now rather than waiting for fault tolerance and a lot more."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post Podcast with Callum Stewart, Principal at Bullhound Capital appeared first on Quantum Computing Report."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Black hole collisions may obey a surprisingly simple law of nature — a notable development in Quantum Computing",
+    "Podcast with Callum Stewart, Principal at Bullhound Capital — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Doug Finke",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "Black hole collisions may obey a surprisingly simple law of nature",
+      "date": "2026-12-14",
+      "event": "Podcast with Callum Stewart, Principal at Bullhound Capital",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "black",
-    "collisions",
+    "podcast",
+    "callum",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Black hole collisions may obey a surprisingly simple law ... | Quantum Computing News",
-  "metaDescription": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, black, hole, collisions, TechNanoAI, emerging tech news",
+  "metaTitle": "Podcast with Callum Stewart, Principal at Bullhound Capital | Quantum Computing News",
+  "metaDescription": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders. They discus...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, podcast, with, callum, TechNanoAI, emerging tech news",
   "featured": false
 }

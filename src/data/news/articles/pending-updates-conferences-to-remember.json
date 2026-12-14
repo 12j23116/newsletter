@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795963448408-4",
+  "id": "quantum-1797292294271-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "University of Bristol Proposes Ancilla-Assisted Dispersiv... | Quantum Computing News",
-  "excerpt": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coup",
-  "date": "2026-11-29",
+  "title": "Pending Updates: Conferences to Remember | Quantum Computing News",
+  "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-",
-  "sourceLink": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "pending-updates-conferences-to-remember",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/pending-updates-conferences-to-remember/",
+  "sourceName": "Brian Siegelwax",
   "body": [
     {
       "type": "p",
-      "text": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster.  Their \"ancilla-assisted dispersive readout\" uses a second transmon qubit coupled to the same resonator, effectively doubling the signal and reducing measurement time by 40% compared to standard methods."
+      "text": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever.  Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts onsite, and they are pending publication over the coming weeks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This approach helps overcome limitations in quantum error correction by preventing measurement-induced errors without requiring additional hardware."
+      "text": "We will share all of them.  In the..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transm — a notable development in Quantum Computing",
+    "Pending Updates: Conferences to Remember — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "Brian Siegelwax",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transm",
+      "date": "2026-12-14",
+      "event": "Pending Updates: Conferences to Remember",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "university",
-    "bristol",
+    "pending",
+    "updates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "University of Bristol Proposes Ancilla-Assisted Dispersiv... | Quantum Computing News",
-  "metaDescription": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster. Their \"ancilla-assisted dispersive...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, university, bristol, proposes, TechNanoAI, emerging tech news",
+  "metaTitle": "Pending Updates: Conferences to Remember | Quantum Computing News",
+  "metaDescription": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quan...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, pending, updates, conferences, TechNanoAI, emerging tech news",
   "featured": false
 }

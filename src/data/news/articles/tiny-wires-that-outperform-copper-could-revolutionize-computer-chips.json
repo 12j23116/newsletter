@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1795963448408-3",
+  "id": "quantum-1797292294271-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattic... | Quantum Computing News",
-  "excerpt": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor utilizes rubidium-87 atoms and encodes qubit",
-  "date": "2026-11-29",
+  "title": "Tiny wires that outperform copper could revolutionize com... | Quantum Computing News",
+  "excerpt": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock",
+  "date": "2026-12-14",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-u",
-  "sourceLink": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "tiny-wires-that-outperform-copper-could-revolutionize-computer-chips",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor.  This processor utilizes rubidium-87 atoms and encodes qubits in their spatial positions, rather than their internal spin states."
+      "text": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.  The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The system demonstrates high-fidelity single- and two-qubit operations, and has been used to generate 1D and 2D cluster states for quantum computation."
+      "text": "According to reporting from sciencedaily.com, Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin- — a notable development in Quantum Computing",
+    "Tiny wires that outperform copper could revolutionize computer chips — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-11-29",
-      "event": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-",
+      "date": "2026-12-14",
+      "event": "Tiny wires that outperform copper could revolutionize computer chips",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "demonstrates",
-    "qubit",
+    "wires",
+    "outperform",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattic... | Quantum Computing News",
-  "metaDescription": "Researchers at the University of Science and Technology of China (USTC) have developed a 123-qubit ultracold-atom optical lattice processor. This processor u...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, ustc, demonstrates, qubit, TechNanoAI, emerging tech news",
+  "metaTitle": "Tiny wires that outperform copper could revolutionize com... | Quantum Computing News",
+  "metaDescription": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional c...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, tiny, wires, that, TechNanoAI, emerging tech news",
   "featured": false
 }
