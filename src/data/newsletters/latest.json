@@ -1,113 +1,112 @@
 {
-  "issue": 101,
-  "date": "2026-12-07",
-  "subject": "This Week: Biotech, Quantum & more — December 7, 2026",
+  "issue": 102,
+  "date": "2026-12-15",
+  "subject": "This Week: Cybersecurity, Space & more — December 15, 2026",
   "articleCount": 12,
   "topicsCovered": [
-    "biotech",
+    "cybersecurity",
+    "space",
     "quantum",
     "robotics",
-    "space",
     "energy",
-    "cybersecurity",
-    "ai"
+    "biotech"
   ],
   "articles": [
     {
-      "title": "<a href=\"/biotech/abbvie-turns-halozyme-enhanze-big-pharm... | Biotechnology News",
-      "slug": "a-hrefbiotechabbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipe",
-      "topic": "biotech",
-      "excerpt": "AbbVie’s efforts to stay on the cutting edge of immunology drug development have seen the Big Pharma partner with Halozyme to develop subcutaneous therapies for a range of targets.",
-      "url": "https://technanoai.com/news/a-hrefbiotechabbvie-turns-halozyme-enhanze-big-pharmas-immunology-pipe",
-      "date": "2026-12-07"
+      "title": "Akira ransomware disrupted in global takedown of 300 serv... | Cybersecurity News",
+      "slug": "akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+      "topic": "cybersecurity",
+      "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, a",
+      "url": "https://technanoai.com/news/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+      "date": "2026-12-14"
     },
     {
-      "title": "<a href=\"/biotech/denali-scales-pivotal-sanfilippo-test-c... | Biotechnology News",
-      "slug": "a-hrefbiotechdenali-scales-pivotal-sanfilippo-test-climb-closer-fda-fi",
-      "topic": "biotech",
-      "excerpt": "A pivotal study of Denali Therapeutics’ Sanfilippo syndrome type A drug candidate has hit its primary endpoint, keeping the biotech on course to seek FDA approval next year.",
-      "url": "https://technanoai.com/news/a-hrefbiotechdenali-scales-pivotal-sanfilippo-test-climb-closer-fda-fi",
-      "date": "2026-12-07"
+      "title": "Critical Python fastcore flaw unpatched 5 months after di... | Cybersecurity News",
+      "slug": "critical-python-fastcore-flaw-unpatched-5-months-after-disclosure",
+      "topic": "cybersecurity",
+      "excerpt": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [.",
+      "url": "https://technanoai.com/news/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure",
+      "date": "2026-12-14"
     },
     {
-      "title": "A Conference to Remember | Quantum Computing News",
-      "slug": "a-conference-to-remember",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula | Space Exploration News",
+      "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
+      "topic": "space",
+      "excerpt": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a diffe",
+      "url": "https://technanoai.com/news/apod-2026-december-14-wings-of-the-seagull-nebula",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions | Space Exploration News",
+      "slug": "cyclones-spinning-in-opposite-directions",
+      "topic": "space",
+      "excerpt": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over th",
+      "url": "https://technanoai.com/news/cyclones-spinning-in-opposite-directions",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Microsoft Selected as Quantum Software Provider for New M... | Quantum Computing News",
+      "slug": "microsoft-selected-as-quantum-software-provider-for-new-mexico-logical",
       "topic": "quantum",
-      "excerpt": "IQT Korea was held November 25-27, 2026, in Incheon, South Korea, and the memories live on on social media, particularly on LinkedIn. We will share additional links as we discover them, but in the mea",
-      "url": "https://technanoai.com/news/a-conference-to-remember",
-      "date": "2026-12-07"
+      "excerpt": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc. and the University of New Mexico",
+      "url": "https://technanoai.com/news/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical",
+      "date": "2026-12-14"
     },
     {
-      "title": "Anderon and Rigetti Computing Sign 300mm Wafer Manufactur... | Quantum Computing News",
-      "slug": "anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement",
+      "title": "Pending Updates: Conferences to Remember | Quantum Computing News",
+      "slug": "pending-updates-conferences-to-remember",
       "topic": "quantum",
-      "excerpt": "Anderon and Rigetti Computing have signed a 300mm wafer manufacturing agreement to scale commercial production of Rigetti’s superconducting quantum processors at Anderon's Albany, New York facility. F",
-      "url": "https://technanoai.com/news/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement",
-      "date": "2026-12-07"
+      "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
+      "url": "https://technanoai.com/news/pending-updates-conferences-to-remember",
+      "date": "2026-12-14"
     },
     {
-      "title": "The Ups and Downs of Robot Sounds | Robotics News",
-      "slug": "the-ups-and-downs-of-robot-sounds",
+      "title": "Diamonds aren’t forever at eight times the speed of sound | Robotics News",
+      "slug": "diamonds-arent-forever-at-eight-times-the-speed-of-sound",
       "topic": "robotics",
-      "excerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (",
-      "url": "https://technanoai.com/news/the-ups-and-downs-of-robot-sounds",
-      "date": "2026-12-07"
+      "excerpt": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond conve",
+      "url": "https://technanoai.com/news/diamonds-arent-forever-at-eight-times-the-speed-of-sound",
+      "date": "2026-12-14"
     },
     {
-      "title": "A Greener Anatahan | Space Exploration News",
-      "slug": "a-greener-anatahan",
-      "topic": "space",
-      "excerpt": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "url": "https://technanoai.com/news/a-greener-anatahan",
-      "date": "2026-12-07"
+      "title": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
+      "slug": "meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
+      "topic": "robotics",
+      "excerpt": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first o",
+      "url": "https://technanoai.com/news/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
+      "date": "2026-12-14"
     },
     {
-      "title": "APOD: 2026 December 7 – Deep Andromeda | Space Exploration News",
-      "slug": "apod-2026-december-7-deep-andromeda",
-      "topic": "space",
-      "excerpt": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a differen",
-      "url": "https://technanoai.com/news/apod-2026-december-7-deep-andromeda",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Agrivoltaics could generate 32.8 TW using 1% of global ag... | Energy Storage News",
-      "slug": "agrivoltaics-could-generate-328-tw-using-1-of-global-agricultural-land",
+      "title": "China Huaneng completes 'typhoon-resistant' offshore wind... | Energy Storage News",
+      "slug": "china-huaneng-completes-8216typhoon-resistant8217-offshore-wind-solar-",
       "topic": "energy",
-      "excerpt": "A Global Solar Council position paper says agrivoltaics, which currently account for up to 7% of global installed PV capacity, could scale up to a theoretical 32.8 TW, with Africa offering the greates",
-      "url": "https://technanoai.com/news/agrivoltaics-could-generate-328-tw-using-1-of-global-agricultural-land",
-      "date": "2026-12-07"
+      "excerpt": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineer",
+      "url": "https://technanoai.com/news/china-huaneng-completes-8216typhoon-resistant8217-offshore-wind-solar-",
+      "date": "2026-12-14"
     },
     {
-      "title": "Brazil’s storage auctions secure 3 GW of capacity, confir... | Energy Storage News",
-      "slug": "brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitivene",
+      "title": "Fire hits Deye inverter factory in China | Energy Storage News",
+      "slug": "fire-hits-deye-inverter-factory-in-china",
       "topic": "energy",
-      "excerpt": "Brazil’s first two battery storage auctions secured 3 GW of power capacity at prices around 67% below those of thermal power plants contracted in March. Systems with local content accounted for 72.5% ",
-      "url": "https://technanoai.com/news/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitivene",
-      "date": "2026-12-07"
+      "excerpt": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chinese inverter manufacturer is still assessing ",
+      "url": "https://technanoai.com/news/fire-hits-deye-inverter-factory-in-china",
+      "date": "2026-12-14"
     },
     {
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Saf... | Cybersecurity News",
-      "slug": "doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards",
-      "topic": "cybersecurity",
-      "excerpt": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.\nThe post DOJ Outlines How Prosecutors Will Assess Corporate AI Safe",
-      "url": "https://technanoai.com/news/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards",
-      "date": "2026-12-07"
+      "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodeg... | Biotechnology News",
+      "slug": "gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-",
+      "topic": "biotech",
+      "excerpt": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain ag",
+      "url": "https://technanoai.com/news/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-",
+      "date": "2026-12-14"
     },
     {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses | Cybersecurity News",
-      "slug": "doordash-hack-allegedly-exposed-274-million-email-addresses",
-      "topic": "cybersecurity",
-      "excerpt": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "url": "https://technanoai.com/news/doordash-hack-allegedly-exposed-274-million-email-addresses",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Cohere updates its open-source transcription model, launc... | AI News",
-      "slug": "cohere-updates-its-open-source-transcription-model-launches-a-nano-ver",
-      "topic": "ai",
-      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-      "url": "https://technanoai.com/news/cohere-updates-its-open-source-transcription-model-launches-a-nano-ver",
-      "date": "2026-12-07"
+      "title": "New Vivax Malaria Research Model Paves the Way to Test Va... | Biotechnology News",
+      "slug": "new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-tr",
+      "topic": "biotech",
+      "excerpt": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatme",
+      "url": "https://technanoai.com/news/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-tr",
+      "date": "2026-12-14"
     }
   ]
 }
