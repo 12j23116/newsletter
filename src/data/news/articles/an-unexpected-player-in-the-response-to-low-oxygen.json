@@ -1,11 +1,11 @@
 {
-  "id": "bci-1796172068113-0",
+  "id": "bci-1797509000623-2",
   "topic": "bci",
   "topicLabel": "Brain-Computer Interfaces",
   "topicColor": "#0ea5e9",
   "title": "An unexpected player in the response to low oxygen | Brain-Computer Interfaces News",
   "excerpt": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
-  "date": "2026-12-02",
+  "date": "2026-12-17",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/005-bci-neural-link.webp",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-17",
       "event": "An unexpected player in the response to low oxygen",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "An unexpected player in the response to low oxygen | Brain-Computer Interfaces News",
   "metaDescription": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds. Neural implants & EEG control. Latest Brain-Computer Inte",
   "keywords": "brain-computer interface, BCI, neural implant, Neuralink, unexpected, player, response, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }
