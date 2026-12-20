@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398627-2",
+  "id": "quantum-1797765702380-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for G... | Quantum Computing News",
-  "excerpt": "S-Transistors achieved a 99.86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing verification. These JoFETs are designed for cry",
-  "date": "2026-12-05",
+  "title": "KPMG and TRENDONE Publish “Quantum Action is now” Financi... | Quantum Computing News",
+  "excerpt": "KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum strategy, despite upcoming EU mandates requiring PQC migration by 2030 and 2035. The report highlights em",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "s-transistors-reports-9986-pilot-line-wafer-yield-for-graphene-based-s",
-  "sourceLink": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+  "slug": "kpmg-and-trendone-publish-quantum-action-is-now-financial-services-stu",
+  "sourceLink": "https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "S-Transistors achieved a 99. 86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing verification."
+      "text": "KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum strategy, despite upcoming EU mandates requiring PQC migration by 2030 and 2035.  The report highlights emerging hybrid classical-quantum applications in portfolio optimization and fraud detection, while warning that long-lived financial data is already vulnerable to harvest-now, decrypt-later attacks."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "These JoFETs are designed for cryogenic quantum control architectures, aiming to reduce cabling bottlenecks in qubit scaling.  The company will present these results at the JQUEST 3 workshop on December 9, 2026."
-    },
-    {
-      "type": "p",
-      "text": "The post S-Transistors Reports 99."
+      "text": "According to reporting from Mohamed Abdel-Kareem, KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum strategy, despite upcoming EU mandates requiring PQC migration by 2030 and 2035. The report highlights emerging hybrid classical-quantum applications in portfolio optimization and fraud detection, while warning that long-lived financial data is already vulnerable to harvest-now, decrypt-later attacks.\nThe post KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mapping PQC Compli. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene-Based Supercond — a notable development in Quantum Computing",
+    "KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mappi — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene-Based Supercond",
+      "date": "2026-12-20",
+      "event": "KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mappi",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "transistors",
-    "reports",
+    "trendone",
+    "publish",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for G... | Quantum Computing News",
-  "metaDescription": "S-Transistors achieved a 99.86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing veri...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, transistors, reports, pilot, TechNanoAI, emerging tech news",
+  "metaTitle": "KPMG and TRENDONE Publish “Quantum Action is now” Financi... | Quantum Computing News",
+  "metaDescription": "KPMG and TRENDONE’s 2026 study reveals that only 4% of European financial firms have a quantum strategy, despite upcoming EU mandates requiring PQC migration...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, kpmg, trendone, publish, TechNanoAI, emerging tech news",
   "featured": false
 }

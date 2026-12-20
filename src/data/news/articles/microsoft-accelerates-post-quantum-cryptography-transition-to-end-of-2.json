@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398627-1",
+  "id": "quantum-1797765702379-0",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace ... | Quantum Computing News",
-  "excerpt": "Xanadu, in collaboration with Rolls-Royce and AMD, successfully simulated a 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer. This breakthrough, utilizing PennyLane softwar",
-  "date": "2026-12-05",
-  "readTime": "3 min",
+  "title": "Microsoft Accelerates Post-Quantum Cryptography Transitio... | Quantum Computing News",
+  "excerpt": "Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition timeline, moving its target date for migrating critical products and services to hybrid cryptography from",
+  "date": "2026-12-20",
+  "readTime": "4 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-",
-  "sourceLink": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2",
+  "sourceLink": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/",
+  "sourceName": "Doug Finke",
   "body": [
     {
       "type": "p",
-      "text": "Xanadu, in collaboration with Rolls-Royce and AMD, successfully simulated a 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer.  This breakthrough, utilizing PennyLane software and Catalyst compiler optimizations, significantly reduced gate costs and improved compilation times for complex quantum circuits."
+      "text": "Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition timeline, moving its target date for migrating critical products and services to hybrid cryptography from 2029 to the end of 2027.  The decision is driven by recent findings from frontier AI labs demonstrating that artificial intelligence can discover novel attacks against the mathematical foundations of classical cryptography, compounding the long-term threat posed by future quantum computers."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, Xanadu, in collaboration with Rolls-Royce and AMD, successfully simulated a 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer. This breakthrough, utilizing PennyLane software and Catalyst compiler optimizations, significantly reduced gate costs and improved compilation times for complex quantum circuits. The project validated an end-to-end workflow for benchmarking fault-tolerant aerospace algorithms, demonstrating a substantial speedup and parallel efficiency on the L. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Doug Finke, Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition timeline, moving its target date for migrating critical products and services to hybrid cryptography from 2029 to the end of 2027. The decision is driven by recent findings from frontier AI labs demonstrating that artificial intelligence can discover novel attacks against the mathematical foundations of classical cryptography, compounding the long-term threat posed by future quantum computers.\nThe post. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace Fluid Dynamics Block En — a notable development in Quantum Computing",
+    "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citin — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "Doug Finke",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace Fluid Dynamics Block En",
+      "date": "2026-12-20",
+      "event": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citin",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "xanadu",
-    "rolls",
+    "microsoft",
+    "accelerates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Xanadu, Rolls-Royce, and AMD Simulate 40-Qubit Aerospace ... | Quantum Computing News",
-  "metaDescription": "Xanadu, in collaboration with Rolls-Royce and AMD, successfully simulated a 40-qubit aerospace fluid dynamics block encoding on ORNL's Lux supercomputer. Thi...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, xanadu, rolls, royce, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Microsoft Accelerates Post-Quantum Cryptography Transitio... | Quantum Computing News",
+  "metaDescription": "Microsoft has announced a major acceleration of its post-quantum cryptography (PQC) transition timeline, moving its target date for migrating critical produc...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, microsoft, accelerates, post, TechNanoAI, emerging tech news",
+  "featured": true
 }

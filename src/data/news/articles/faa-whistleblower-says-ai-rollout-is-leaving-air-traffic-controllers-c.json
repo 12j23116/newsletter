@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796482390683-2",
+  "id": "ai-1797765697035-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in A... | AI News",
-  "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, whic",
-  "date": "2026-12-05",
+  "title": "FAA whistleblower says AI rollout is leaving air traffic ... | AI News",
+  "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-active-cyberat",
-  "sourceLink": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-c",
+  "sourceLink": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. \n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9."
+      "text": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "3. 0."
-    },
-    {
-      "type": "p",
-      "text": "35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9."
+      "text": "According to reporting from Anthony Ha, An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks — a notable development in AI",
+    "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -124,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Anthony Ha",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "date": "2026-12-20",
+      "event": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "hackers",
-    "exploit",
+    "whistleblower",
+    "rollout",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in A... | AI News",
-  "metaDescription": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitat...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, hackers, exploit, veeam, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "FAA whistleblower says AI rollout is leaving air traffic ... | AI News",
+  "metaDescription": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, whistleblower, says, rollout, TechNanoAI, emerging tech news",
+  "featured": true
 }

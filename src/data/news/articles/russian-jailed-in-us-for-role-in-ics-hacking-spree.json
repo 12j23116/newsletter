@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1796482391131-0",
+  "id": "cybersecurity-1797765697402-4",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "CTM360: Fake Google Play and App Store pages push casino ... | Cybersecurity News",
-  "excerpt": "[...]",
-  "date": "2026-12-05",
+  "title": "Russian Jailed in US for Role in ICS Hacking Spree | Cybersecurity News",
+  "excerpt": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared ",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "ctm360-fake-google-play-and-app-store-pages-push-casino-scams",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-  "sourceName": "Sponsored by CTM360",
+  "slug": "russian-jailed-in-us-for-role-in-ics-hacking-spree",
+  "sourceLink": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+  "sourceName": "Ionut Arghire",
   "body": [
     {
       "type": "p",
-      "text": "[..."
+      "text": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. \nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Sponsored by CTM360, [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Ionut Arghire, Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "CTM360: Fake Google Play and App Store pages push casino scams — a notable development in Cybersecurity",
+    "Russian Jailed in US for Role in ICS Hacking Spree — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Sponsored by CTM360",
+      "value": "Ionut Arghire",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "date": "2026-12-20",
+      "event": "Russian Jailed in US for Role in ICS Hacking Spree",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "google",
-    "store",
+    "russian",
+    "jailed",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "CTM360: Fake Google Play and App Store pages push casino ... | Cybersecurity News",
-  "metaDescription": "[...] Post-quantum crypto & AI defense. Latest Cybersecurity developments and analysis from TechNanoAI.",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, fake, google, play, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Russian Jailed in US for Role in ICS Hacking Spree | Cybersecurity News",
+  "metaDescription": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, russian, jailed, role, TechNanoAI, emerging tech news",
+  "featured": false
 }

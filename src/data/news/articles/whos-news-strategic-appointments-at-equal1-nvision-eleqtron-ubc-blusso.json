@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398628-4",
+  "id": "quantum-1797765702380-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Université de Sherbrooke Researchers Scale Free-Fermion Q... | Quantum Computing News",
-  "excerpt": "Researchers from Université de Sherbrooke have scaled free-fermion quantum surrogates to 100,000 qubits for optimization and machine learning. They developed frameworks using MatchCake and TorchPfaffi",
-  "date": "2026-12-05",
+  "title": "Who’s News: Strategic Appointments at Equal1, NVision, el... | Quantum Computing News",
+  "excerpt": "Recent strategic appointments in the quantum technology sector include Kelyn Brannon as CFO at Equal1, Dr. Marko Lončar joining NVision's Scientific Advisory Board, and eleQtron establishing its inaug",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "universit-de-sherbrooke-researchers-scale-free-fermion-quantum-surroga",
-  "sourceLink": "https://quantumcomputingreport.com/universite-de-sherbrooke-researchers-scale-free-fermion-quantum-surrogates-to-100000-qubits-for-optimization-and-machine-learning-benchmarks/",
+  "slug": "whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusso",
+  "sourceLink": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Researchers from Université de Sherbrooke have scaled free-fermion quantum surrogates to 100,000 qubits for optimization and machine learning.  They developed frameworks using MatchCake and TorchPfaffian libraries to benchmark quantum optimization and QML at industrial scales."
+      "text": "Recent strategic appointments in the quantum technology sector include Kelyn Brannon as CFO at Equal1, Dr.  Marko Lončar joining NVision's Scientific Advisory Board, and eleQtron establishing its inaugural SAB with prominent quantum researchers."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Their findings suggest that empirical claims of quantum advantage need to surpass matched free-fermion surrogates to prove reliance on classically intractable quantum resources."
+      "text": "Additionally, UBC Blusson QMI appointed Stewart Fast as Managing Director, while QuSecure named pioneering mathematician Dr.  Peter Shor to its Scientific Advisory Board."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Université de Sherbrooke Researchers Scale Free-Fermion Quantum Surrogates to 10 — a notable development in Quantum Computing",
+    "Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "Université de Sherbrooke Researchers Scale Free-Fermion Quantum Surrogates to 10",
+      "date": "2026-12-20",
+      "event": "Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "universit",
-    "sherbrooke",
+    "strategic",
+    "appointments",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Université de Sherbrooke Researchers Scale Free-Fermion Q... | Quantum Computing News",
-  "metaDescription": "Researchers from Université de Sherbrooke have scaled free-fermion quantum surrogates to 100,000 qubits for optimization and machine learning. They developed...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, universit, sherbrooke, researchers, TechNanoAI, emerging tech news",
+  "metaTitle": "Who’s News: Strategic Appointments at Equal1, NVision, el... | Quantum Computing News",
+  "metaDescription": "Recent strategic appointments in the quantum technology sector include Kelyn Brannon as CFO at Equal1, Dr. Marko Lončar joining NVision's Scientific Advisory...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, news, strategic, appointments, TechNanoAI, emerging tech news",
   "featured": false
 }

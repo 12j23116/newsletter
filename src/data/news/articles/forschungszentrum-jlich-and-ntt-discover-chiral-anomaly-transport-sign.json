@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398627-3",
+  "id": "quantum-1797765702380-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Quantized Technologies Raises US$5.5 Million Seed Round f... | Quantum Computing News",
-  "excerpt": "Quantized Technologies Inc. (QTi) secured US$5.5 million in seed funding to advance its quantum entanglement networking infrastructure. The company, a spin-off from the University of Calgary, is devel",
-  "date": "2026-12-05",
+  "title": "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly ... | Quantum Computing News",
+  "excerpt": "Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly transport signatures—including negative longitudinal magnetoresistance and a robust planar Hall eff",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "quantized-technologies-raises-us55-million-seed-round-for-quantum-enta",
-  "sourceLink": "https://quantumcomputingreport.com/quantized-technologies-raises-us5-5-million-seed-round-for-quantum-entanglement-networking-infrastructure/",
+  "slug": "forschungszentrum-jlich-and-ntt-discover-chiral-anomaly-transport-sign",
+  "sourceLink": "https://quantumcomputingreport.com/forschungszentrum-julich-and-ntt-discover-chiral-anomaly-transport-signatures-in-cmos-compatible-group-iv-semiconductor/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Quantized Technologies Inc.  (QTi) secured US$5."
+      "text": "Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly transport signatures—including negative longitudinal magnetoresistance and a robust planar Hall effect—in carbon-doped germanium-tin alloys grown on standard silicon wafers.  This breakthrough uses dilute alloy engineering to achieve CMOS-compatible materials for future spintronics and quantum hardware applications."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "5 million in seed funding to advance its quantum entanglement networking infrastructure.  The company, a spin-off from the University of Calgary, is developing hardware to connect quantum processors and memories using standard fiber optics."
-    },
-    {
-      "type": "p",
-      "text": "QTi aims to enable distributed quantum workloads and overcome single-chip scaling limitations in existing quantum systems. \nThe post Quantized Technologies Raises US$5."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly transport signatures—including negative longitudinal magnetoresistance and a robust planar Hall effect—in carbon-doped germanium-tin alloys grown on standard silicon wafers. This breakthrough uses dilute alloy engineering to achieve CMOS-compatible materials for future spintronics and quantum hardware applications.\nThe post Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signat. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Quantized Technologies Raises US$5.5 Million Seed Round for Quantum Entanglement — a notable development in Quantum Computing",
+    "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signatures in — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "Quantized Technologies Raises US$5.5 Million Seed Round for Quantum Entanglement",
+      "date": "2026-12-20",
+      "event": "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly Transport Signatures in",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "quantized",
-    "technologies",
+    "forschungszentrum",
+    "discover",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Quantized Technologies Raises US$5.5 Million Seed Round f... | Quantum Computing News",
-  "metaDescription": "Quantized Technologies Inc. (QTi) secured US$5.5 million in seed funding to advance its quantum entanglement networking infrastructure. The company, a spin-o...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quantized, technologies, raises, TechNanoAI, emerging tech news",
+  "metaTitle": "Forschungszentrum Jülich and NTT Discover Chiral-Anomaly ... | Quantum Computing News",
+  "metaDescription": "Researchers from Forschungszentrum Jülich, NTT, and partner institutions demonstrated chiral-anomaly transport signatures—including negative longitudinal mag...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, forschungszentrum, lich, discover, TechNanoAI, emerging tech news",
   "featured": false
 }

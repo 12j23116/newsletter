@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398626-0",
+  "id": "quantum-1797765702380-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "U.S. Department of Energy Launches $20 Million Genesis Mi... | Quantum Computing News",
-  "excerpt": "The U.S. Department of Energy (DOE) is offering up to $20 million in funding through its Genesis Mission Platform (GMP) R'D Partnerships Program. The program seeks proposals from U.S. businesses, univ",
-  "date": "2026-12-05",
+  "title": "Germany Commissions QUBE II Quantum Key Distribution Cube... | Quantum Computing News",
+  "excerpt": "Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch. Additionally, funding has been announced f",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "us-department-of-energy-launches-20-million-genesis-mission-platform-r",
-  "sourceLink": "https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams/",
+  "slug": "germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launc",
+  "sourceLink": "https://quantumcomputingreport.com/germany-commissions-qube-ii-quantum-key-distribution-cubesat-and-launches-2029-qube-iii-follow-on-mission/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "The U. S."
+      "text": "Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch.  Additionally, funding has been announced for the QUBE III follow-on mission, scheduled for 2029 to test operational space-based quantum communication technologies for European networks."
     },
     {
       "type": "p",
@@ -27,15 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Department of Energy (DOE) is offering up to $20 million in funding through its Genesis Mission Platform (GMP) R'D Partnerships Program.  The program seeks proposals from U."
-    },
-    {
-      "type": "p",
-      "text": "S.  businesses, universities, and nonprofits in quantum-AI and modeling to integrate with the Genesis Mission Platform and the American Science Cloud."
-    },
-    {
-      "type": "p",
-      "text": "Applications are due by January 15, 2027. \nThe post U."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch. Additionally, funding has been announced for the QUBE III follow-on mission, scheduled for 2029 to test operational space-based quantum communication technologies for European networks.\nThe post Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 QUBE III Follow-On Mission appeared first on Quantum Computing Repor. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -105,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R'D Part — a notable development in Quantum Computing",
+    "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 Q — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -165,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R'D Part",
+      "date": "2026-12-20",
+      "event": "Germany Commissions QUBE II Quantum Key Distribution CubeSat and Launches 2029 Q",
       "current": true
     },
     {
@@ -199,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "department",
-    "energy",
+    "germany",
+    "commissions",
     "emerging tech"
   ],
   "poll": {
@@ -224,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "U.S. Department of Energy Launches $20 Million Genesis Mi... | Quantum Computing News",
-  "metaDescription": "The U.S. Department of Energy (DOE) is offering up to $20 million in funding through its Genesis Mission Platform (GMP) R'D Partnerships Program. The program...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, department, energy, launches, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Germany Commissions QUBE II Quantum Key Distribution Cube... | Quantum Computing News",
+  "metaDescription": "Germany has commissioned the QUBE II quantum key distribution CubeSat at OHB System AG to begin in-orbit optical key exchanges following its May 2026 launch....",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, germany, commissions, qube, TechNanoAI, emerging tech news",
+  "featured": false
 }

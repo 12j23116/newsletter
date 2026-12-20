@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796482398628-5",
+  "id": "quantum-1797765702381-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by... | Quantum Computing News",
-  "excerpt": "IBM Research has developed a fault-tolerant quantum factoring algorithm that significantly reduces the logical qubit and Toffoli gate costs for factoring structured integers (N = A²B). This new method",
-  "date": "2026-12-05",
+  "title": "German Industry Association DIVQSec Publishes Position Pa... | Quantum Computing News",
+  "excerpt": "The German Industry Association for Quantum Security (DIVQSec) has released a position paper advocating a phased, hybrid deployment combining classical cryptography, post-quantum cryptography (PQC), a",
+  "date": "2026-12-20",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-",
-  "sourceLink": "https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/",
+  "slug": "german-industry-association-divqsec-publishes-position-paper-advocatin",
+  "sourceLink": "https://quantumcomputingreport.com/german-industry-association-divqsec-publishes-position-paper-advocating-phased-hybrid-pqc-and-qkd-deployment/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "IBM Research has developed a fault-tolerant quantum factoring algorithm that significantly reduces the logical qubit and Toffoli gate costs for factoring structured integers (N = A²B).  This new method, detailed in a technical preprint, slashes these costs by over 50% compared to previous approaches."
+      "text": "The German Industry Association for Quantum Security (DIVQSec) has released a position paper advocating a phased, hybrid deployment combining classical cryptography, post-quantum cryptography (PQC), and quantum key distribution (QKD).  The consortium emphasizes that PQC and QKD serve as complementary layers—providing algorithmic and physical security, respectively—to protect long-term communications against future quantum threats."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, IBM Research has developed a fault-tolerant quantum factoring algorithm that significantly reduces the logical qubit and Toffoli gate costs for factoring structured integers (N = A²B). This new method, detailed in a technical preprint, slashes these costs by over 50% compared to previous approaches. The research also introduces algorithmic modifications like modular-reduction preprocessing and sampling uniform superpositions of odd integers, resulting in estimated wall-clock runtimes of minutes. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Mohamed Abdel-Kareem, The German Industry Association for Quantum Security (DIVQSec) has released a position paper advocating a phased, hybrid deployment combining classical cryptography, post-quantum cryptography (PQC), and quantum key distribution (QKD). The consortium emphasizes that PQC and QKD serve as complementary layers—providing algorithmic and physical security, respectively—to protect long-term communications against future quantum threats.\nThe post German Industry Association DIVQSec Publishes Position Pa. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structure — a notable development in Quantum Computing",
+    "German Industry Association DIVQSec Publishes Position Paper Advocating Phased H — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-05",
-      "event": "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structure",
+      "date": "2026-12-20",
+      "event": "German Industry Association DIVQSec Publishes Position Paper Advocating Phased H",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "research",
-    "logical",
+    "german",
+    "industry",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "IBM Research Cuts Logical Qubit and Toffoli Gate Costs by... | Quantum Computing News",
-  "metaDescription": "IBM Research has developed a fault-tolerant quantum factoring algorithm that significantly reduces the logical qubit and Toffoli gate costs for factoring str...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, research, cuts, logical, TechNanoAI, emerging tech news",
+  "metaTitle": "German Industry Association DIVQSec Publishes Position Pa... | Quantum Computing News",
+  "metaDescription": "The German Industry Association for Quantum Security (DIVQSec) has released a position paper advocating a phased, hybrid deployment combining classical crypt...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, german, industry, association, TechNanoAI, emerging tech news",
   "featured": false
 }
