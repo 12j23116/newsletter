@@ -1,112 +1,113 @@
 {
-  "issue": 102,
-  "date": "2026-12-15",
-  "subject": "This Week: Cybersecurity, Space & more — December 15, 2026",
+  "issue": 103,
+  "date": "2026-12-21",
+  "subject": "This Week: Cybersecurity, Biotech & more — December 21, 2026",
   "articleCount": 12,
   "topicsCovered": [
     "cybersecurity",
-    "space",
-    "quantum",
-    "robotics",
+    "biotech",
+    "ai",
     "energy",
-    "biotech"
+    "materials",
+    "quantum",
+    "space"
   ],
   "articles": [
     {
-      "title": "Akira ransomware disrupted in global takedown of 300 serv... | Cybersecurity News",
-      "slug": "akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+      "title": "European railway operator Eurostar discloses data breach | Cybersecurity News",
+      "slug": "european-railway-operator-eurostar-discloses-data-breach",
       "topic": "cybersecurity",
-      "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, a",
-      "url": "https://technanoai.com/news/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
-      "date": "2026-12-14"
+      "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "url": "https://technanoai.com/news/european-railway-operator-eurostar-discloses-data-breach",
+      "date": "2026-12-21"
     },
     {
-      "title": "Critical Python fastcore flaw unpatched 5 months after di... | Cybersecurity News",
-      "slug": "critical-python-fastcore-flaw-unpatched-5-months-after-disclosure",
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Se... | Cybersecurity News",
+      "slug": "max-severity-vulnerabilities-patched-in-apache-traffic-server",
       "topic": "cybersecurity",
-      "excerpt": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [.",
-      "url": "https://technanoai.com/news/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure",
-      "date": "2026-12-14"
+      "excerpt": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.\nThe post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on Securit",
+      "url": "https://technanoai.com/news/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+      "date": "2026-12-21"
     },
     {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula | Space Exploration News",
-      "slug": "apod-2026-december-14-wings-of-the-seagull-nebula",
-      "topic": "space",
-      "excerpt": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a diffe",
-      "url": "https://technanoai.com/news/apod-2026-december-14-wings-of-the-seagull-nebula",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions | Space Exploration News",
-      "slug": "cyclones-spinning-in-opposite-directions",
-      "topic": "space",
-      "excerpt": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over th",
-      "url": "https://technanoai.com/news/cyclones-spinning-in-opposite-directions",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Microsoft Selected as Quantum Software Provider for New M... | Quantum Computing News",
-      "slug": "microsoft-selected-as-quantum-software-provider-for-new-mexico-logical",
-      "topic": "quantum",
-      "excerpt": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc. and the University of New Mexico",
-      "url": "https://technanoai.com/news/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Pending Updates: Conferences to Remember | Quantum Computing News",
-      "slug": "pending-updates-conferences-to-remember",
-      "topic": "quantum",
-      "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
-      "url": "https://technanoai.com/news/pending-updates-conferences-to-remember",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Diamonds aren’t forever at eight times the speed of sound | Robotics News",
-      "slug": "diamonds-arent-forever-at-eight-times-the-speed-of-sound",
-      "topic": "robotics",
-      "excerpt": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond conve",
-      "url": "https://technanoai.com/news/diamonds-arent-forever-at-eight-times-the-speed-of-sound",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
-      "slug": "meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
-      "topic": "robotics",
-      "excerpt": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first o",
-      "url": "https://technanoai.com/news/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "China Huaneng completes 'typhoon-resistant' offshore wind... | Energy Storage News",
-      "slug": "china-huaneng-completes-8216typhoon-resistant8217-offshore-wind-solar-",
-      "topic": "energy",
-      "excerpt": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineer",
-      "url": "https://technanoai.com/news/china-huaneng-completes-8216typhoon-resistant8217-offshore-wind-solar-",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Fire hits Deye inverter factory in China | Energy Storage News",
-      "slug": "fire-hits-deye-inverter-factory-in-china",
-      "topic": "energy",
-      "excerpt": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chinese inverter manufacturer is still assessing ",
-      "url": "https://technanoai.com/news/fire-hits-deye-inverter-factory-in-china",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Gut Microbiome Changes Linked to Brain Aging and Neurodeg... | Biotechnology News",
-      "slug": "gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-",
+      "title": "10x Genomics Doubles Down on Clinical Collaborations | Biotechnology News",
+      "slug": "10x-genomics-doubles-down-on-clinical-collaborations",
       "topic": "biotech",
-      "excerpt": "Study findings suggest that age-related changes in molecules produced by the gut microbiome impact on RNA splicing and chromatin accessibility in the mouse brain and may play a role in normal brain ag",
-      "url": "https://technanoai.com/news/gut-microbiome-changes-linked-to-brain-aging-and-neurodegeneration-in-",
-      "date": "2026-12-14"
+      "excerpt": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutio",
+      "url": "https://technanoai.com/news/10x-genomics-doubles-down-on-clinical-collaborations",
+      "date": "2026-12-21"
     },
     {
-      "title": "New Vivax Malaria Research Model Paves the Way to Test Va... | Biotechnology News",
-      "slug": "new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-tr",
-      "topic": "biotech",
-      "excerpt": "Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatme",
-      "url": "https://technanoai.com/news/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-tr",
-      "date": "2026-12-14"
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Buil... | AI News",
+      "slug": "attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerg",
+      "topic": "ai",
+      "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yest",
+      "url": "https://technanoai.com/news/attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerg",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linke... | AI News",
+      "slug": "fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-63-billi",
+      "topic": "ai",
+      "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act",
+      "url": "https://technanoai.com/news/fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-63-billi",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German batte... | Energy Storage News",
+      "slug": "ads-tec-energy-secures-permit-for-1-gw4-gwh-german-battery-project",
+      "topic": "energy",
+      "excerpt": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its i",
+      "url": "https://technanoai.com/news/ads-tec-energy-secures-permit-for-1-gw4-gwh-german-battery-project",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "AI data centers to drive new global storage demand in 2035 | Energy Storage News",
+      "slug": "ai-data-centers-to-drive-new-global-storage-demand-in-2035",
+      "topic": "energy",
+      "excerpt": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable",
+      "url": "https://technanoai.com/news/ai-data-centers-to-drive-new-global-storage-demand-in-2035",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "A 72-year-old invention could unlock more powerful quantu... | Advanced Materials News",
+      "slug": "a-72-year-old-invention-could-unlock-more-powerful-quantum-computers",
+      "topic": "materials",
+      "excerpt": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts fai",
+      "url": "https://technanoai.com/news/a-72-year-old-invention-could-unlock-more-powerful-quantum-computers",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Scientists discover a better way to make materials glow i... | Advanced Materials News",
+      "slug": "scientists-discover-a-better-way-to-make-materials-glow-in-the-dark",
+      "topic": "materials",
+      "excerpt": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new",
+      "url": "https://technanoai.com/news/scientists-discover-a-better-way-to-make-materials-glow-in-the-dark",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and... | Quantum Computing News",
+      "slug": "fundacin-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-a",
+      "topic": "quantum",
+      "excerpt": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware. It outlines ten priority actions to accel",
+      "url": "https://technanoai.com/news/fundacin-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-a",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Google.org and Google Quantum AI Award 16 Academic Projec... | Quantum Computing News",
+      "slug": "googleorg-and-google-quantum-ai-award-16-academic-projects-targeting-e",
+      "topic": "quantum",
+      "excerpt": "Google.org and Google Quantum AI have awarded 16 academic projects up to $100,000 each to advance early fault-tolerant quantum algorithms and QPU security. The grants support 25 researchers across 17 ",
+      "url": "https://technanoai.com/news/googleorg-and-google-quantum-ai-award-16-academic-projects-targeting-e",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spira... | Space Exploration News",
+      "slug": "apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "topic": "space",
+      "excerpt": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a d",
+      "url": "https://technanoai.com/news/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "date": "2026-12-21"
     }
   ]
 }
