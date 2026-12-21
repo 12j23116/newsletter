@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796568737469-4",
+  "id": "quantum-1797860851428-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "UK Government and 10 Enterprise Partners Publish Quantum ... | Quantum Computing News",
-  "excerpt": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantu",
-  "date": "2026-12-06",
+  "title": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and... | Quantum Computing News",
+  "excerpt": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware. It outlines ten priority actions to accel",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "uk-government-and-10-enterprise-partners-publish-quantum-growth-allian",
-  "sourceLink": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent/",
+  "slug": "fundacin-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-a",
+  "sourceLink": "https://quantumcomputingreport.com/fundacion-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-actions-to-scale-industrial-adoption/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance.  This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantum computing and aggregate demand requirements for quantum sensing, networking, and timing technologies."
+      "text": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware.  It outlines ten priority actions to accelerate industrial adoption, bridge the gap between academic research and commercial deployment, and overcome financing and IP barriers."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The alliance will publish initial priority areas and end-user specifications by summer 2027 to guide future public investment."
+      "text": "The post Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions to Scale Industrial Adoption appeared first on Quantum Computing Report."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Stateme — a notable development in Quantum Computing",
+    "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions t — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Stateme",
+      "date": "2026-12-21",
+      "event": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and Outlines Ten Actions t",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "government",
-    "enterprise",
+    "fundaci",
+    "cotec",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "UK Government and 10 Enterprise Partners Publish Quantum ... | Quantum Computing News",
-  "metaDescription": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, a...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, government, enterprise, partners, TechNanoAI, emerging tech news",
+  "metaTitle": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and... | Quantum Computing News",
+  "metaDescription": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, fundaci, cotec, report, TechNanoAI, emerging tech news",
   "featured": false
 }

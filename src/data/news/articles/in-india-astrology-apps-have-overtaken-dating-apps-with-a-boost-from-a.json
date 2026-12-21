@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796568731777-3",
+  "id": "ai-1797860844228-5",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Gover... | AI News",
-  "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves",
-  "date": "2026-12-06",
+  "title": "In India, astrology apps have overtaken dating apps, with... | AI News",
+  "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-cri",
-  "sourceLink": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-a",
+  "sourceLink": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "sourceName": "Jagmeet Singh",
   "body": [
     {
       "type": "p",
-      "text": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U. S."
+      "text": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Federal Bureau of Investigation (FBI) warned today. \n\nThe campaigns have been running since at least October."
-    },
-    {
-      "type": "p",
-      "text": "The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them."
+      "text": "According to reporting from Jagmeet Singh, Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infr — a notable development in AI",
+    "In India, astrology apps have overtaken dating apps, with a boost from AI — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -124,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Jagmeet Singh",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infr",
+      "date": "2026-12-21",
+      "event": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "warns",
-    "hackers",
+    "india",
+    "astrology",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "FBI Warns Hackers Are Using Autonomous AI to Attack Gover... | AI News",
-  "metaDescription": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around ...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, warns, hackers, using, TechNanoAI, emerging tech news",
+  "metaTitle": "In India, astrology apps have overtaken dating apps, with... | AI News",
+  "metaDescription": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, india, astrology, apps, TechNanoAI, emerging tech news",
   "featured": false
 }

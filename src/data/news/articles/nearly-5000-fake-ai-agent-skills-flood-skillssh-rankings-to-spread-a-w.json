@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796568731776-1",
+  "id": "ai-1797860844227-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subs... | AI News",
-  "excerpt": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-  "date": "2026-12-06",
+  "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Ranking... | AI News",
+  "excerpt": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install a",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-  "sourceLink": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-  "sourceName": "Anthony Ha",
+  "slug": "nearly-5000-fake-ai-agent-skills-flood-skillssh-rankings-to-spread-a-w",
+  "sourceLink": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+      "text": "Thousands of fake skills for AI coding agents have flooded skills. sh, a skill directory credited to Vercel, software supply chain security company JFrog said today."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, YouTube stopped short of removing or fully demonetizing AI-generated music.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts — a notable development in AI",
+    "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows I — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anthony Ha",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "date": "2026-12-21",
+      "event": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows I",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "youtube",
-    "cutting",
+    "nearly",
+    "agent",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subs... | AI News",
-  "metaDescription": "YouTube stopped short of removing or fully demonetizing AI-generated music. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechNanoAI.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, youtube, says, cutting, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Ranking... | AI News",
+  "metaDescription": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, nearly, fake, agent, TechNanoAI, emerging tech news",
+  "featured": true
 }

@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796568737469-3",
+  "id": "quantum-1797860851427-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "UK Government Awards Over £140 Million ($181.8 Million US... | Quantum Computing News",
-  "excerpt": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing sca",
-  "date": "2026-12-06",
+  "title": "Open Quantum Institute, Google Quantum AI, Microsoft, and... | Quantum Computing News",
+  "excerpt": "Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic quantum advantages. The report emphasizes ove",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "uk-government-awards-over-140-million-1818-million-usd-across-11-quant",
-  "sourceLink": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+  "slug": "open-quantum-institute-google-quantum-ai-microsoft-and-nvidia-catalog-",
+  "sourceLink": "https://quantumcomputingreport.com/open-quantum-institute-google-quantum-ai-microsoft-and-nvidia-catalog-24-super-quadratic-advantage-regimes/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program.  This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures."
+      "text": "Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic quantum advantages.  The report emphasizes overcoming end-to-end bottlenecks like data-loading and tomography costs, offering enterprise buyers an algorithms-first checklist to separate verifiable fault-tolerant targets from heuristic claims."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The program aims to establish standardized evaluation benchmarks and pave the way for future investment in large-scale fault-tolerant quantum computers. \nThe post UK Government Awards Over £140 Million ($181."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic quantum advantages. The report emphasizes overcoming end-to-end bottlenecks like data-loading and tomography costs, offering enterprise buyers an algorithms-first checklist to separate verifiable fault-tolerant targets from heuristic claims.\nThe post Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Super-Quadratic Ad. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Co — a notable development in Quantum Computing",
+    "Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Supe — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Co",
+      "date": "2026-12-21",
+      "event": "Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Supe",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "government",
-    "awards",
+    "quantum",
+    "institute",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "UK Government Awards Over £140 Million ($181.8 Million US... | Quantum Computing News",
-  "metaDescription": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of pro...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, government, awards, over, TechNanoAI, emerging tech news",
+  "metaTitle": "Open Quantum Institute, Google Quantum AI, Microsoft, and... | Quantum Computing News",
+  "metaDescription": "Researchers from major tech and quantum institutions published a comprehensive compendium evaluating 24 computational problems for genuine super-quadratic qu...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, open, quantum, institute, TechNanoAI, emerging tech news",
   "featured": false
 }

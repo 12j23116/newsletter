@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796568737469-5",
+  "id": "quantum-1797860851427-0",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure ... | Quantum Computing News",
-  "excerpt": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre. This project combines advan",
-  "date": "2026-12-06",
+  "title": "Quantum Error Correction and Full-Stack Co-Design with Pr... | Quantum Computing News",
+  "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "aegiq-secures-14-million-182-million-usd-uk-proqure-contract-to-build-",
-  "sourceLink": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "quantum-error-correction-and-full-stack-co-design-with-pranav-gokhale",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/quantum-error-correction-and-full-stack-co-design-with-pranav-gokhale/",
+  "sourceName": "Brian Siegelwax",
   "body": [
     {
       "type": "p",
-      "text": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre.  This project combines advanced photon sources and silicon photonics with a focus on integrating with high-performance computing."
+      "text": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever.  Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts onsite, and they are pending publication over the coming weeks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The testbed aims to validate quantum computing for various industries and prepare for future large-scale procurement. \nThe post Aegiq Secures £14 Million ($18."
+      "text": "We will share all of them, starti..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack- — a notable development in Quantum Computing",
+    "Quantum Error Correction and Full-Stack Co-Design with Pranav Gokhale — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "Brian Siegelwax",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-",
+      "date": "2026-12-21",
+      "event": "Quantum Error Correction and Full-Stack Co-Design with Pranav Gokhale",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "aegiq",
-    "secures",
+    "quantum",
+    "error",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure ... | Quantum Computing News",
-  "metaDescription": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Co...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, aegiq, secures, million, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Quantum Error Correction and Full-Stack Co-Design with Pr... | Quantum Computing News",
+  "metaDescription": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quan...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quantum, error, correction, TechNanoAI, emerging tech news",
+  "featured": true
 }

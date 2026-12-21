@@ -1,21 +1,21 @@
 {
-  "id": "materials-1796568738146-1",
+  "id": "materials-1797860851933-2",
   "topic": "materials",
   "topicLabel": "Advanced Materials",
   "topicColor": "#f43f5e",
-  "title": "Two quantum clues could crack the mystery of high-tempera... | Advanced Materials News",
-  "excerpt": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a dist",
-  "date": "2026-12-06",
+  "title": "South Pole Telescope reveals the clearest map yet of the ... | Advanced Materials News",
+  "excerpt": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/008-materials-graphene-lattice.webp",
-  "slug": "two-quantum-clues-could-crack-the-mystery-of-high-temperature-supercon",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+  "slug": "south-pole-telescope-reveals-the-clearest-map-yet-of-the-invisible-uni",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
   "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity.  Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together."
+      "text": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe.  The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.. The development represents a notable step forward in the Advanced Materials landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from sciencedaily.com, Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.. The development represents a notable step forward in the Advanced Materials landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Two quantum clues could crack the mystery of high-temperature superconductivity — a notable development in Advanced Materials",
+    "South Pole Telescope reveals the clearest map yet of the invisible universe — a notable development in Advanced Materials",
     "The advanced materials sector continues to accelerate, with graphene & superconductors driving rapid progress",
     "Industry context: Advanced materials research is accelerating with AI-driven discovery, room-temperature superconducto...",
     "Challenges remain: Reproducibility of breakthrough results, scale-up from lab to manufacturing, and...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "date": "2026-12-21",
+      "event": "South Pole Telescope reveals the clearest map yet of the invisible universe",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "advanced materials",
     "graphene",
-    "quantum",
-    "clues",
+    "south",
+    "telescope",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Two quantum clues could crack the mystery of high-tempera... | Advanced Materials News",
-  "metaDescription": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-bas...",
-  "keywords": "advanced materials, graphene, superconductor, nanomaterials, quantum, clues, could, TechNanoAI, emerging tech news",
+  "metaTitle": "South Pole Telescope reveals the clearest map yet of the ... | Advanced Materials News",
+  "metaDescription": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable ...",
+  "keywords": "advanced materials, graphene, superconductor, nanomaterials, south, pole, telescope, TechNanoAI, emerging tech news",
   "featured": false
 }

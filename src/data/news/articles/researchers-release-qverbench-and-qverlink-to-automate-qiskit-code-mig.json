@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1796568737468-2",
+  "id": "quantum-1797860851428-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD)... | Quantum Computing News",
-  "excerpt": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptog",
-  "date": "2026-12-06",
+  "title": "Researchers Release QVerBench and QVerLink to Automate Qi... | Quantum Computing News",
+  "excerpt": "Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration across breaking SDK versions. The framework",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "creotech-quantum-signs-pln-11-million-267-million-usd-contract-with-po",
-  "sourceLink": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+  "slug": "researchers-release-qverbench-and-qverlink-to-automate-qiskit-code-mig",
+  "sourceLink": "https://quantumcomputingreport.com/researchers-release-qverbench-and-qverlink-to-automate-qiskit-code-migration-across-breaking-sdk-versions/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Creotech Quantum has secured an 11 million PLN (2. 67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system."
+      "text": "Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration across breaking SDK versions.  The framework leverages a Version Migration Knowledge Graph (VM-KG) and LibAlign post-processing to significantly improve LLM migration accuracy while reducing over-migration and import-path hallucinations."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This 24-month project focuses on creating a secure communication system for critical infrastructure, telecommunications, defense, public administration, and financial institutions."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration across breaking SDK versions. The framework leverages a Version Migration Knowledge Graph (VM-KG) and LibAlign post-processing to significantly improve LLM migration accuracy while reducing over-migration and import-path hallucinations.\nThe post Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Across Breaking SDK. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish A — a notable development in Quantum Computing",
+    "Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Acr — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish A",
+      "date": "2026-12-21",
+      "event": "Researchers Release QVerBench and QVerLink to Automate Qiskit Code Migration Acr",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "creotech",
-    "quantum",
+    "researchers",
+    "release",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD)... | Quantum Computing News",
-  "metaDescription": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key ...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, creotech, quantum, signs, TechNanoAI, emerging tech news",
+  "metaTitle": "Researchers Release QVerBench and QVerLink to Automate Qi... | Quantum Computing News",
+  "metaDescription": "Researchers have introduced QVerBench and QVerLink, an open-source benchmark and knowledge-graph-guided framework designed to automate Qiskit code migration ...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, researchers, release, qverbench, TechNanoAI, emerging tech news",
   "featured": false
 }

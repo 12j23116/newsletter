@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1796568732031-0",
+  "id": "cybersecurity-1797860844578-4",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Mixpanel discloses new security breach impacting customers | Cybersecurity News",
-  "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-  "date": "2026-12-06",
+  "title": "European railway operator Eurostar discloses data breach | Cybersecurity News",
+  "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "mixpanel-discloses-new-security-breach-impacting-customers",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-  "sourceName": "Lawrence Abrams",
+  "slug": "european-railway-operator-eurostar-discloses-data-breach",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+  "sourceName": "Sergiu Gatlan",
   "body": [
     {
       "type": "p",
-      "text": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.  [..."
+      "text": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lawrence Abrams, Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Sergiu Gatlan, Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Mixpanel discloses new security breach impacting customers — a notable development in Cybersecurity",
+    "European railway operator Eurostar discloses data breach — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Lawrence Abrams",
+      "value": "Sergiu Gatlan",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "Mixpanel discloses new security breach impacting customers",
+      "date": "2026-12-21",
+      "event": "European railway operator Eurostar discloses data breach",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "mixpanel",
-    "discloses",
+    "european",
+    "railway",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Mixpanel discloses new security breach impacting customers | Cybersecurity News",
-  "metaDescription": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized ...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, mixpanel, discloses, security, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "European railway operator Eurostar discloses data breach | Cybersecurity News",
+  "metaDescription": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclose...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, european, railway, operator, TechNanoAI, emerging tech news",
+  "featured": false
 }

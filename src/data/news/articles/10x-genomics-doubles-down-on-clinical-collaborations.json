@@ -1,21 +1,21 @@
 {
-  "id": "biotech-1796568733380-3",
+  "id": "biotech-1797860845194-0",
   "topic": "biotech",
   "topicLabel": "Biotechnology",
   "topicColor": "#10b981",
-  "title": "<a href=\"/biotech/chutes-ladders-biogen-vet-tapped-steer-... | Biotechnology News",
-  "excerpt": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is headi",
-  "date": "2026-12-06",
+  "title": "10x Genomics Doubles Down on Clinical Collaborations | Biotechnology News",
+  "excerpt": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutio",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/004-biotech-gene-editing.webp",
-  "slug": "a-hrefbiotechchutes-ladders-biogen-vet-tapped-steer-alnylam-through-ro",
-  "sourceLink": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
-  "sourceName": "<a href=\"/person/donavyn-coffey\" hreflang=\"en\">Donavyn Coffey</a>, <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+  "slug": "10x-genomics-doubles-down-on-clinical-collaborations",
+  "sourceLink": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+  "sourceName": "Alex Philippidis",
   "body": [
     {
       "type": "p",
-      "text": "Biogen's head of North America will become the commercial lead at Alnylam.  Novartis' oncology development chief is transitioning again after just 14 months."
+      "text": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026. \nThe post 10x Genomics Doubles Down on Clinical Collaborations appeared first on GEN - Genetic Engineering and Biotechnology News."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "GSK's oncology leader of six years is heading for BioNTech.  And more."
+      "text": "According to reporting from Alex Philippidis, The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026.\nThe post 10x Genomics Doubles Down on Clinical Collaborations appeared first on GEN - Genetic Engineering and Biotechnology News.. The development represents a notable step forward in the Biotechnology landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "<a href=\"/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-w — a notable development in Biotechnology",
+    "10x Genomics Doubles Down on Clinical Collaborations — a notable development in Biotechnology",
     "The biotechnology sector continues to accelerate, with crispr, mrna & lab-grown organs driving rapid progress",
     "Industry context: Biotechnology is undergoing a revolution driven by CRISPR gene editing, mRNA platforms, and AI-accel...",
     "Challenges remain: Regulatory pathways for personalized medicine, manufacturing scale-up for cell t...",
@@ -120,7 +120,7 @@
       "change": "CRISPR, mRNA & lab-grown organs"
     },
     {
-      "value": "<a href=\"/person/donavyn-coffey\" hreflang=\"en\">Donavyn Coffey</a>, <a href=\"/person/marissa-russo\" hreflang=\"en\">Marissa Russo</a>",
+      "value": "Alex Philippidis",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "<a href=\"/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-w",
+      "date": "2026-12-21",
+      "event": "10x Genomics Doubles Down on Clinical Collaborations",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "biotechnology",
     "CRISPR",
-    "biotech",
-    "chutes",
+    "genomics",
+    "doubles",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "<a href=\"/biotech/chutes-ladders-biogen-vet-tapped-steer-... | Biotechnology News",
-  "metaDescription": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. ...",
-  "keywords": "biotechnology, CRISPR, gene editing, mRNA, href, biotech, chutes, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "10x Genomics Doubles Down on Clinical Collaborations | Biotechnology News",
+  "metaDescription": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaborati...",
+  "keywords": "biotechnology, CRISPR, gene editing, mRNA, genomics, doubles, down, TechNanoAI, emerging tech news",
+  "featured": true
 }

@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796568731777-4",
+  "id": "ai-1797860844228-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Jensen Huang does not recall | AI News",
-  "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-  "date": "2026-12-06",
+  "title": "Your Post-Quantum Migration Needs Five Deadlines | AI News",
+  "excerpt": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30",
+  "date": "2026-12-21",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "jensen-huang-does-not-recall",
-  "sourceLink": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-  "sourceName": "Anthony Ha",
+  "slug": "your-post-quantum-migration-needs-five-deadlines",
+  "sourceLink": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+      "text": "Your post-quantum deadline is not 2030.  NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027."
     },
     {
       "type": "p",
@@ -27,7 +27,15 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "Both moves followed a week of AI-driven cryptography news.  On Nov."
+    },
+    {
+      "type": "p",
+      "text": "30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA.  It does not break either standard, and NIST says it remains confident in both."
+    },
+    {
+      "type": "p",
+      "text": "Even so, the NSA on Dec."
     },
     {
       "type": "h2",
@@ -97,7 +105,7 @@
     }
   ],
   "takeaways": [
-    "Jensen Huang does not recall — a notable development in AI",
+    "Your Post-Quantum Migration Needs Five Deadlines — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +128,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Anthony Ha",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +165,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-06",
-      "event": "Jensen Huang does not recall",
+      "date": "2026-12-21",
+      "event": "Your Post-Quantum Migration Needs Five Deadlines",
       "current": true
     },
     {
@@ -191,8 +199,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "jensen",
-    "huang",
+    "quantum",
+    "migration",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +224,8 @@
       }
     ]
   },
-  "metaTitle": "Jensen Huang does not recall | AI News",
-  "metaDescription": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, jensen, huang, does, TechNanoAI, emerging tech news",
+  "metaTitle": "Your Post-Quantum Migration Needs Five Deadlines | AI News",
+  "metaDescription": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, your, post, quantum, TechNanoAI, emerging tech news",
   "featured": false
 }
