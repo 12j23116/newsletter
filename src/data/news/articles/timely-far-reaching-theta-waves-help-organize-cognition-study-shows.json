@@ -1,11 +1,11 @@
 {
-  "id": "bci-1796750726939-0",
+  "id": "bci-1798030328617-3",
   "topic": "bci",
   "topicLabel": "Brain-Computer Interfaces",
   "topicColor": "#0ea5e9",
   "title": "Timely, far-reaching theta waves help organize cognition,... | Brain-Computer Interfaces News",
   "excerpt": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
-  "date": "2026-12-08",
+  "date": "2026-12-23",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/005-bci-neural-link.webp",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-23",
       "event": "Timely, far-reaching theta waves help organize cognition, study shows",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "Timely, far-reaching theta waves help organize cognition,... | Brain-Computer Interfaces News",
   "metaDescription": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cog...",
   "keywords": "brain-computer interface, BCI, neural implant, Neuralink, timely, reaching, theta, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }
