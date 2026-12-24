@@ -1,11 +1,11 @@
 {
-  "id": "bci-1796845120899-0",
+  "id": "bci-1798116991436-3",
   "topic": "bci",
   "topicLabel": "Brain-Computer Interfaces",
   "topicColor": "#0ea5e9",
   "title": "An AI sensor can tell from thin air when someone is takin... | Brain-Computer Interfaces News",
   "excerpt": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-  "date": "2026-12-09",
+  "date": "2026-12-24",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/005-bci-neural-link.webp",
@@ -157,7 +157,7 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-24",
       "event": "An AI sensor can tell from thin air when someone is taking an antidepressant",
       "current": true
     },
@@ -219,5 +219,5 @@
   "metaTitle": "An AI sensor can tell from thin air when someone is takin... | Brain-Computer Interfaces News",
   "metaDescription": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symp...",
   "keywords": "brain-computer interface, BCI, neural implant, Neuralink, sensor, tell, from, TechNanoAI, emerging tech news",
-  "featured": true
+  "featured": false
 }
