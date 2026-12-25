@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570267-0",
+  "id": "ai-1798202920395-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion | AI News",
-  "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-  "date": "2026-12-10",
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPh... | AI News",
+  "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "here-is-jensen-huang8217s-plan-to-stop-nvidia-chip-diversion",
-  "sourceLink": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-  "sourceName": "Amanda Silberling",
+  "slug": "ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to-open-",
+  "sourceLink": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "The embattled Nvidia CEO testified in Congress for the third time this month."
+      "text": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. \n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Amanda Silberling, The embattled Nvidia CEO testified in Congress for the third time this month.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "3. 1."
+    },
+    {
+      "type": "p",
+      "text": "The advisory that accompanied the fix described only a risk of traffic interception."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Here is Jensen Huang's plan to stop Nvidia chip diversion — a notable development in AI",
+    "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PD — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +124,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Amanda Silberling",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+      "date": "2026-12-25",
+      "event": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PD",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "jensen",
-    "huang",
+    "certificate",
+    "could",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Here is Jensen Huang's plan to stop Nvidia chip diversion | AI News",
-  "metaDescription": "The embattled Nvidia CEO testified in Congress for the third time this month. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechNanoA",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, here, jensen, huang, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "iOS Certificate Flaw Could Let Nearby Attackers Force iPh... | AI News",
+  "metaDescription": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receiv...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, certificate, flaw, could, TechNanoAI, emerging tech news",
+  "featured": false
 }

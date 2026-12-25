@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570269-2",
+  "id": "ai-1798202920397-5",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Gemini in Chrome can now automatically apply saved AI skills | AI News",
-  "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-  "date": "2026-12-10",
+  "title": "In defense of OpenAI's anti-capitalist poet AI agents | AI News",
+  "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-  "sourceLink": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-  "sourceName": "Aisha Malik",
+  "slug": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
+  "sourceLink": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "sourceName": "Amanda Silberling",
   "body": [
     {
       "type": "p",
-      "text": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+      "text": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Aisha Malik, You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Amanda Silberling, These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Gemini in Chrome can now automatically apply saved AI skills — a notable development in AI",
+    "In defense of OpenAI's anti-capitalist poet AI agents — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Aisha Malik",
+      "value": "Amanda Silberling",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Gemini in Chrome can now automatically apply saved AI skills",
+      "date": "2026-12-25",
+      "event": "In defense of OpenAI's anti-capitalist poet AI agents",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "gemini",
-    "chrome",
+    "defense",
+    "openai",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Gemini in Chrome can now automatically apply saved AI skills | AI News",
-  "metaDescription": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, gemini, chrome, automatically, TechNanoAI, emerging tech news",
+  "metaTitle": "In defense of OpenAI's anti-capitalist poet AI agents | AI News",
+  "metaDescription": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, defense, openai, anti, TechNanoAI, emerging tech news",
   "featured": false
 }

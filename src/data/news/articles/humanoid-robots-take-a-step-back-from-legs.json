@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1796938576542-2",
+  "id": "robotics-1798202924751-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Inside Neuralink’s brain-controlled robot arm | Robotics News",
-  "excerpt": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.\nThe post Inside Neuralink’s brain-controlled robot arm appeared first on ",
-  "date": "2026-12-10",
+  "title": "Humanoid Robots Take a Step Back From Legs | Robotics News",
+  "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. D",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "inside-neuralinks-brain-controlled-robot-arm",
-  "sourceLink": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
-  "sourceName": "The Robot Report Staff",
+  "slug": "humanoid-robots-take-a-step-back-from-legs",
+  "sourceLink": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+  "sourceName": "Evan Ackerman",
   "body": [
     {
       "type": "p",
-      "text": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. \nThe post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report."
+      "text": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.  So far, this promise remains unrealized."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from The Robot Report Staff, Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.\nThe post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting.  Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Inside Neuralink’s brain-controlled robot arm — a notable development in Robotics",
+    "Humanoid Robots Take a Step Back From Legs — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "The Robot Report Staff",
+      "value": "Evan Ackerman",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Inside Neuralink’s brain-controlled robot arm",
+      "date": "2026-12-25",
+      "event": "Humanoid Robots Take a Step Back From Legs",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "inside",
-    "neuralink",
+    "humanoid",
+    "robots",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Inside Neuralink’s brain-controlled robot arm | Robotics News",
-  "metaDescription": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.\nThe post Inside Neuralink’s br...",
-  "keywords": "robotics, humanoid robot, automation, drones, inside, neuralink, brain, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Humanoid Robots Take a Step Back From Legs | Robotics News",
+  "metaDescription": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now....",
+  "keywords": "robotics, humanoid robot, automation, drones, humanoid, robots, take, TechNanoAI, emerging tech news",
+  "featured": true
 }

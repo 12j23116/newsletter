@@ -1,21 +1,21 @@
 {
-  "id": "space-1796938571684-3",
+  "id": "space-1798202921758-2",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "A new test for Space Force acquisition | Space Exploration News",
-  "excerpt": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be do",
-  "date": "2026-12-10",
+  "title": "Stuck coolant line connector throws wrench into spacewalk... | Space Exploration News",
+  "excerpt": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting ",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "a-new-test-for-space-force-acquisition",
-  "sourceLink": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-  "sourceName": "SpaceNews Editor",
+  "slug": "stuck-coolant-line-connector-throws-wrench-into-spacewalk-timeline",
+  "sourceLink": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+  "sourceName": "William Harwood",
   "body": [
     {
       "type": "p",
-      "text": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference.  He describes the bottlenecks to moving faster, what needs to be done [']\nThe post A new test for Space Force acquisition appeared first on SpaceNews."
+      "text": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from SpaceNews Editor, In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done [']\nThe post A new test for Space Force acquisition appeared first on SpaceNews.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from William Harwood, Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "A new test for Space Force acquisition — a notable development in Space Exploration",
+    "Stuck coolant line connector throws wrench into spacewalk timeline — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "SpaceNews Editor",
+      "value": "William Harwood",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "A new test for Space Force acquisition",
+      "date": "2026-12-25",
+      "event": "Stuck coolant line connector throws wrench into spacewalk timeline",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "space",
-    "force",
+    "stuck",
+    "coolant",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "A new test for Space Force acquisition | Space Exploration News",
-  "metaDescription": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottle...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, test, space, force, TechNanoAI, emerging tech news",
+  "metaTitle": "Stuck coolant line connector throws wrench into spacewalk... | Space Exploration News",
+  "metaDescription": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, stuck, coolant, line, TechNanoAI, emerging tech news",
   "featured": false
 }

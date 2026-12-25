@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570270-5",
+  "id": "ai-1798202920396-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns... | AI News",
-  "excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop mal",
-  "date": "2026-12-10",
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace L... | AI News",
+  "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "threatsday-nvidia-zero-click-rce-linux-backdoor-returns-antivirus-kill",
-  "sourceLink": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+  "slug": "leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-with-a",
+  "sourceLink": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "How much of a cyber attack can happen without anything looking out of place?  Quite a bit, judging by this week's stories."
+      "text": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. \n\nThere’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Dri — a notable development in AI",
+    "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Dow — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Dri",
+      "date": "2026-12-25",
+      "event": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Dow",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "threatsday",
-    "nvidia",
+    "leaked",
+    "adoptium",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns... | AI News",
-  "metaDescription": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine s...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, threatsday, nvidia, zero, TechNanoAI, emerging tech news",
+  "metaTitle": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace L... | AI News",
+  "metaDescription": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Jav...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, leaked, adoptium, used, TechNanoAI, emerging tech news",
   "featured": false
 }

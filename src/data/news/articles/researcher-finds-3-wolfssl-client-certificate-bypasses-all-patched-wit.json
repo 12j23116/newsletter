@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570268-1",
+  "id": "ai-1798202920395-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Google engineer resigns over ‘reckless pace of AI develop... | AI News",
-  "excerpt": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-  "date": "2026-12-10",
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, A... | AI News",
+  "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "google-engineer-resigns-over-reckless-pace-of-ai-development",
-  "sourceLink": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-  "sourceName": "Rebecca Bellan",
+  "slug": "researcher-finds-3-wolfssl-client-certificate-bypasses-all-patched-wit",
+  "sourceLink": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development."
+      "text": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Rebecca Bellan, After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\". The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Google engineer resigns over ‘reckless pace of AI development’ — a notable development in AI",
+    "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Rebecca Bellan",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Google engineer resigns over ‘reckless pace of AI development’",
+      "date": "2026-12-25",
+      "event": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "google",
-    "engineer",
+    "researcher",
+    "finds",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Google engineer resigns over ‘reckless pace of AI develop... | AI News",
-  "metaDescription": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of ...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, google, engineer, resigns, TechNanoAI, emerging tech news",
+  "metaTitle": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, A... | AI News",
+  "metaDescription": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate ...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, researcher, finds, wolfssl, TechNanoAI, emerging tech news",
   "featured": false
 }

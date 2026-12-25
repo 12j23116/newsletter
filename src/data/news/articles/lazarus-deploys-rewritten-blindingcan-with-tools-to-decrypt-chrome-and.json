@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570269-3",
+  "id": "ai-1798202920394-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Exec... | AI News",
-  "excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the",
-  "date": "2026-12-10",
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decry... | AI News",
+  "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in ",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "critical-fortinet-flaw-allowing-unauthenticated-code-execution-under-a",
-  "sourceLink": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+  "slug": "lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chrome-and",
+  "sourceLink": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. \n\nTracked as CVE-2026-147577 (CVSS score: 9."
+      "text": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "6), the flaw refers to a case of authentication bypass in the administrative interface."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Expl — a notable development in AI",
+    "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Pass — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Expl",
+      "date": "2026-12-25",
+      "event": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Pass",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "critical",
-    "fortinet",
+    "lazarus",
+    "deploys",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Critical Fortinet Flaw Allowing Unauthenticated Code Exec... | AI News",
-  "metaDescription": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracke...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, critical, fortinet, flaw, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decry... | AI News",
+  "metaDescription": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group ...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, lazarus, deploys, rewritten, TechNanoAI, emerging tech news",
+  "featured": true
 }

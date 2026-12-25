@@ -1,21 +1,21 @@
 {
-  "id": "ai-1796938570270-4",
+  "id": "ai-1798202920396-4",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw Th... | AI News",
-  "excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8",
-  "date": "2026-12-10",
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package ... | AI News",
+  "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which orig",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrup",
-  "sourceLink": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+  "slug": "google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped-with-",
+  "sourceLink": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. \n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8."
+      "text": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. \n\nThe modification, which originally occurred in December 2025, affects versions 2."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "3), has been described as an improper signature validation flaw."
+      "text": "3-46 through 2. 3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewall — a notable development in AI",
+    "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewall",
+      "date": "2026-12-25",
+      "event": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "networks",
-    "warns",
+    "google",
+    "uncovers",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw Th... | AI News",
-  "metaDescription": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerabili...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, palo, alto, networks, TechNanoAI, emerging tech news",
+  "metaTitle": "Google Uncovers Linux Backdoor Hidden in Anacron Package ... | AI News",
+  "metaDescription": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with roo...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, google, uncovers, linux, TechNanoAI, emerging tech news",
   "featured": false
 }

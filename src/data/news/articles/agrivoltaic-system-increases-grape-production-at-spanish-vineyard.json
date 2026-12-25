@@ -1,21 +1,21 @@
 {
-  "id": "energy-1796938576109-3",
+  "id": "energy-1798202924335-0",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Otero County approves up to US$468 million in bonds for t... | Energy Storage News",
-  "excerpt": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed ",
-  "date": "2026-12-10",
+  "title": "Agrivoltaic system increases grape production at Spanish ... | Energy Storage News",
+  "excerpt": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher",
+  "date": "2026-12-25",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bes",
-  "sourceLink": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
-  "sourceName": "April Bonner",
+  "slug": "agrivoltaic-system-increases-grape-production-at-spanish-vineyard",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy."
+      "text": "A 10. 4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from April Bonner, The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "2% compared with an unshaded control area.  The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH."
+    },
+    {
+      "type": "p",
+      "text": "The post Agrivoltaic system increases grape production at Spanish vineyard appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Otero County approves up to US$468 million in bonds for two NextEra BESS project — a notable development in Energy Storage",
+    "Agrivoltaic system increases grape production at Spanish vineyard — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +124,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "April Bonner",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-10",
-      "event": "Otero County approves up to US$468 million in bonds for two NextEra BESS project",
+      "date": "2026-12-25",
+      "event": "Agrivoltaic system increases grape production at Spanish vineyard",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "otero",
-    "county",
+    "agrivoltaic",
+    "system",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Otero County approves up to US$468 million in bonds for t... | Energy Storage News",
-  "metaDescription": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of ...",
-  "keywords": "energy storage, battery, solid-state, grid storage, otero, county, approves, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Agrivoltaic system increases grape production at Spanish ... | Energy Storage News",
+  "metaDescription": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshade...",
+  "keywords": "energy storage, battery, solid-state, grid storage, agrivoltaic, system, increases, TechNanoAI, emerging tech news",
+  "featured": true
 }
