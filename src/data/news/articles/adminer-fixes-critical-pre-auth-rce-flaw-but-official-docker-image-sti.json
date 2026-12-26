@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797028691320-5",
+  "id": "cybersecurity-1798286727872-5",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Police seize Chaos ransomware sites, confirm link to Blac... | Cybersecurity News",
-  "excerpt": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang",
-  "date": "2026-12-11",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Do... | Cybersecurity News",
+  "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management",
+  "date": "2026-12-26",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "sourceName": "Lawrence Abrams",
+  "slug": "adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-image-sti",
+  "sourceLink": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown.  [..."
+      "text": "Adminer has released version 6. 3."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Lawrence Abrams, In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. \n\nThe attack goes through the database management tool's PostgreSQL connection code."
+    },
+    {
+      "type": "p",
+      "text": "Its maintainer rates the flaw 9. 8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Police seize Chaos ransomware sites, confirm link to BlackSuit — a notable development in Cybersecurity",
+    "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships  — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +124,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Lawrence Abrams",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "date": "2026-12-26",
+      "event": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships ",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "police",
-    "seize",
+    "adminer",
+    "fixes",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Police seize Chaos ransomware sites, confirm link to Blac... | Cybersecurity News",
-  "metaDescription": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators h...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, police, seize, chaos, TechNanoAI, emerging tech news",
+  "metaTitle": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Do... | Cybersecurity News",
+  "metaDescription": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe ...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, adminer, fixes, critical, TechNanoAI, emerging tech news",
   "featured": false
 }

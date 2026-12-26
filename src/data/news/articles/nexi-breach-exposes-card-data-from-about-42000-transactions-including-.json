@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797028690857-5",
+  "id": "ai-1798286727659-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesII... | AI News",
-  "excerpt": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targetin",
-  "date": "2026-12-11",
+  "title": "Nexi Breach Exposes Card Data From About 42,000 Transacti... | AI News",
+  "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
+  "date": "2026-12-26",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "hackers-begin-probing-microsoft-iis2bleed-flaw-as-nemesiis-attacks-hit",
-  "sourceLink": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "slug": "nexi-breach-exposes-card-data-from-about-42000-transactions-including-",
+  "sourceLink": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Threat actors have been observed probing for a newly patched Microsoft HTTP. sys vulnerability called IIS2Bleed, according to Previdian."
+      "text": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. \n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7. 5) against its decoy honeypots."
-    },
-    {
-      "type": "p",
-      "text": "The vulnerability is a high-severity out-of-bounds read in the Windows HTTP."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,20 — a notable development in AI",
+    "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVV — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,20",
+      "date": "2026-12-26",
+      "event": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVV",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "hackers",
-    "begin",
+    "breach",
+    "exposes",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesII... | AI News",
-  "metaDescription": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intellige...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, hackers, begin, probing, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Nexi Breach Exposes Card Data From About 42,000 Transacti... | AI News",
+  "metaDescription": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transactio...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, nexi, breach, exposes, TechNanoAI, emerging tech news",
+  "featured": true
 }

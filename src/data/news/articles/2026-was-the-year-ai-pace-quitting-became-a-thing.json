@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797028690855-2",
+  "id": "ai-1798286727659-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "SpaceX-inspired heat pump startup raises $320M to cool da... | AI News",
-  "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-  "date": "2026-12-11",
+  "title": "2026 was the year AI pace-quitting became a thing | AI News",
+  "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
+  "date": "2026-12-26",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-  "sourceLink": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-  "sourceName": "Tim De Chant",
+  "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "sourceLink": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "sourceName": "Rebecca Bellan",
   "body": [
     {
       "type": "p",
-      "text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+      "text": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Tim De Chant, Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Rebecca Bellan, Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "SpaceX-inspired heat pump startup raises $320M to cool data centers — a notable development in AI",
+    "2026 was the year AI pace-quitting became a thing — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Tim De Chant",
+      "value": "Rebecca Bellan",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "date": "2026-12-26",
+      "event": "2026 was the year AI pace-quitting became a thing",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "spacex",
-    "inspired",
+    "quitting",
+    "became",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "SpaceX-inspired heat pump startup raises $320M to cool da... | AI News",
-  "metaDescription": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, spacex, inspired, heat, TechNanoAI, emerging tech news",
+  "metaTitle": "2026 was the year AI pace-quitting became a thing | AI News",
+  "metaDescription": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could ...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, year, pace, quitting, TechNanoAI, emerging tech news",
   "featured": false
 }

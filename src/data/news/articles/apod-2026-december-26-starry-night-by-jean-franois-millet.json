@@ -1,21 +1,21 @@
 {
-  "id": "space-1797028692306-4",
+  "id": "space-1798286728005-0",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Falling Object with Air Resistance | Space Exploration News",
-  "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the'atmosphere'is subjected to two external'forces.'The first force is the gravitational forc",
-  "date": "2026-12-11",
+  "title": "APOD: 2026 December 26 – Starry Night by Jean-François Mi... | Space Exploration News",
+  "excerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ",
+  "date": "2026-12-26",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "falling-object-with-air-resistance",
-  "sourceLink": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-  "sourceName": "Nancy Hall",
+  "slug": "apod-2026-december-26-starry-night-by-jean-franois-millet",
+  "sourceLink": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "sourceName": "nasa.gov",
   "body": [
     {
       "type": "p",
-      "text": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the'atmosphere'is subjected to two external'forces. 'The first force is the gravitational force, expressed as the'weight'of the object, and the second force is the aerodynamic'drag'of the object."
+      "text": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Nancy Hall, BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the'atmosphere'is subjected to two external'forces.'The first force is the gravitational force, expressed as the'weight'of the object, and the second force is the aerodynamic'drag'of the object. The'weight equation'defines the weight'W'to be equal to the mass'm'of the object times the gravitational [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from nasa.gov, APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Falling Object with Air Resistance — a notable development in Space Exploration",
+    "APOD: 2026 December 26 – Starry Night by Jean-François Millet — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Nancy Hall",
+      "value": "nasa.gov",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "Falling Object with Air Resistance",
+      "date": "2026-12-26",
+      "event": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "falling",
-    "object",
+    "december",
+    "starry",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Falling Object with Air Resistance | Space Exploration News",
-  "metaDescription": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the'atmosphere'is subjected to two external'forces...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, falling, object, with, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "APOD: 2026 December 26 – Starry Night by Jean-François Mi... | Space Exploration News",
+  "metaDescription": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, apod, december, starry, TechNanoAI, emerging tech news",
+  "featured": true
 }

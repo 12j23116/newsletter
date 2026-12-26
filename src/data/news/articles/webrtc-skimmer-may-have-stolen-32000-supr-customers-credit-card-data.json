@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797028690855-3",
+  "id": "ai-1798286727659-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Sex, drugs, and security clearances: The trouble with nat... | AI News",
-  "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
-  "date": "2026-12-11",
-  "readTime": "3 min",
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ C... | AI News",
+  "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
+  "date": "2026-12-26",
+  "readTime": "4 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-  "sourceLink": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-  "sourceName": "Rebecca Bellan",
+  "slug": "webrtc-skimmer-may-have-stolen-32000-supr-customers-credit-card-data",
+  "sourceLink": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "U. S."
+      "text": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. \n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Sex, drugs, and security clearances: The trouble with nationalizing AI — a notable development in AI",
+    "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Rebecca Bellan",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "date": "2026-12-26",
+      "event": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "drugs",
-    "security",
+    "webrtc",
+    "skimmer",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Sex, drugs, and security clearances: The trouble with nat... | AI News",
-  "metaDescription": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearan...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, drugs, security, clearances, TechNanoAI, emerging tech news",
+  "metaTitle": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ C... | AI News",
+  "metaDescription": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, webrtc, skimmer, have, TechNanoAI, emerging tech news",
   "featured": false
 }

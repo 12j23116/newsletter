@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1797028696609-0",
+  "id": "robotics-1798286730415-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Why cataract surgery is an eye-opening challenge for robots | Robotics News",
-  "excerpt": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. \nThe post Why cataract surgery is an eye-opening challenge for robo",
-  "date": "2026-12-11",
+  "title": "Video Friday: Happy Robot Holidays 2026! | Robotics News",
+  "excerpt": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month",
+  "date": "2026-12-26",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
-  "sourceLink": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-  "sourceName": "Brianna Wessling",
+  "slug": "video-friday-happy-robot-holidays-2026",
+  "sourceLink": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+  "sourceName": "Evan Ackerman",
   "body": [
     {
       "type": "p",
-      "text": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology.  \nThe post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report."
+      "text": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics.  We also post a weekly calendar of upcoming robotics events for the next few months."
     },
     {
       "type": "p",
@@ -27,7 +27,11 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Brianna Wessling, Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. \nThe post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "Please send us your events for inclusion. ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 2027, ATHENSEnjoy today’s videos!"
+    },
+    {
+      "type": "p",
+      "text": "Our robot dog Spot had big expectations for Christmas.  Then he found only a tiny gift under the tree."
     },
     {
       "type": "h2",
@@ -97,7 +101,7 @@
     }
   ],
   "takeaways": [
-    "Why cataract surgery is an eye-opening challenge for robots — a notable development in Robotics",
+    "Video Friday: Happy Robot Holidays 2026! — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +124,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "Brianna Wessling",
+      "value": "Evan Ackerman",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +161,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-11",
-      "event": "Why cataract surgery is an eye-opening challenge for robots",
+      "date": "2026-12-26",
+      "event": "Video Friday: Happy Robot Holidays 2026!",
       "current": true
     },
     {
@@ -191,8 +195,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "cataract",
-    "surgery",
+    "video",
+    "friday",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +220,8 @@
       }
     ]
   },
-  "metaTitle": "Why cataract surgery is an eye-opening challenge for robots | Robotics News",
-  "metaDescription": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. \nThe post Why cataract s...",
-  "keywords": "robotics, humanoid robot, automation, drones, cataract, surgery, opening, TechNanoAI, emerging tech news",
+  "metaTitle": "Video Friday: Happy Robot Holidays 2026! | Robotics News",
+  "metaDescription": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upco...",
+  "keywords": "robotics, humanoid robot, automation, drones, video, friday, happy, TechNanoAI, emerging tech news",
   "featured": true
 }
