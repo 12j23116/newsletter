@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797110046571-4",
+  "id": "quantum-1798373990515-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "CNRS Physics Laboratories Awarded Two ERC Consolidator Gr... | Quantum Computing News",
-  "excerpt": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI,",
-  "date": "2026-12-12",
+  "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 fo... | Quantum Computing News",
+  "excerpt": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a n",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chir",
-  "sourceLink": "https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/",
+  "slug": "seoul-allocates-krw-631-billion-471m-through-2030-for-industrial-quant",
+  "sourceLink": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years.  The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic molecules, and the DEEP-Q project at LPTM and JEIP, investigating out-of-equilibrium many-body quantum matter dynamics."
+      "text": "Seoul has announced a KRW 63. 1 billion (~$47."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic molecules, and the DEEP-Q project at LPTM and JEIP, investigating out-of-equilibrium many-body quantum matter dynamics.\nThe post CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter D. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training.  Designated as a national quantum computing cluster, the city's strategy focuses on \"Quantum Transformation\" (QX) across sectors like drug discovery, finance, and semiconductors."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Ph — a notable development in Quantum Computing",
+    "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Ad — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Ph",
+      "date": "2026-12-27",
+      "event": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Ad",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "physics",
-    "laboratories",
+    "seoul",
+    "allocates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "CNRS Physics Laboratories Awarded Two ERC Consolidator Gr... | Quantum Computing News",
-  "metaDescription": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The fun...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, cnrs, physics, laboratories, TechNanoAI, emerging tech news",
+  "metaTitle": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 fo... | Quantum Computing News",
+  "metaDescription": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, seoul, allocates, billion, TechNanoAI, emerging tech news",
   "featured": false
 }

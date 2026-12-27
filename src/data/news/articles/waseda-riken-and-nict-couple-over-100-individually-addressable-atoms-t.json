@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797110046571-3",
+  "id": "quantum-1798373990516-4",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "University of Stuttgart Awarded €2 Million ($2.16 Million... | Quantum Computing News",
-  "excerpt": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers and",
-  "date": "2026-12-12",
+  "title": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addr... | Quantum Computing News",
+  "excerpt": "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers. This architec",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "university-of-stuttgart-awarded-2-million-216-million-usd-erc-consolid",
-  "sourceLink": "https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/",
+  "slug": "waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-t",
+  "sourceLink": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project.  Led by Florian Meinert, the five-year research will use optical tweezers and circular Rydberg atoms to engineer electron-induced atom traps for advanced quantum simulation."
+      "text": "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers.  This architecture achieves long trap lifetimes without active cooling and enables site-resolved single-atom addressing, offering a promising platform for distributed quantum computing and waveguide QED."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post University of Stuttgart Awarded €2 Million ($2. 16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation appeared first on Quantum Computing Report."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers. This architecture achieves long trap lifetimes without active cooling and enables site-resolved single-atom addressing, offering a promising platform for distributed quantum computing and waveguide QED.\nSource. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator  — a notable development in Quantum Computing",
+    "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Sing — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator ",
+      "date": "2026-12-27",
+      "event": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Sing",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "university",
-    "stuttgart",
+    "waseda",
+    "riken",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "University of Stuttgart Awarded €2 Million ($2.16 Million... | Quantum Computing News",
-  "metaDescription": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, university, stuttgart, awarded, TechNanoAI, emerging tech news",
+  "metaTitle": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addr... | Quantum Computing News",
+  "metaDescription": "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using ...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, waseda, riken, nict, TechNanoAI, emerging tech news",
   "featured": false
 }

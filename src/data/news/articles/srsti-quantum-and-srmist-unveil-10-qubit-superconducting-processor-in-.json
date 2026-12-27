@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797110046571-2",
+  "id": "quantum-1798373990515-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré ... | Quantum Computing News",
-  "excerpt": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research. LMU projects will explore moiré quantum tomography and s",
-  "date": "2026-12-12",
+  "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting ... | Quantum Computing News",
+  "excerpt": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027. The Quantu",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "lmu-munich-awarded-two-erc-consolidator-grants-for-moir-quantum-tomogr",
-  "sourceLink": "https://quantumcomputingreport.com/lmu-munich-awarded-two-erc-consolidator-grants-for-moire-quantum-tomography-and-fermionic-simulation/",
+  "slug": "srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-",
+  "sourceLink": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/",
   "sourceName": "Mohamed Abdel-Kareem",
   "body": [
     {
       "type": "p",
-      "text": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research.  LMU projects will explore moiré quantum tomography and strongly correlated fermionic systems, while TUM focuses on programmable DNA-based spin sensors."
+      "text": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027.  The Quantum Leap Day event also featured announcements for an open quantum chip foundry, local cryogenic hardware exports, and multiple institutional cybersecurity and communications initiatives."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and Fermionic Simulation appeared first on Quantum Computing Report."
+      "text": "According to reporting from Mohamed Abdel-Kareem, Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027. The Quantum Leap Day event also featured announcements for an open quantum chip foundry, local cryogenic hardware exports, and multiple institutional cybersecurity and communications initiatives.\nSource. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and  — a notable development in Quantum Computing",
+    "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré Quantum Tomography and ",
+      "date": "2026-12-27",
+      "event": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati,",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "munich",
-    "awarded",
+    "srsti",
+    "quantum",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "LMU Munich Awarded Two ERC Consolidator Grants for Moiré ... | Quantum Computing News",
-  "metaDescription": "Researchers at LMU Munich and TUM secured prestigious five-year ERC Consolidator Grants of up to €2 million each for advanced quantum research. LMU projects ...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, munich, awarded, consolidator, TechNanoAI, emerging tech news",
+  "metaTitle": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting ... | Quantum Computing News",
+  "metaDescription": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 an...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, srsti, quantum, srmist, TechNanoAI, emerging tech news",
   "featured": false
 }

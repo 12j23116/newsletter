@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797110040102-2",
+  "id": "cybersecurity-1798373983595-0",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime | Cybersecurity News",
-  "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services appl",
-  "date": "2026-12-12",
+  "title": "Orlando Health confirms disruption caused by AI-powered A... | Cybersecurity News",
+  "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "mobile-apps-are-on-the-front-line-of-financial-cybercrime",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-  "sourceName": "Sponsored by Digital.ai",
+  "slug": "orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberatt",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "sourceName": "Lawrence Abrams",
   "body": [
     {
       "type": "p",
-      "text": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud.  Digital."
+      "text": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps.  [..."
+      "text": "According to reporting from Lawrence Abrams, Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Mobile Apps Are on the Front Line of Financial Cybercrime — a notable development in Cybersecurity",
+    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Sponsored by Digital.ai",
+      "value": "Lawrence Abrams",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "date": "2026-12-27",
+      "event": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "mobile",
-    "front",
+    "orlando",
+    "health",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Mobile Apps Are on the Front Line of Financial Cybercrime | Cybersecurity News",
-  "metaDescription": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines th...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, mobile, apps, front, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Orlando Health confirms disruption caused by AI-powered A... | Cybersecurity News",
+  "metaDescription": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organizati...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, orlando, health, confirms, TechNanoAI, emerging tech news",
+  "featured": true
 }

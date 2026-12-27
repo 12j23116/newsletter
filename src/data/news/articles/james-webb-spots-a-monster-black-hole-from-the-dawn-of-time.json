@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797110046571-5",
+  "id": "quantum-1798373990516-5",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolid... | Quantum Computing News",
-  "excerpt": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo algorithms for ",
-  "date": "2026-12-12",
+  "title": "James Webb spots a monster black hole from the dawn of time | Quantum Computing News",
+  "excerpt": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hun",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "sissa-awarded-2-million-216-million-usd-erc-consolidator-grant-to-deve",
-  "sourceLink": "https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "james-webb-spots-a-monster-black-hole-from-the-dawn-of-time",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027.  The research will focus on redesigning Quantum Monte Carlo algorithms for quantum hardware and developing AI foundation models to predict electron behavior in materials."
+      "text": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang.  Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This award marks SISSA's third ERC grant of 2026 and its 35th overall since 2007. \nThe post SISSA Awarded €2 Million ($2."
+      "text": "Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Q — a notable development in Quantum Computing",
+    "James Webb spots a monster black hole from the dawn of time — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Q",
+      "date": "2026-12-27",
+      "event": "James Webb spots a monster black hole from the dawn of time",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "sissa",
-    "awarded",
+    "james",
+    "spots",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolid... | Quantum Computing News",
-  "metaDescription": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on rede...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, sissa, awarded, million, TechNanoAI, emerging tech news",
+  "metaTitle": "James Webb spots a monster black hole from the dawn of time | Quantum Computing News",
+  "metaDescription": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, james, webb, spots, TechNanoAI, emerging tech news",
   "featured": false
 }

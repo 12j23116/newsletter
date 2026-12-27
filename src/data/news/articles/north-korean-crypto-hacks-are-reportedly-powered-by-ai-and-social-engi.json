@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797110039560-2",
+  "id": "ai-1798373982973-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "OpenAI reportedly sees major revenue slowdown | AI News",
-  "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
-  "date": "2026-12-12",
+  "title": "North Korean crypto hacks are reportedly powered by AI an... | AI News",
+  "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "openai-reportedly-sees-major-revenue-slowdown",
-  "sourceLink": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+  "slug": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engi",
+  "sourceLink": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
   "sourceName": "Anthony Ha",
   "body": [
     {
       "type": "p",
-      "text": "OpenAI reportedly missed most of its revenue targets in November."
+      "text": "vEen before a $6. 3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Anthony Ha, OpenAI reportedly missed most of its revenue targets in November.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Anthony Ha, vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "OpenAI reportedly sees major revenue slowdown — a notable development in AI",
+    "North Korean crypto hacks are reportedly powered by AI and social engineering — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "OpenAI reportedly sees major revenue slowdown",
+      "date": "2026-12-27",
+      "event": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "openai",
-    "reportedly",
+    "north",
+    "korean",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "OpenAI reportedly sees major revenue slowdown | AI News",
-  "metaDescription": "OpenAI reportedly missed most of its revenue targets in November. LLMs, agents & the race to AGI. Latest AI developments and analysis from TechNanoAI.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, reportedly, sees, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "North Korean crypto hacks are reportedly powered by AI an... | AI News",
+  "metaDescription": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the compute...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, north, korean, crypto, TechNanoAI, emerging tech news",
+  "featured": true
 }

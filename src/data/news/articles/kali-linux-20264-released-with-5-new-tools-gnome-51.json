@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797110040102-1",
+  "id": "cybersecurity-1798373983596-2",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout | Cybersecurity News",
-  "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction",
-  "date": "2026-12-12",
+  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51 | Cybersecurity News",
+  "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f",
+  "date": "2026-12-27",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-  "sourceName": "Bill Toulas",
+  "slug": "kali-linux-20264-released-with-5-new-tools-gnome-51",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+  "sourceName": "Lawrence Abrams",
   "body": [
     {
       "type": "p",
-      "text": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.  [..."
+      "text": "Kali Linux released version 2026. 4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Bill Toulas, AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "[..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "AI-powered cyberattacks can be disrupted by Tetris, Breakout — a notable development in Cybersecurity",
+    "Kali Linux 2026.4 released with 5 new tools, GNOME 51 — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Bill Toulas",
+      "value": "Lawrence Abrams",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-12",
-      "event": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "date": "2026-12-27",
+      "event": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "powered",
-    "cyberattacks",
+    "linux",
+    "released",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "AI-powered cyberattacks can be disrupted by Tetris, Breakout | Cybersecurity News",
-  "metaDescription": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experim...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, powered, cyberattacks, disrupted, TechNanoAI, emerging tech news",
+  "metaTitle": "Kali Linux 2026.4 released with 5 new tools, GNOME 51 | Cybersecurity News",
+  "metaDescription": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security upd...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, kali, linux, released, TechNanoAI, emerging tech news",
   "featured": false
 }
