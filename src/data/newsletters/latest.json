@@ -1,113 +1,113 @@
 {
-  "issue": 103,
-  "date": "2026-12-21",
-  "subject": "This Week: Cybersecurity, Biotech & more — December 21, 2026",
+  "issue": 104,
+  "date": "2026-12-28",
+  "subject": "This Week: Cybersecurity, AI & more — December 28, 2026",
   "articleCount": 12,
   "topicsCovered": [
     "cybersecurity",
-    "biotech",
     "ai",
     "energy",
-    "materials",
     "quantum",
-    "space"
+    "materials",
+    "space",
+    "fusion"
   ],
   "articles": [
     {
-      "title": "European railway operator Eurostar discloses data breach | Cybersecurity News",
-      "slug": "european-railway-operator-eurostar-discloses-data-breach",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack | Cybersecurity News",
+      "slug": "academic-publishing-giant-springer-nature-hit-by-cyberattack",
       "topic": "cybersecurity",
-      "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "url": "https://technanoai.com/news/european-railway-operator-eurostar-discloses-data-breach",
-      "date": "2026-12-21"
+      "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "url": "https://technanoai.com/news/academic-publishing-giant-springer-nature-hit-by-cyberattack",
+      "date": "2026-12-28"
     },
     {
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Se... | Cybersecurity News",
-      "slug": "max-severity-vulnerabilities-patched-in-apache-traffic-server",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage | Cybersecurity News",
+      "slug": "blackboard-breach-triggers-global-learning-platform-outage",
       "topic": "cybersecurity",
-      "excerpt": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.\nThe post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on Securit",
-      "url": "https://technanoai.com/news/max-severity-vulnerabilities-patched-in-apache-traffic-server",
-      "date": "2026-12-21"
+      "excerpt": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.\nThe post Blackboard Breach Triggers Global Learning Pl",
+      "url": "https://technanoai.com/news/blackboard-breach-triggers-global-learning-platform-outage",
+      "date": "2026-12-28"
     },
     {
-      "title": "10x Genomics Doubles Down on Clinical Collaborations | Biotechnology News",
-      "slug": "10x-genomics-doubles-down-on-clinical-collaborations",
-      "topic": "biotech",
-      "excerpt": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutio",
-      "url": "https://technanoai.com/news/10x-genomics-doubles-down-on-clinical-collaborations",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Buil... | AI News",
-      "slug": "attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerg",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE ... | AI News",
+      "slug": "critical-apache-activemq-flaw-allows-unauthenticated-rce-on-brokers-wi",
       "topic": "ai",
-      "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yest",
-      "url": "https://technanoai.com/news/attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerg",
-      "date": "2026-12-21"
+      "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixe",
+      "url": "https://technanoai.com/news/critical-apache-activemq-flaw-allows-unauthenticated-rce-on-brokers-wi",
+      "date": "2026-12-28"
     },
     {
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linke... | AI News",
-      "slug": "fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-63-billi",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts ... | AI News",
+      "slug": "critical-cacti-flaw-lets-attackers-create-admin-accounts-without-loggi",
       "topic": "ai",
-      "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act",
-      "url": "https://technanoai.com/news/fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-63-billi",
-      "date": "2026-12-21"
+      "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PH",
+      "url": "https://technanoai.com/news/critical-cacti-flaw-lets-attackers-create-admin-accounts-without-loggi",
+      "date": "2026-12-28"
     },
     {
-      "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German batte... | Energy Storage News",
-      "slug": "ads-tec-energy-secures-permit-for-1-gw4-gwh-german-battery-project",
+      "title": "Italian researchers develop algorithm to identify optimal... | Energy Storage News",
+      "slug": "italian-researchers-develop-algorithm-to-identify-optimal-members-for-",
       "topic": "energy",
-      "excerpt": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its i",
-      "url": "https://technanoai.com/news/ads-tec-energy-secures-permit-for-1-gw4-gwh-german-battery-project",
-      "date": "2026-12-21"
+      "excerpt": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a ",
+      "url": "https://technanoai.com/news/italian-researchers-develop-algorithm-to-identify-optimal-members-for-",
+      "date": "2026-12-28"
     },
     {
-      "title": "AI data centers to drive new global storage demand in 2035 | Energy Storage News",
-      "slug": "ai-data-centers-to-drive-new-global-storage-demand-in-2035",
+      "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES pro... | Energy Storage News",
+      "slug": "safety-lapses-cited-in-fatal-collapse-at-105-gw-caes-project-in-china",
       "topic": "energy",
-      "excerpt": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable",
-      "url": "https://technanoai.com/news/ai-data-centers-to-drive-new-global-storage-demand-in-2035",
-      "date": "2026-12-21"
+      "excerpt": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China.\nThe post Safety lapses cited in fatal coll",
+      "url": "https://technanoai.com/news/safety-lapses-cited-in-fatal-collapse-at-105-gw-caes-project-in-china",
+      "date": "2026-12-28"
     },
     {
-      "title": "A 72-year-old invention could unlock more powerful quantu... | Advanced Materials News",
-      "slug": "a-72-year-old-invention-could-unlock-more-powerful-quantum-computers",
-      "topic": "materials",
-      "excerpt": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts fai",
-      "url": "https://technanoai.com/news/a-72-year-old-invention-could-unlock-more-powerful-quantum-computers",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Scientists discover a better way to make materials glow i... | Advanced Materials News",
-      "slug": "scientists-discover-a-better-way-to-make-materials-glow-in-the-dark",
-      "topic": "materials",
-      "excerpt": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new",
-      "url": "https://technanoai.com/news/scientists-discover-a-better-way-to-make-materials-glow-in-the-dark",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "Fundación Cotec Report Maps Spain’s Quantum Ecosystem and... | Quantum Computing News",
-      "slug": "fundacin-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-a",
+      "title": "Quantum Networking and the Distributed Quantum Data Cente... | Quantum Computing News",
+      "slug": "quantum-networking-and-the-distributed-quantum-data-center-with-reza-n",
       "topic": "quantum",
-      "excerpt": "Fundación Cotec’s report assesses Spain’s quantum ecosystem, highlighting strengths in software and cryptography alongside heavy reliance on foreign hardware. It outlines ten priority actions to accel",
-      "url": "https://technanoai.com/news/fundacin-cotec-report-maps-spains-quantum-ecosystem-and-outlines-ten-a",
-      "date": "2026-12-21"
+      "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
+      "url": "https://technanoai.com/news/quantum-networking-and-the-distributed-quantum-data-center-with-reza-n",
+      "date": "2026-12-28"
     },
     {
-      "title": "Google.org and Google Quantum AI Award 16 Academic Projec... | Quantum Computing News",
-      "slug": "googleorg-and-google-quantum-ai-award-16-academic-projects-targeting-e",
-      "topic": "quantum",
-      "excerpt": "Google.org and Google Quantum AI have awarded 16 academic projects up to $100,000 each to advance early fault-tolerant quantum algorithms and QPU security. The grants support 25 researchers across 17 ",
-      "url": "https://technanoai.com/news/googleorg-and-google-quantum-ai-award-16-academic-projects-targeting-e",
-      "date": "2026-12-21"
+      "title": "Human skin inspires an ingenious new coating that fights ... | Advanced Materials News",
+      "slug": "human-skin-inspires-an-ingenious-new-coating-that-fights-fire-and-repe",
+      "topic": "materials",
+      "excerpt": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could tran",
+      "url": "https://technanoai.com/news/human-skin-inspires-an-ingenious-new-coating-that-fights-fire-and-repe",
+      "date": "2026-12-28"
     },
     {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spira... | Space Exploration News",
-      "slug": "apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over... | Space Exploration News",
+      "slug": "apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
       "topic": "space",
-      "excerpt": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a d",
-      "url": "https://technanoai.com/news/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
-      "date": "2026-12-21"
+      "excerpt": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a differ",
+      "url": "https://technanoai.com/news/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "As it happened: spacewalk frees stuck clamp that slowed c... | Space Exploration News",
+      "slug": "as-it-happened-spacewalk-frees-stuck-clamp-that-slowed-critical-coolan",
+      "topic": "space",
+      "excerpt": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the ",
+      "url": "https://technanoai.com/news/as-it-happened-spacewalk-frees-stuck-clamp-that-slowed-critical-coolan",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Time itself may have a tiny flaw that no clock can escape | Nuclear Fusion News",
+      "slug": "time-itself-may-have-a-tiny-flaw-that-no-clock-can-escape",
+      "topic": "fusion",
+      "excerpt": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental ",
+      "url": "https://technanoai.com/news/time-itself-may-have-a-tiny-flaw-that-no-clock-can-escape",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "IQT Sunday Edition | Quantum Computing News",
+      "slug": "iqt-sunday-edition",
+      "topic": "quantum",
+      "excerpt": "Traditional reporting brought to you by the most trusted dragon in the world, IQT Sunday Edition delivers a straightforward, authoritative summary of national and international mainstream media covera",
+      "url": "https://technanoai.com/news/iqt-sunday-edition",
+      "date": "2026-12-27"
     }
   ]
 }
