@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797194124479-3",
+  "id": "quantum-1798470215403-0",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Egypt Releases National Quantum Technology Strategy (2027... | Quantum Computing News",
-  "excerpt": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastr",
-  "date": "2026-12-13",
+  "title": "Quantum Networking and the Distributed Quantum Data Cente... | Quantum Computing News",
+  "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
+  "date": "2026-12-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "egypt-releases-national-quantum-technology-strategy-20272030-across-13",
-  "sourceLink": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
-  "sourceName": "Mohamed Abdel-Kareem",
+  "slug": "quantum-networking-and-the-distributed-quantum-data-center-with-reza-n",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/quantum-networking-and-the-distributed-quantum-data-center-with-reza-nejabati/",
+  "sourceName": "Brian Siegelwax",
   "body": [
     {
       "type": "p",
-      "text": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots.  The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks."
+      "text": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever.  Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts onsite, and they are pending publication over the coming weeks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Mohamed Abdel-Kareem, Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots. The framework prioritizes cloud-based quantum access across strategic sectors while implementing a phased post-quantum cryptography transition to secure critical infrastructure against future cybersecurity risks.\nThe post Egypt Releases National Qua. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "We will share all of them, contin..."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initia — a notable development in Quantum Computing",
+    "Quantum Networking and the Distributed Quantum Data Center with Reza Nejabati — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Mohamed Abdel-Kareem",
+      "value": "Brian Siegelwax",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-13",
-      "event": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initia",
+      "date": "2026-12-28",
+      "event": "Quantum Networking and the Distributed Quantum Data Center with Reza Nejabati",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "egypt",
-    "releases",
+    "quantum",
+    "networking",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Egypt Releases National Quantum Technology Strategy (2027... | Quantum Computing News",
-  "metaDescription": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars an...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, egypt, releases, national, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "Quantum Networking and the Distributed Quantum Data Cente... | Quantum Computing News",
+  "metaDescription": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quan...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quantum, networking, distributed, TechNanoAI, emerging tech news",
+  "featured": true
 }

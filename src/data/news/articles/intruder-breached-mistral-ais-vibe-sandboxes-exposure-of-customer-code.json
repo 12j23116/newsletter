@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797194117249-1",
+  "id": "ai-1798470208096-1",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "There's more to the AI viking slop that's circulating the... | AI News",
-  "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-  "date": "2026-12-13",
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure o... | AI News",
+  "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud ",
+  "date": "2026-12-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-intern",
-  "sourceLink": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-  "sourceName": "Amanda Silberling",
+  "slug": "intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code",
+  "sourceLink": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "text": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. \n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Amanda Silberling, These videos echo Viking-inspired imagery that lingers around far-right political movements.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "There's more to the AI viking slop that's circulating the internet — a notable development in AI",
+    "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Sec — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Amanda Silberling",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-13",
-      "event": "There's more to the AI viking slop that's circulating the internet",
+      "date": "2026-12-28",
+      "event": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Sec",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "there",
-    "viking",
+    "intruder",
+    "breached",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "There's more to the AI viking slop that's circulating the... | AI News",
-  "metaDescription": "These videos echo Viking-inspired imagery that lingers around far-right political movements. LLMs, agents & the race to AGI. Latest AI developments and analysis",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, there, more, viking, TechNanoAI, emerging tech news",
+  "metaTitle": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure o... | AI News",
+  "metaDescription": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email las...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, intruder, breached, mistral, TechNanoAI, emerging tech news",
   "featured": false
 }

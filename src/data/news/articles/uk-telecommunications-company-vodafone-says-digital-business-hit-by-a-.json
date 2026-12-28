@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797194117800-0",
+  "id": "cybersecurity-1798470208556-4",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on ... | Cybersecurity News",
-  "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-  "date": "2026-12-13",
+  "title": "UK Telecommunications Company Vodafone Says Digital Busin... | Cybersecurity News",
+  "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email.\nThe post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cybe",
+  "date": "2026-12-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-  "sourceName": "Bill Toulas",
+  "slug": "uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-",
+  "sourceLink": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+  "sourceName": "Associated Press",
   "body": [
     {
       "type": "p",
-      "text": "Cloudflare will withdraw its 1. 1."
+      "text": "The company said “limited information” about some customers was accessed and that affected users were told by email. \nThe post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek."
     },
     {
       "type": "p",
@@ -27,11 +27,7 @@
     },
     {
       "type": "p",
-      "text": "1. 1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites."
-    },
-    {
-      "type": "p",
-      "text": "[..."
+      "text": "According to reporting from Associated Press, The company said “limited information” about some customers was accessed and that affected users were told by email.\nThe post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -101,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2 — a notable development in Cybersecurity",
+    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattac — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -124,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Bill Toulas",
+      "value": "Associated Press",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -161,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-13",
-      "event": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "date": "2026-12-28",
+      "event": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattac",
       "current": true
     },
     {
@@ -195,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "cloudflare",
-    "service",
+    "telecommunications",
+    "company",
     "emerging tech"
   ],
   "poll": {
@@ -220,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on ... | Cybersecurity News",
-  "metaDescription": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-i...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, cloudflare, stop, service, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "UK Telecommunications Company Vodafone Says Digital Busin... | Cybersecurity News",
+  "metaDescription": "The company said “limited information” about some customers was accessed and that affected users were told by email.\nThe post UK Telecommunications Company V...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, telecommunications, company, vodafone, TechNanoAI, emerging tech news",
+  "featured": false
 }

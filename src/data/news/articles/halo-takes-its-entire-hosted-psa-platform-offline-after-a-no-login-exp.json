@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797194117250-3",
+  "id": "ai-1798470208097-3",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Slive... | AI News",
-  "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted sp",
-  "date": "2026-12-13",
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a... | AI News",
+  "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and",
+  "date": "2026-12-28",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phishing-ca",
-  "sourceLink": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "slug": "halo-takes-its-entire-hosted-psa-platform-offline-after-a-no-login-exp",
+  "sourceLink": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
   "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant."
+      "text": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Tar — a notable development in AI",
+    "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for H — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-13",
-      "event": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Tar",
+      "date": "2026-12-28",
+      "event": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for H",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "china",
-    "linked",
+    "takes",
+    "entire",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Slive... | AI News",
-  "metaDescription": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to d...",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, china, linked, hackers, TechNanoAI, emerging tech news",
+  "metaTitle": "Halo Takes Its Entire Hosted PSA Platform Offline After a... | AI News",
+  "metaDescription": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, accor...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, halo, takes, entire, TechNanoAI, emerging tech news",
   "featured": false
 }
