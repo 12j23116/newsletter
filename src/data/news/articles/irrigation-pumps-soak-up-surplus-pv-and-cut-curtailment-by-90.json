@@ -1,21 +1,21 @@
 {
-  "id": "energy-1797292292849-5",
+  "id": "energy-1798553525136-5",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "US Department of Commerce seeks comments in Section 232 N... | Energy Storage News",
-  "excerpt": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
-  "date": "2026-12-14",
+  "title": "Irrigation pumps soak up surplus PV and cut curtailment b... | Energy Storage News",
+  "excerpt": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agrivoltaic system could operate at full capaci",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "us-department-of-commerce-seeks-comments-in-section-232-national-secur",
-  "sourceLink": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
-  "sourceName": "Andy Colthorpe",
+  "slug": "irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
+  "sourceName": "Lior Kahana",
   "body": [
     {
       "type": "p",
-      "text": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment."
+      "text": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps.  Their simulations showed that a 100 kW agrivoltaic system could operate at full capacity during peak generation while maintaining grid exports at a safe limit of 55 kW."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Andy Colthorpe, The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post Irrigation pumps soak up surplus PV and cut curtailment by 90% appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "US Department of Commerce seeks comments in Section 232 National Security Invest — a notable development in Energy Storage",
+    "Irrigation pumps soak up surplus PV and cut curtailment by 90% — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Andy Colthorpe",
+      "value": "Lior Kahana",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "US Department of Commerce seeks comments in Section 232 National Security Invest",
+      "date": "2026-12-29",
+      "event": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "department",
-    "commerce",
+    "irrigation",
+    "pumps",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "US Department of Commerce seeks comments in Section 232 N... | Energy Storage News",
-  "metaDescription": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment.",
-  "keywords": "energy storage, battery, solid-state, grid storage, department, commerce, seeks, TechNanoAI, emerging tech news",
+  "metaTitle": "Irrigation pumps soak up surplus PV and cut curtailment b... | Energy Storage News",
+  "metaDescription": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agri...",
+  "keywords": "energy storage, battery, solid-state, grid storage, irrigation, pumps, soak, TechNanoAI, emerging tech news",
   "featured": false
 }

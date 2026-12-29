@@ -1,21 +1,21 @@
 {
-  "id": "energy-1797292292849-1",
+  "id": "energy-1798553525133-1",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Rooftop PV study finds snow, frost can reduce winter sola... | Energy Storage News",
-  "excerpt": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that the widely used Marion snow loss model syst",
-  "date": "2026-12-14",
+  "title": "Hitachi, Kyoto University build AI platform for lead-free... | Energy Storage News",
+  "excerpt": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly.\nThe post Hitachi, Kyoto Univers",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nea",
-  "sourceLink": "https://www.pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17/",
-  "sourceName": "Lior Kahana",
+  "slug": "hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway.  Its findings show that the widely used Marion snow loss model systematically overestimates losses, particularly under partial snow coverage."
+      "text": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly. \nThe post Hitachi, Kyoto University build AI platform for lead-free perovskites appeared first on pv magazine Global."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17% appeared first on pv magazine Global."
+      "text": "According to reporting from Brian Publicover, Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory more quickly.\nThe post Hitachi, Kyoto University build AI platform for lead-free perovskites appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17% — a notable development in Energy Storage",
+    "Hitachi, Kyoto University build AI platform for lead-free perovskites — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Lior Kahana",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17%",
+      "date": "2026-12-29",
+      "event": "Hitachi, Kyoto University build AI platform for lead-free perovskites",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "rooftop",
-    "study",
+    "hitachi",
+    "kyoto",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Rooftop PV study finds snow, frost can reduce winter sola... | Energy Storage News",
-  "metaDescription": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that ...",
-  "keywords": "energy storage, battery, solid-state, grid storage, rooftop, study, finds, TechNanoAI, emerging tech news",
+  "metaTitle": "Hitachi, Kyoto University build AI platform for lead-free... | Energy Storage News",
+  "metaDescription": "Hitachi and Kyoto University are developing an AI platform to bring lead-free perovskite solar cells and solar hydrogen photocatalysts from lab to factory mo...",
+  "keywords": "energy storage, battery, solid-state, grid storage, hitachi, kyoto, university, TechNanoAI, emerging tech news",
   "featured": false
 }

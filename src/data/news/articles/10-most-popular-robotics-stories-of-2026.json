@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1797292293256-1",
+  "id": "robotics-1798553525540-0",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Diamonds aren’t forever at eight times the speed of sound | Robotics News",
-  "excerpt": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond conve",
-  "date": "2026-12-14",
+  "title": "10 most popular robotics stories of 2026 | Robotics News",
+  "excerpt": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\nThe post 10 most popular robotics stories of 2026 appeared first on The Robot Report.",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "diamonds-arent-forever-at-eight-times-the-speed-of-sound",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "10-most-popular-robotics-stories-of-2026",
+  "sourceLink": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+  "sourceName": "Brianna Wessling",
   "body": [
     {
       "type": "p",
-      "text": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation.  Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact."
+      "text": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. \nThe post 10 most popular robotics stories of 2026 appeared first on The Robot Report."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions."
+      "text": "According to reporting from Brianna Wessling, From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\nThe post 10 most popular robotics stories of 2026 appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Diamonds aren’t forever at eight times the speed of sound — a notable development in Robotics",
+    "10 most popular robotics stories of 2026 — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Brianna Wessling",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Diamonds aren’t forever at eight times the speed of sound",
+      "date": "2026-12-29",
+      "event": "10 most popular robotics stories of 2026",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "diamonds",
-    "forever",
+    "popular",
+    "robotics",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Diamonds aren’t forever at eight times the speed of sound | Robotics News",
-  "metaDescription": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within ...",
-  "keywords": "robotics, humanoid robot, automation, drones, diamonds, aren, forever, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "10 most popular robotics stories of 2026 | Robotics News",
+  "metaDescription": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\nThe post 10 most popular robotics stories of...",
+  "keywords": "robotics, humanoid robot, automation, drones, most, popular, robotics, TechNanoAI, emerging tech news",
+  "featured": true
 }

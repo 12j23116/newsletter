@@ -1,21 +1,21 @@
 {
-  "id": "space-1797292288747-1",
+  "id": "space-1798553520954-0",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "Cyclones Spinning in Opposite Directions | Space Exploration News",
-  "excerpt": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over th",
-  "date": "2026-12-14",
+  "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus | Space Exploration News",
+  "excerpt": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a di",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "cyclones-spinning-in-opposite-directions",
-  "sourceLink": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-  "sourceName": "HQ Web Team",
+  "slug": "apod-2026-december-29-the-rings-and-moons-of-uranus",
+  "sourceLink": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+  "sourceName": "nasa.gov",
   "body": [
     {
       "type": "p",
-      "text": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026.  In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean."
+      "text": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise.  Learn more."
+      "text": "According to reporting from nasa.gov, APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Cyclones Spinning in Opposite Directions — a notable development in Space Exploration",
+    "APOD: 2026 December 29 – The Rings and Moons of Uranus — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "HQ Web Team",
+      "value": "nasa.gov",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Cyclones Spinning in Opposite Directions",
+      "date": "2026-12-29",
+      "event": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "cyclones",
-    "spinning",
+    "december",
+    "rings",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Cyclones Spinning in Opposite Directions | Space Exploration News",
-  "metaDescription": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, cyclones, spinning, opposite, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "APOD: 2026 December 29 – The Rings and Moons of Uranus | Space Exploration News",
+  "metaDescription": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, apod, december, rings, TechNanoAI, emerging tech news",
+  "featured": true
 }

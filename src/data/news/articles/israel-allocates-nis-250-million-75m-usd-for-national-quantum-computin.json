@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797292294271-3",
+  "id": "quantum-1798553526957-1",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Tiny wires that outperform copper could revolutionize com... | Quantum Computing News",
-  "excerpt": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock",
-  "date": "2026-12-14",
+  "title": "Israel Allocates NIS 250 Million ($75M USD) for National ... | Quantum Computing News",
+  "excerpt": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completio",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "tiny-wires-that-outperform-copper-could-revolutionize-computer-chips",
-  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-  "sourceName": "sciencedaily.com",
+  "slug": "israel-allocates-nis-250-million-75m-usd-for-national-quantum-computin",
+  "sourceLink": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
+  "sourceName": "Doug Finke",
   "body": [
     {
       "type": "p",
-      "text": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.  The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips."
+      "text": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million).  Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing commercial-grade infrastructure to close existing deployment gaps with global competitors."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from sciencedaily.com, Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Doug Finke, Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing commercial-grade infrastructure to close existing deployment gaps with global competitors.\nSource. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Tiny wires that outperform copper could revolutionize computer chips — a notable development in Quantum Computing",
+    "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Cente — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "sciencedaily.com",
+      "value": "Doug Finke",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Tiny wires that outperform copper could revolutionize computer chips",
+      "date": "2026-12-29",
+      "event": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Cente",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "wires",
-    "outperform",
+    "israel",
+    "allocates",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Tiny wires that outperform copper could revolutionize com... | Quantum Computing News",
-  "metaDescription": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional c...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, tiny, wires, that, TechNanoAI, emerging tech news",
+  "metaTitle": "Israel Allocates NIS 250 Million ($75M USD) for National ... | Quantum Computing News",
+  "metaDescription": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Je...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, israel, allocates, million, TechNanoAI, emerging tech news",
   "featured": false
 }

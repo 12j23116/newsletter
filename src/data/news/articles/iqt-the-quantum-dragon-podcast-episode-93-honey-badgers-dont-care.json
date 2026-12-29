@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797292294271-2",
+  "id": "quantum-1798553526957-0",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Pending Updates: Conferences to Remember | Quantum Computing News",
-  "excerpt": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts ",
-  "date": "2026-12-14",
+  "title": "IQT The Quantum Dragon Podcast Episode 93 – Honey badgers... | Quantum Computing News",
+  "excerpt": "I spoke with Chuck Foley, CEO of memQ, about memQ’s mindblowing technology, boosting distributed circuit execution, the role of HPC and AI in quantum networks, memQ’s use of Infleqtion’s technology, t",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "pending-updates-conferences-to-remember",
-  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/pending-updates-conferences-to-remember/",
+  "slug": "iqt-the-quantum-dragon-podcast-episode-93-honey-badgers-dont-care",
+  "sourceLink": "https://www.insidequantumtechnology.com/news-archive/iqt-the-quantum-dragon-podcast-episode-93-honey-badgers-dont-care/",
   "sourceName": "Brian Siegelwax",
   "body": [
     {
       "type": "p",
-      "text": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever.  Sebastian Hassinger of The New Quantum Era podcast recorded multiple podcasts onsite, and they are pending publication over the coming weeks."
+      "text": "I spoke with Chuck Foley, CEO of memQ, about memQ’s mindblowing technology, boosting distributed circuit execution, the role of HPC and AI in quantum networks, memQ’s use of Infleqtion’s technology, the “winning” approach to quantum networking, the grand vision for our grandchildren’s generation,..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "We will share all of them.  In the..."
+      "text": "According to reporting from Brian Siegelwax, I spoke with Chuck Foley, CEO of memQ, about memQ’s mindblowing technology, boosting distributed circuit execution, the role of HPC and AI in quantum networks, memQ’s use of Infleqtion’s technology, the “winning” approach to quantum networking, the grand vision for our grandchildren’s generation,.... The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Pending Updates: Conferences to Remember — a notable development in Quantum Computing",
+    "IQT The Quantum Dragon Podcast Episode 93 – Honey badgers don’t care. — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Pending Updates: Conferences to Remember",
+      "date": "2026-12-29",
+      "event": "IQT The Quantum Dragon Podcast Episode 93 – Honey badgers don’t care.",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "pending",
-    "updates",
+    "quantum",
+    "dragon",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Pending Updates: Conferences to Remember | Quantum Computing News",
-  "metaDescription": "Q+AI and PQC+IQT continue to get even smaller and smaller in the rearview mirror, but their memories can live on forever. Sebastian Hassinger of The New Quan...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, pending, updates, conferences, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "IQT The Quantum Dragon Podcast Episode 93 – Honey badgers... | Quantum Computing News",
+  "metaDescription": "I spoke with Chuck Foley, CEO of memQ, about memQ’s mindblowing technology, boosting distributed circuit execution, the role of HPC and AI in quantum network...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, quantum, dragon, podcast, TechNanoAI, emerging tech news",
+  "featured": true
 }

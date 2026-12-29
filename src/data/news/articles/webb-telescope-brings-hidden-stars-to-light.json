@@ -1,21 +1,21 @@
 {
-  "id": "space-1797292288747-0",
+  "id": "space-1798553520955-5",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "NASA Invites Media to Boeing’s Starliner Launch | Space Exploration News",
-  "excerpt": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as",
-  "date": "2026-12-14",
+  "title": "Webb Telescope Brings Hidden Stars to Light | Space Exploration News",
+  "excerpt": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "nasa-invites-media-to-boeings-starliner-launch",
-  "sourceLink": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-  "sourceName": "Gerelle Q. Dodson",
+  "slug": "webb-telescope-brings-hidden-stars-to-light",
+  "sourceLink": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+  "sourceName": "HQ Web Team",
   "body": [
     {
       "type": "p",
-      "text": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station.  NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1."
+      "text": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec.  18 image from NASA's James Webb Space Telescope."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Gerelle Q. Dodson, Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [']. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "NASA Invites Media to Boeing’s Starliner Launch — a notable development in Space Exploration",
+    "Webb Telescope Brings Hidden Stars to Light — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Gerelle Q. Dodson",
+      "value": "HQ Web Team",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "NASA Invites Media to Boeing’s Starliner Launch",
+      "date": "2026-12-29",
+      "event": "Webb Telescope Brings Hidden Stars to Light",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "invites",
-    "media",
+    "telescope",
+    "brings",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "NASA Invites Media to Boeing’s Starliner Launch | Space Exploration News",
-  "metaDescription": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly ...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, invites, media, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Webb Telescope Brings Hidden Stars to Light | Space Exploration News",
+  "metaDescription": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its...",
+  "keywords": "space exploration, rocket launch, satellite, NASA, webb, telescope, brings, TechNanoAI, emerging tech news",
+  "featured": false
 }

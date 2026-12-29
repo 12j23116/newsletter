@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797292294271-1",
+  "id": "quantum-1798553526958-3",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Podcast with Callum Stewart, Principal at Bullhound Capital | Quantum Computing News",
-  "excerpt": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders. They discussed Bullhound's portfolio and why Callum be",
-  "date": "2026-12-14",
+  "title": "Strange distortions in cosmic light could unmask dark matter | Quantum Computing News",
+  "excerpt": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitatio",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "podcast-with-callum-stewart-principal-at-bullhound-capital",
-  "sourceLink": "https://quantumcomputingreport.com/podcast-with-callum-stewart-principal-at-bullhound-capital/",
-  "sourceName": "Doug Finke",
+  "slug": "strange-distortions-in-cosmic-light-could-unmask-dark-matter",
+  "sourceLink": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "sourceName": "sciencedaily.com",
   "body": [
     {
       "type": "p",
-      "text": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders.  They discussed Bullhound's portfolio and why Callum believes quantum companies should be building customer-facing platforms now rather than waiting for fault tolerance and a lot more."
+      "text": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects.  Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Podcast with Callum Stewart, Principal at Bullhound Capital appeared first on Quantum Computing Report."
+      "text": "According to reporting from sciencedaily.com, Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Podcast with Callum Stewart, Principal at Bullhound Capital — a notable development in Quantum Computing",
+    "Strange distortions in cosmic light could unmask dark matter — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -120,7 +120,7 @@
       "change": "Qubits & quantum advantage"
     },
     {
-      "value": "Doug Finke",
+      "value": "sciencedaily.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Podcast with Callum Stewart, Principal at Bullhound Capital",
+      "date": "2026-12-29",
+      "event": "Strange distortions in cosmic light could unmask dark matter",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "podcast",
-    "callum",
+    "strange",
+    "distortions",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Podcast with Callum Stewart, Principal at Bullhound Capital | Quantum Computing News",
-  "metaDescription": "In the podcast Callum Stewart spoke about the quantum investment landscape and what separates brilliant researchers from capable startup leaders. They discus...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, podcast, with, callum, TechNanoAI, emerging tech news",
+  "metaTitle": "Strange distortions in cosmic light could unmask dark matter | Quantum Computing News",
+  "metaDescription": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic obje...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, strange, distortions, cosmic, TechNanoAI, emerging tech news",
   "featured": false
 }

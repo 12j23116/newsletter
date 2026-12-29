@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797292288481-4",
+  "id": "cybersecurity-1798553519791-1",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Police Seize Over 300 Servers and Domains, €3 Million in ... | Cybersecurity News",
-  "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and",
-  "date": "2026-12-14",
+  "title": "Red Hat Investigating Ansible Galaxy Hack | Cybersecurity News",
+  "excerpt": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.\nThe post Red Hat Investigating Ansible Galaxy Hack appear",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "police-seize-over-300-servers-and-domains-3-million-in-akira-ransomwar",
-  "sourceLink": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "sourceName": "info@thehackernews.com (The Hacker News)",
+  "slug": "red-hat-investigating-ansible-galaxy-hack",
+  "sourceLink": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+  "sourceName": "Eduard Kovacs",
   "body": [
     {
       "type": "p",
-      "text": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds."
+      "text": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. \nThe post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from info@thehackernews.com (The Hacker News), An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\n\nThe effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Eduard Kovacs, A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.\nThe post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedo — a notable development in Cybersecurity",
+    "Red Hat Investigating Ansible Galaxy Hack — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "info@thehackernews.com",
+      "value": "Eduard Kovacs",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedo",
+      "date": "2026-12-29",
+      "event": "Red Hat Investigating Ansible Galaxy Hack",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "police",
-    "seize",
+    "investigating",
+    "ansible",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Police Seize Over 300 Servers and Domains, €3 Million in ... | Cybersecurity News",
-  "metaDescription": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group respo...",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, police, seize, over, TechNanoAI, emerging tech news",
+  "metaTitle": "Red Hat Investigating Ansible Galaxy Hack | Cybersecurity News",
+  "metaDescription": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.\nThe post Red H...",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, investigating, ansible, galaxy, TechNanoAI, emerging tech news",
   "featured": false
 }

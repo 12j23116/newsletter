@@ -1,21 +1,21 @@
 {
-  "id": "space-1797292288747-2",
+  "id": "space-1798553520955-4",
   "topic": "space",
   "topicLabel": "Space Exploration",
   "topicColor": "#06b6d4",
-  "title": "NASA Data to Discovery Challenge | Space Exploration News",
-  "excerpt": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food system",
-  "date": "2026-12-14",
+  "title": "From Acquisition to Applications: How the CSDA Program Ev... | Space Exploration News",
+  "excerpt": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/007-space-orbital-station.webp",
-  "slug": "nasa-data-to-discovery-challenge",
-  "sourceLink": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-  "sourceName": "Bailey Light",
+  "slug": "from-acquisition-to-applications-how-the-csda-program-evaluates-commer",
+  "sourceLink": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+  "sourceName": "nasa.gov",
   "body": [
     {
       "type": "p",
-      "text": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
+      "text": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Bailey Light, The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from nasa.gov, CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.. The development represents a notable step forward in the Space Exploration landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "NASA Data to Discovery Challenge — a notable development in Space Exploration",
+    "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Sate — a notable development in Space Exploration",
     "The space exploration sector continues to accelerate, with launch vehicles & lunar economy driving rapid progress",
     "Industry context: The space economy has surpassed $500 billion annually, driven by reusable rockets, mega-constellatio...",
     "Challenges remain: Orbital debris management, radiation shielding for deep space, and sustainable l...",
@@ -120,7 +120,7 @@
       "change": "Launch vehicles & lunar economy"
     },
     {
-      "value": "Bailey Light",
+      "value": "nasa.gov",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "NASA Data to Discovery Challenge",
+      "date": "2026-12-29",
+      "event": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Sate",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "space exploration",
     "rocket launch",
-    "discovery",
-    "challenge",
+    "acquisition",
+    "applications",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "NASA Data to Discovery Challenge | Space Exploration News",
-  "metaDescription": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help ...",
-  "keywords": "space exploration, rocket launch, satellite, NASA, nasa, data, discovery, TechNanoAI, emerging tech news",
+  "metaTitle": "From Acquisition to Applications: How the CSDA Program Ev... | Space Exploration News",
+  "metaDescription": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+  "keywords": "space exploration, rocket launch, satellite, NASA, from, acquisition, applications, TechNanoAI, emerging tech news",
   "featured": false
 }

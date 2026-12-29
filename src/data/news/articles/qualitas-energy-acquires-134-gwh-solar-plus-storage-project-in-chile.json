@@ -1,21 +1,21 @@
 {
-  "id": "energy-1797292292849-4",
+  "id": "energy-1798553525135-2",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "US government opens tariff probes into imported batteries... | Energy Storage News",
-  "excerpt": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. \nThe post US government opens tariff probes into imported batteries, energy storage syste",
-  "date": "2026-12-14",
+  "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage proj... | Energy Storage News",
+  "excerpt": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating ",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "us-government-opens-tariff-probes-into-imported-batteries-energy-stora",
-  "sourceLink": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems/",
-  "sourceName": "Emiliano Bellini",
+  "slug": "qualitas-energy-acquires-134-gwh-solar-plus-storage-project-in-chile",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
+  "sourceName": "Brian Publicover",
   "body": [
     {
       "type": "p",
-      "text": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027.  \nThe post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global."
+      "text": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile.  The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Emiliano Bellini, The Section 232 investigation has significant powers, and it open for public comment until early January 2027. \nThe post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global.. The development represents a notable step forward in the Energy Storage landscape, with implications for both the research community and industry stakeholders."
+      "text": "The post Qualitas Energy acquires 1. 34 GWh solar-plus-storage project in Chile appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "US government opens tariff probes into imported batteries, energy storage system — a notable development in Energy Storage",
+    "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -120,7 +120,7 @@
       "change": "Solid-state batteries & grid storage"
     },
     {
-      "value": "Emiliano Bellini",
+      "value": "Brian Publicover",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "US government opens tariff probes into imported batteries, energy storage system",
+      "date": "2026-12-29",
+      "event": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "government",
-    "opens",
+    "qualitas",
+    "energy",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "US government opens tariff probes into imported batteries... | Energy Storage News",
-  "metaDescription": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. \nThe post US government opens tariff probes in...",
-  "keywords": "energy storage, battery, solid-state, grid storage, government, opens, tariff, TechNanoAI, emerging tech news",
+  "metaTitle": "Qualitas Energy acquires 1.34 GWh solar-plus-storage proj... | Energy Storage News",
+  "metaDescription": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under con...",
+  "keywords": "energy storage, battery, solid-state, grid storage, qualitas, energy, acquires, TechNanoAI, emerging tech news",
   "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "energy-1797292292849-3",
+  "id": "energy-1798553525136-4",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "Fire hits Deye inverter factory in China | Energy Storage News",
-  "excerpt": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chinese inverter manufacturer is still assessing ",
-  "date": "2026-12-14",
+  "title": "Solar Yearbook 2026: UK solar breaks records as balcony P... | Energy Storage News",
+  "excerpt": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "fire-hits-deye-inverter-factory-in-china",
-  "sourceLink": "https://www.pv-magazine.com/2026/12/14/fire-hits-deye-inverter-factory-in-china/",
+  "slug": "solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-ma",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
   "sourceName": "Emiliano Bellini",
   "body": [
     {
       "type": "p",
-      "text": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33.  The Chinese inverter manufacturer is still assessing the impact on its production capacity and business operations."
+      "text": "UK solar broke new records in 2026 as government auctions secured 4. 9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Fire hits Deye inverter factory in China appeared first on pv magazine Global."
+      "text": "The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adoption strengthened the market despite grid connection challenges. \nThe post Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Fire hits Deye inverter factory in China — a notable development in Energy Storage",
+    "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Fire hits Deye inverter factory in China",
+      "date": "2026-12-29",
+      "event": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "inverter",
-    "factory",
+    "solar",
+    "yearbook",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Fire hits Deye inverter factory in China | Energy Storage News",
-  "metaDescription": "A fire involving a Deye inverter manufacturing facility and an adjacent packaging factory in eastern China has killed three people and injured 33. The Chines...",
-  "keywords": "energy storage, battery, solid-state, grid storage, fire, hits, deye, TechNanoAI, emerging tech news",
+  "metaTitle": "Solar Yearbook 2026: UK solar breaks records as balcony P... | Energy Storage News",
+  "metaDescription": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great B...",
+  "keywords": "energy storage, battery, solid-state, grid storage, solar, yearbook, breaks, TechNanoAI, emerging tech news",
   "featured": false
 }

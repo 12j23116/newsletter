@@ -1,21 +1,21 @@
 {
-  "id": "quantum-1797292294270-0",
+  "id": "quantum-1798553526957-2",
   "topic": "quantum",
   "topicLabel": "Quantum Computing",
   "topicColor": "#a78bfa",
-  "title": "Microsoft Selected as Quantum Software Provider for New M... | Quantum Computing News",
-  "excerpt": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc. and the University of New Mexico",
-  "date": "2026-12-14",
+  "title": "Podcast with Sanket Deshpande ' Aishwarya Das, Cofounders... | Quantum Computing News",
+  "excerpt": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond ",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/009-quantum-computing.webp",
-  "slug": "microsoft-selected-as-quantum-software-provider-for-new-mexico-logical",
-  "sourceLink": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative/",
+  "slug": "podcast-with-sanket-deshpande-038-aishwarya-das-cofounders-of-dirac-la",
+  "sourceLink": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
   "sourceName": "Doug Finke",
   "body": [
     {
       "type": "p",
-      "text": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Catalyst, Inc.  and the University of New Mexico, paired with an upcoming hardware Request for Proposals (RFP) targeting a phased 50-to-100 logical qubit system."
+      "text": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a commercial foundry can make them, and much more."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative appeared first on Quantum Computing Report."
+      "text": "According to reporting from Doug Finke, Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a commercial foundry can make them, and much more.\nSource. The development represents a notable step forward in the Quantum Computing landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Ini — a notable development in Quantum Computing",
+    "Podcast with Sanket Deshpande ' Aishwarya Das, Cofounders of Dirac Labs — a notable development in Quantum Computing",
     "The quantum computing sector continues to accelerate, with qubits & quantum advantage driving rapid progress",
     "Industry context: Quantum computing is transitioning from research to early commercial applications, with 1,000+ qubit...",
     "Challenges remain: Error rates, cryogenic cooling requirements, and the gap between NISQ-era device...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Ini",
+      "date": "2026-12-29",
+      "event": "Podcast with Sanket Deshpande ' Aishwarya Das, Cofounders of Dirac Labs",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "quantum computing",
     "qubit",
-    "microsoft",
-    "selected",
+    "podcast",
+    "sanket",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Microsoft Selected as Quantum Software Provider for New M... | Quantum Computing News",
-  "metaDescription": "Microsoft has been selected as the exclusive quantum software and error correction provider for a New Mexico quantum ecosystem initiative alongside Lobo Cata...",
-  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, microsoft, selected, quantum, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Podcast with Sanket Deshpande ' Aishwarya Das, Cofounders... | Quantum Computing News",
+  "metaDescription": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensor...",
+  "keywords": "quantum computing, qubit, quantum advantage, quantum error correction, podcast, with, sanket, TechNanoAI, emerging tech news",
+  "featured": false
 }

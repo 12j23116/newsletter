@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797292288076-2",
+  "id": "ai-1798553519342-0",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "Apple says Siri Recap and Live Rewind won't ship with its... | AI News",
-  "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "date": "2026-12-14",
-  "readTime": "3 min",
+  "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach... | AI News",
+  "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated ",
+  "date": "2026-12-29",
+  "readTime": "4 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "apple-says-siri-recap-and-live-rewind-won8217t-ship-with-its-latest-so",
-  "sourceLink": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-  "sourceName": "Sarah Perez",
+  "slug": "new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-services-block",
+  "sourceLink": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+      "text": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. \n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Sarah Perez, Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from info@thehackernews.com (The Hacker News), A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Apple says Siri Recap and Live Rewind won't ship with its latest software update — a notable development in AI",
+    "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IP — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Sarah Perez",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+      "date": "2026-12-29",
+      "event": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IP",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "apple",
-    "recap",
+    "bunkerbuster",
+    "linux",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Apple says Siri Recap and Live Rewind won't ship with its... | AI News",
-  "metaDescription": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, apple, says, siri, TechNanoAI, emerging tech news",
-  "featured": false
+  "metaTitle": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach... | AI News",
+  "metaDescription": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas La...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, bunkerbuster, linux, kernel, TechNanoAI, emerging tech news",
+  "featured": true
 }

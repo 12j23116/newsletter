@@ -1,21 +1,21 @@
 {
-  "id": "robotics-1797292293255-0",
+  "id": "robotics-1798553525540-1",
   "topic": "robotics",
   "topicLabel": "Robotics",
   "topicColor": "#ec4899",
-  "title": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
-  "excerpt": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first o",
-  "date": "2026-12-14",
+  "title": "Robotics Summit 2027 call for speakers ends Dec. 30 | Robotics News",
+  "excerpt": "The Robotics Summit ' Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.\nThe post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/002-robotics-precision-lab.webp",
-  "slug": "meet-the-robots-helping-fedex-deliver-packages-through-the-holidays",
-  "sourceLink": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-  "sourceName": "Brianna Wessling",
+  "slug": "robotics-summit-2027-call-for-speakers-ends-dec-30",
+  "sourceLink": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+  "sourceName": "Steve Crowe",
   "body": [
     {
       "type": "p",
-      "text": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. \nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report."
+      "text": "The Robotics Summit ' Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. \nThe post Robotics Summit 2027 call for speakers ends Dec."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Brianna Wessling, Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report.. The development represents a notable step forward in the Robotics landscape, with implications for both the research community and industry stakeholders."
+      "text": "30 appeared first on The Robot Report."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Meet the robots helping FedEx deliver packages through the holidays — a notable development in Robotics",
+    "Robotics Summit 2027 call for speakers ends Dec. 30 — a notable development in Robotics",
     "The robotics sector continues to accelerate, with humanoids, drones & automation driving rapid progress",
     "Industry context: Robotics is entering a new era with humanoid robots entering commercial pilots, warehouse automation...",
     "Challenges remain: Battery life for mobile robots, manipulation dexterity in unstructured environme...",
@@ -120,7 +120,7 @@
       "change": "Humanoids, drones & automation"
     },
     {
-      "value": "Brianna Wessling",
+      "value": "Steve Crowe",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Meet the robots helping FedEx deliver packages through the holidays",
+      "date": "2026-12-29",
+      "event": "Robotics Summit 2027 call for speakers ends Dec. 30",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "robotics",
     "humanoid robot",
-    "robots",
-    "helping",
+    "robotics",
+    "summit",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Meet the robots helping FedEx deliver packages through th... | Robotics News",
-  "metaDescription": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.\nThe post Meet the robots helping FedEx deliver pac...",
-  "keywords": "robotics, humanoid robot, automation, drones, meet, robots, helping, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Robotics Summit 2027 call for speakers ends Dec. 30 | Robotics News",
+  "metaDescription": "The Robotics Summit ' Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.\nThe post Robotics Summit 2027 call for ...",
+  "keywords": "robotics, humanoid robot, automation, drones, robotics, summit, call, TechNanoAI, emerging tech news",
+  "featured": false
 }

@@ -1,21 +1,21 @@
 {
-  "id": "ai-1797292288076-1",
+  "id": "ai-1798553519343-2",
   "topic": "ai",
   "topicLabel": "AI",
   "topicColor": "#3b82f6",
-  "title": "OpenAI's Skydive offers high-speed voice-controlled compu... | AI News",
-  "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-  "date": "2026-12-14",
+  "title": "A Defensive Framework to Mitigate Agentic Attacks | AI News",
+  "excerpt": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sc",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/001-ai-neural-agent-cluster.webp",
-  "slug": "openai8217s-skydive-offers-high-speed-voice-controlled-computer-use",
-  "sourceLink": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-  "sourceName": "Tim Fernholz",
+  "slug": "a-defensive-framework-to-mitigate-agentic-attacks",
+  "sourceLink": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "sourceName": "info@thehackernews.com (The Hacker News)",
   "body": [
     {
       "type": "p",
-      "text": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+      "text": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software.  Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Tim Fernholz, Skydive allows you to control your computer by speaking to OpenAI's models directly.. The development represents a notable step forward in the AI landscape, with implications for both the research community and industry stakeholders."
+      "text": "The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "OpenAI's Skydive offers high-speed voice-controlled computer use — a notable development in AI",
+    "A Defensive Framework to Mitigate Agentic Attacks — a notable development in AI",
     "The ai sector continues to accelerate, with llms, agents & the race to agi driving rapid progress",
     "Industry context: The AI sector is experiencing unprecedented acceleration, with frontier models doubling in capabilit...",
     "Challenges remain: Key challenges include alignment, hallucination control, compute costs, and regu...",
@@ -120,7 +120,7 @@
       "change": "LLMs, agents & the race to AGI"
     },
     {
-      "value": "Tim Fernholz",
+      "value": "info@thehackernews.com",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "date": "2026-12-29",
+      "event": "A Defensive Framework to Mitigate Agentic Attacks",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "AI",
     "artificial intelligence",
-    "openai",
-    "skydive",
+    "defensive",
+    "framework",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "OpenAI's Skydive offers high-speed voice-controlled compu... | AI News",
-  "metaDescription": "Skydive allows you to control your computer by speaking to OpenAI's models directly. LLMs, agents & the race to AGI. Latest AI developments and analysis from Te",
-  "keywords": "AI, artificial intelligence, machine learning, LLM, openai, skydive, offers, TechNanoAI, emerging tech news",
+  "metaTitle": "A Defensive Framework to Mitigate Agentic Attacks | AI News",
+  "metaDescription": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a s...",
+  "keywords": "AI, artificial intelligence, machine learning, LLM, defensive, framework, mitigate, TechNanoAI, emerging tech news",
   "featured": false
 }

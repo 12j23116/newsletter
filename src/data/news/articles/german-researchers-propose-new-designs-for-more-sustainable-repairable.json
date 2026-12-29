@@ -1,21 +1,21 @@
 {
-  "id": "energy-1797292292849-2",
+  "id": "energy-1798553525135-3",
   "topic": "energy",
   "topicLabel": "Energy Storage",
   "topicColor": "#f97316",
-  "title": "China Huaneng completes 'typhoon-resistant' offshore wind... | Energy Storage News",
-  "excerpt": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineer",
-  "date": "2026-12-14",
+  "title": "German researchers propose new designs for more sustainab... | Energy Storage News",
+  "excerpt": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed t",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/011-energy-storage-smart-grid.webp",
-  "slug": "china-huaneng-completes-8216typhoon-resistant8217-offshore-wind-solar-",
-  "sourceLink": "https://www.pv-magazine.com/2026/12/14/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
+  "slug": "german-researchers-propose-new-designs-for-more-sustainable-repairable",
+  "sourceLink": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
   "sourceName": "Emiliano Bellini",
   "body": [
     {
       "type": "p",
-      "text": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually.  The system has a design lifetime of at least 25 years and is engineered to withstand wind speeds of up to 183 km/h."
+      "text": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement.  The findings also suggest that existing testing standards may need to be adapted for new module materials."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "The post China Huaneng completes 'typhoon-resistant' offshore wind-solar demonstration project appeared first on pv magazine Global."
+      "text": "The post German researchers propose new designs for more sustainable, repairable solar modules appeared first on pv magazine Global."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "China Huaneng completes 'typhoon-resistant' offshore wind-solar demonstration pr — a notable development in Energy Storage",
+    "German researchers propose new designs for more sustainable, repairable solar mo — a notable development in Energy Storage",
     "The energy storage sector continues to accelerate, with solid-state batteries & grid storage driving rapid progress",
     "Industry context: Energy storage deployment reached 108 GW globally in 2026, driven by falling battery costs ($85/kWh)...",
     "Challenges remain: Supply chain constraints for critical minerals, recycling infrastructure, and th...",
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "China Huaneng completes 'typhoon-resistant' offshore wind-solar demonstration pr",
+      "date": "2026-12-29",
+      "event": "German researchers propose new designs for more sustainable, repairable solar mo",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "energy storage",
     "battery",
-    "china",
-    "huaneng",
+    "german",
+    "researchers",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "China Huaneng completes 'typhoon-resistant' offshore wind... | Energy Storage News",
-  "metaDescription": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design li...",
-  "keywords": "energy storage, battery, solid-state, grid storage, china, huaneng, completes, TechNanoAI, emerging tech news",
+  "metaTitle": "German researchers propose new designs for more sustainab... | Energy Storage News",
+  "metaDescription": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulat...",
+  "keywords": "energy storage, battery, solid-state, grid storage, german, researchers, propose, TechNanoAI, emerging tech news",
   "featured": false
 }

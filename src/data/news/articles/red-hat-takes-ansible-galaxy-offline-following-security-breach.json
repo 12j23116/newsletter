@@ -1,21 +1,21 @@
 {
-  "id": "cybersecurity-1797292288480-0",
+  "id": "cybersecurity-1798553519792-4",
   "topic": "cybersecurity",
   "topicLabel": "Cybersecurity",
   "topicColor": "#ef4444",
-  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPr... | Cybersecurity News",
-  "excerpt": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-  "date": "2026-12-14",
+  "title": "Red Hat takes Ansible Galaxy offline following security b... | Cybersecurity News",
+  "excerpt": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+  "date": "2026-12-29",
   "readTime": "3 min",
   "source": "TechNanoAI",
   "img": "/images/012-cybersecurity-digital-shield.webp",
-  "slug": "hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
-  "sourceLink": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-  "sourceName": "Bill Toulas",
+  "slug": "red-hat-takes-ansible-galaxy-offline-following-security-breach",
+  "sourceLink": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+  "sourceName": "Sergiu Gatlan",
   "body": [
     {
       "type": "p",
-      "text": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript.  [..."
+      "text": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.  [..."
     },
     {
       "type": "p",
@@ -27,7 +27,7 @@
     },
     {
       "type": "p",
-      "text": "According to reporting from Bill Toulas, Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
+      "text": "According to reporting from Sergiu Gatlan, Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]. The development represents a notable step forward in the Cybersecurity landscape, with implications for both the research community and industry stakeholders."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     }
   ],
   "takeaways": [
-    "Hackers poison Popup Maker plugin feed to backdoor WordPress websites — a notable development in Cybersecurity",
+    "Red Hat takes Ansible Galaxy offline following security breach — a notable development in Cybersecurity",
     "The cybersecurity sector continues to accelerate, with post-quantum crypto & ai defense driving rapid progress",
     "Industry context: Cybersecurity threats have escalated with AI-powered attacks, supply chain compromises, and nation-s...",
     "Challenges remain: The transition to post-quantum cryptography, securing AI pipelines, and defendin...",
@@ -120,7 +120,7 @@
       "change": "Post-quantum crypto & AI defense"
     },
     {
-      "value": "Bill Toulas",
+      "value": "Sergiu Gatlan",
       "label": "Source",
       "change": "RSS verified"
     }
@@ -157,8 +157,8 @@
       "event": "Scaling efforts and first commercial deployments"
     },
     {
-      "date": "2026-12-14",
-      "event": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "date": "2026-12-29",
+      "event": "Red Hat takes Ansible Galaxy offline following security breach",
       "current": true
     },
     {
@@ -191,8 +191,8 @@
   "tags": [
     "cybersecurity",
     "data breach",
-    "hackers",
-    "poison",
+    "takes",
+    "ansible",
     "emerging tech"
   ],
   "poll": {
@@ -216,8 +216,8 @@
       }
     ]
   },
-  "metaTitle": "Hackers poison Popup Maker plugin feed to backdoor WordPr... | Cybersecurity News",
-  "metaDescription": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-  "keywords": "cybersecurity, data breach, ransomware, zero-day, hackers, poison, popup, TechNanoAI, emerging tech news",
-  "featured": true
+  "metaTitle": "Red Hat takes Ansible Galaxy offline following security b... | Cybersecurity News",
+  "metaDescription": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+  "keywords": "cybersecurity, data breach, ransomware, zero-day, takes, ansible, galaxy, TechNanoAI, emerging tech news",
+  "featured": false
 }
